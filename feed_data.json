@@ -1,5 +1,35 @@
 [
   {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "뉴스1",
+    "title": "\"빚 줄이고 현금 늘려라\"…기준금리 3.25% 시대, 재파가 조언한 대응 전략",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15S1hMVmhaV2ZYdnFrN0VzQlh5ZUNrRkJqWlpsRExVOFpSdldBeUFBLVNLZVgwMHRyV1ZrSDBnVGEyS2RDd1NLcnZzWTcxSEJBR1F4QjBKNERXcXNHam95dUhn?oc=5",
+    "impact": "📰 일반",
+    "time": "11/29 07:15"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "머스크 '100만' 외치자 주가 들썩…한국 개미들 난리 난 이유 [종목+]",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ubDkxdjdIc2EtcjExRm9EX0o5RFFtYVFqR0FnWkd5c1FHYnN6ZzFtMUpHSUtNQUIyLUdUUDB2NWJ4UDVVMVg1c0ZIUlZQSkkwMDdjQlJXd25pQQ?oc=5",
+    "impact": "📰 일반",
+    "time": "11/29 07:15"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "YTN",
+    "title": "\"한국보다 싸다\"...일본 대마도 몰려간 '마운자로 원정대'",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83LTJIa3NQWEl3VFVuSzAwYVhJR1FNNHh1SFJhbElYV0dfMnFZRjc0TXZPUmlFWVQ2N1k0bjlTV0h3SnpaZW5EQmhuTWU0ZWZkV2FBUTUxcEdLcFdva2c?oc=5",
+    "impact": "📰 일반",
+    "time": "11/29 07:15"
+  },
+  {
     "category": "US",
     "tag": "🇺🇸 미국증시",
     "press": "Finviz Market",
@@ -2966,36 +2996,6 @@
     "title": "India’s Salary Review to Exacerbate Fiscal Strains, Analysts Say",
     "sub_title": "",
     "link": "https://www.bloomberg.com/news/articles/2026-11-27/india-s-salary-review-to-exacerbate-fiscal-strains-analysts-say",
-    "impact": "📰 일반",
-    "time": "11/27 16:17"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "China Stocks Rally After Rare Midday Statement on Market Support",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-27/china-s-cabinet-stresses-market-support-in-midday-release",
-    "impact": "📰 일반",
-    "time": "11/27 16:17"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 닛케이",
-    "press": "KB Think",
-    "title": "[도쿄증시-마감] 닛케이, AI·반도체주 집중 매수에 2%대 상승",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fc2N0WTViall5NWV5M1hvTGpSTVhXQnRjSW9VU3Q2ZnAtVzhISHZuYjh5bWY5YVJ5QUFnaTlIU0xXVHFLdFlBdlluWk0xV2dscjkwYnNRRm9PeVRqS0R4Yy1keXlfQk9DMnNCRlpERVhfdw?oc=5",
-    "impact": "📰 일반",
-    "time": "11/27 16:17"
-  },
-  {
-    "category": "EU",
-    "tag": "🇪🇺 유럽증시",
-    "press": "Chosunbiz",
-    "title": "AI 쏠림 피한 글로벌 자금, 韓·日·대만 떠나 유럽으로… 스톡스 600 ‘사상 최고’",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSjV0elhVMzhhaV9jRVRPc2x0MnJMNmROaThZWjVTQTlFV1hNdzE1OXprcGM2ZWg1OHpiMVpyUG03bV9xTzR6c1NnZF8yaTNNd08yN09CNUdKZDNMU3RDVHAyS1NUZFVzXzZDNnF3Ynlxc2tkZ3R4VV9STS1STk45OXZkNFNVUEYxNldweGVrS2dzQUIydGNWaEgxX0NEQdIBsgFBVV95cUxNaVB5bUl3TV9pT2NMb1VaN0dWR2pIYVZJQkhWMktLeGZCY3RFa1FOdXEzMjhIbXI3UGw5V2tYQlJhem13YnpXZVNyV1o3V193TC0wTGtzWnhtUDJneXFZRklCRi1LVDJQNXByNmlrbVZMa3kzMU9DZUtrcDFsQlZiMEs3X3lKR2lmS09JQmxJb0ZnQ0xpbC1POG9nYXl3LU5IWWpyaXU2cGJfa2NfZkQzbE1B?oc=5",
     "impact": "📰 일반",
     "time": "11/27 16:17"
   }
