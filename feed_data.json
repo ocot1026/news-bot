@@ -1,5 +1,35 @@
 [
   {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "A $1,000 tax break is waiting in the 2027 IRS rules",
+    "sub_title": "",
+    "link": "https://finance.yahoo.com/economy/policy/articles/irs-rules-2027-let-keep-113500425.html",
+    "impact": "📰 일반",
+    "time": "11/29 06:17"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
+    "impact": "📰 일반",
+    "time": "11/29 06:17"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 중화권증시",
+    "press": "제민일보",
+    "title": "중국 증시 기술주 폭발적 반등…반도체지수 17% 넘게 상승",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tYW9JT1lBSUtLa21XNHhWT29MbEpEMlBEQUxTLW5CQVQxbDIyUGh3bkhwUUpkbEU4aDlIaW1RS3l6V29QdW1iLXJaNF8wOGtUMThqb2JNWXZXT240cnVPcEFwTVJSUQ?oc=5",
+    "impact": "📰 일반",
+    "time": "11/29 06:17"
+  },
+  {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "연합인포맥스",
@@ -2968,35 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSjV0elhVMzhhaV9jRVRPc2x0MnJMNmROaThZWjVTQTlFV1hNdzE1OXprcGM2ZWg1OHpiMVpyUG03bV9xTzR6c1NnZF8yaTNNd08yN09CNUdKZDNMU3RDVHAyS1NUZFVzXzZDNnF3Ynlxc2tkZ3R4VV9STS1STk45OXZkNFNVUEYxNldweGVrS2dzQUIydGNWaEgxX0NEQdIBsgFBVV95cUxNaVB5bUl3TV9pT2NMb1VaN0dWR2pIYVZJQkhWMktLeGZCY3RFa1FOdXEzMjhIbXI3UGw5V2tYQlJhem13YnpXZVNyV1o3V193TC0wTGtzWnhtUDJneXFZRklCRi1LVDJQNXByNmlrbVZMa3kzMU9DZUtrcDFsQlZiMEs3X3lKR2lmS09JQmxJb0ZnQ0xpbC1POG9nYXl3LU5IWWpyaXU2cGJfa2NfZkQzbE1B?oc=5",
     "impact": "📰 일반",
     "time": "11/27 16:17"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한겨레",
-    "title": "코스닥 급등 ‘매수 사이드카’…반도체 ‘주춤’, 로봇·바이오 ‘껑충’",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41QWI5R29NM0FVZmJDOElsWXdZVUIyd1k5bU40cXRnQlNLSmVtMHB3Ti1LYXRxZTVFUkFZSnBpaXlHYnNuNlJFLWJDemRabUQxMXVsX18yNDRiUy1MWTdweWNjZjh2dzQ?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "11/27 14:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 홈플러스",
-    "press": "YTN",
-    "title": "홈플러스, 오늘부터 임시휴업...본사 한쪽 '인수 공간' 준비?",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fVWpGRzdDVDZJclduUGJybmNwVll0Vm1DQ1l1c3FzR2NKZlJLTTR0VHhENnVFbGdEZmw3NFc0aW1ZVU1uTnoxOHJlUmNmaGNBRjk0cC1kbUNUVVFtQWc?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "11/27 14:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "검사·제재 쇄신안 내놓은 금융당국…정작 난제는 '후속 TF'로",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WaDlEXzR2RnhvbU50aGd1a3BYS3pScnZTU1FPd1pKci1UTVg4Rmc2RWg3Z0xXVE9ockRES3dvZUl3UENRSTlmdFdqX1RmVVRwX2c2MnRRYXhQbVZMT09sV3BOLVROTkI3RzdyUmgxN2w?oc=5",
-    "impact": "📰 일반",
-    "time": "11/27 14:58"
   }
 ]
