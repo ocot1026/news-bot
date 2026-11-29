@@ -1,6 +1,66 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "거래소 이사장 고사한 김용범…李대통령 \"증안펀드도 하자는 대로\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qaERrNFJ2VTJZT3JyV1oxY0lXdGtOVlB2OXV6WVVValpNak9XaDY4RFRCZGloVmk5c3duOHM0cU5PWjdCbDJBeldud3l5VF91RVlJbjdBYWF4dnhDeTFMUDgwOE5qQWNPQ29TcV93eHI?oc=5",
+    "impact": "📰 일반",
+    "time": "11/30 05:20"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "뉴스1",
+    "title": "기준금리 3.25%, 더 올린다는데…김영익 \"내년 하반기 인하 가능성\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rR3BwLWptTHFEUGdMaXR2YVlPOXYzS0V4a2ZCZ0luT2xlWEs3U1oyWGJIRFBTUjJHYjdxM21rdDN2X2NnZzlOajBlcDhfMXdfa2Q0QTdLWmJhYURnYmgwRzZn?oc=5",
+    "impact": "📰 일반",
+    "time": "11/30 05:20"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "코스피, 3%넘게 하락 마감…코스닥 2년 만에 최저",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9peW4xZGlLbDMtLTFHLWg4aHNMUkxxUGhNN0RSMjNWYm8zWlV6Y3dRTjAtalNBWDM1SGE4YnFEUmp0YkYyRnVpbW04SkhxWGhmLU1qVERNdktIMkk?oc=5",
+    "impact": "📰 일반",
+    "time": "11/30 05:20"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "이스라엘, 최초의 외국 평화유지군 가자 지구 작전 허용",
+    "sub_title": "Israel to Allow First Foreign Peacekeepers to Operate in Gaza",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-29/israel-to-allow-first-foreign-peacekeepers-to-operate-in-gaza",
+    "impact": "📰 일반",
+    "time": "11/30 05:20"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "칩부터 계산대까지 이번 주 주식을 움직일 수 있는 것",
+    "sub_title": "What could move stocks this week, from chips to checkout lines",
+    "link": "https://finance.yahoo.com/technology/article/nvidia-the-openai-crystal-ball-and-a-curiously-strong-us-consumer-what-to-watch-this-week-175846096.html",
+    "impact": "📰 일반",
+    "time": "11/30 05:20"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Seoul Economic Daily",
+    "title": "Bitcoin Breaks Below 80 Million Won as Stocks Plunge",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWm52T2MtWnFfejU2dXQ2b19HZllwLW1Qc2RONnhNRjNzQi1kWDhmei1pcjg3aWtNWE9zUkR0ZHVDRXBIRlAtTGNMbThSa3I1STEtaFVFa0Y1N0UxenlyM1lsbkFfQW54eDBJZTFmU2d6YzF3MDBwM0R4VzNKcm0xeUNDVTJPMC04TUFYX3RWbEw1OV94anYyNEl3?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "11/30 05:20"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 금융권",
     "press": "KBS 뉴스",
     "title": "금융권, 10조 원대 증안펀드 자금 납입하기로",
@@ -2938,65 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTFQ4TGI4QkF6TzYtT055d0N4ZjFpREF3dENsWU1VekpGU1VLcFd0VmNPVXRxMDhLQzJhdDBaM1ZIc1ZrTl9fNkJNUHcxUEExQTdoZ09zX1p2M3VQcjdrV1FiWXBmWk8xWmdmTHNMLWJtSzloZ2dfVV84M2NCNXdIN1JscWFmZDUz0gGcAUFVX3lxTE0wdjRFLXNjVFBCbXFRdkd1a1BubE43d0paVDJ4NE5nam5GeXVEd3ZTY0FHOWE0THhxZC1EMTdvYmkzWWVNNXBHdkYyNEZBN3JYRUFVVU5IaVlrV3V4NEt0d01MemRMRUpKenJCRm5MYVdEaDlXV09pN3J1cG1kM05LUjYySWFibmhPa0dNYW10RmRuU09vNmc0ZGVqRQ?oc=5",
     "impact": "📰 일반",
     "time": "11/28 11:19"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한겨레",
-    "title": "인터넷우체국 등기우편 고객정보 유출…하루치만 11만3천명 확인",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3eEo0bUtmVk5HaVNtQUcxZkV0aXZnZXA1Y1RQbllKdWRiWXVBTW5TNm9Lby0yeU9BNXExRUNwa2tNY3dBa1EwSkVEV0t6Q0ZiOFRtNEFDQzZ1WUtGeVNQUW0yamt6bHdEcWNHVXFHU0tzQQ?oc=5",
-    "impact": "📰 일반",
-    "time": "11/28 11:19"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "“너도 음료수 받았어? 나도!”…배송 기사들이 단체 회식한 사연은? [잇슈#태그]",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IdVdPcllLUHI5eFd2eTVveFUtY2lueFM0NVlqZGVqWG9TQllsRl9UbVVzVnp1RnFrSXo0OG5CSHo2b3BUaXo3dmZBMGRJSExtSjVBNGp2RkU4ZFk?oc=5",
-    "impact": "📰 일반",
-    "time": "11/28 11:19"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "월스트리트, 추수감사절로 단축된 거래 주간에 대규모 복귀",
-    "sub_title": "Wall Street stages major comeback during Thanksgiving-shortened trading week",
-    "link": "https://foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week",
-    "impact": "📰 일반",
-    "time": "11/28 11:19"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "미국인들은 그 어느 때보다 주식 시장에 더 많이 노출되어 있습니다.",
-    "sub_title": "Americans Are More Exposed to the Stock Market Than Ever Before",
-    "link": "https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "11/28 11:19"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KDI 경제교육정보센터",
-    "title": "美 과잉생산 301조 조치안 주요 내용 및 평가",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XN2QwdENDaXY0a2ZzQzM3WkZjcWNvb0J3RzNCclJOUTY5TnpUWXhrOEhkR18yVWZUa19zbllqb29Pd1BaU3UyanppSDJBMzZaaEtZZW5XRW5xYWlLdmFma0dyT3FWMTBpaUVj?oc=5",
-    "impact": "📰 일반",
-    "time": "11/28 09:59"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 S&P",
-    "press": "연합인포맥스",
-    "title": "S&P, 프랑스 신용등급 전망 '부정적' 하향…재정 건전화 경고(상보)",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xbEVUSHF1Mk9iWjVJdF9yZEdKV0NvendZQVdvSlZ0X3Fyc3BuNHhTWHN2dVF1Yko2UzRfWThURWF1NUt6RHROTnJzc3dOZV81ZnRWYlByb3RrMzdxemlkQml6U3djcW5TUk9GYnczODI?oc=5",
-    "impact": "📰 일반",
-    "time": "11/28 09:59"
   }
 ]
