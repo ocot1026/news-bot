@@ -1,6 +1,66 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "YTN",
+    "title": "젠슨 황 청문회 '생중계'...두둔한 트럼프도 '정조준'",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnV1psRk1hVHpPcTBqWXFfeEZ3TEF3V0Q0UF8ya1NiMGZuSW1sdlNkaDJ3ejdua2dhVUl0clk1eHVzVFNsMXF6VTNuYnhYelN0SXNfdnowMTJjQmtTUlE?oc=5",
+    "impact": "📰 일반",
+    "time": "11/30 03:14"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "李대통령, 美 반도체 과잉생산론에 \"모르고 한 소리 아닐 것\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByOHE0TlZxVnZuQm5EejQwa2gtYVpINXJiMEJvR3J5dG9IckVvQ084UUJIWmlPN1ByZXQyMU5qUWYtZ3NvbTJwc0twcVRtT09EUms3bnZJRDFlVmNBbHBnSFFZa3RPR0UwWFNUREk5YVk?oc=5",
+    "impact": "📰 일반",
+    "time": "11/30 03:14"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "인류의 주식은 미끄러지고 있습니다. 다음에 수행할 작업은 다음과 같습니다.",
+    "sub_title": "Anthropic stock is sliding. Here’s what to do next.",
+    "link": "https://finance.yahoo.com/personal-finance/investing/article/anthropic-stock-slips-further-below-ipo-price-should-you-sell-hold-or-buy-the-dip-153539051.html",
+    "impact": "📰 일반",
+    "time": "11/30 03:14"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "인플레이션은 AI 시대의 60/40 포트폴리오를 파괴하고 있습니다.",
+    "sub_title": "Inflation is breaking the 60/40 portfolio in the AI age",
+    "link": "https://finance.yahoo.com/markets/article/why-the-6040-portfolio-feels-broken-in-the-ai-age-chart-of-the-day-132431758.html",
+    "impact": "🔥 주요속보",
+    "time": "11/30 03:14"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 중화권증시",
+    "press": "뉴시스",
+    "title": "[올댓차이나] 홍콩 증시, 중국 경기선행 불안에 사흘째 속락 마감… H주 3.2%↓",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95MUo2SzVXdzVtS1JrcUdQUXduV21jRXVBSWcxdkM0d09uR3B1dUhpZkNuR3BjTS1MS0xBREtGZzdZYjQtZ2tWcHhqYUFBTkVYZ1NhUVU2SDdpOXlJLWc2VdIBeEFVX3lxTE5odVU0UGNwOUdscWdQVGcyYXdsY0o4RXZ4QU5PaTE0SUZOMWltbjU3WWY4dkJpYTAtbDJSUWltNnFOZE5wRGhuRWZMcWs1Smw0a3RheGhyeUdVb3lqTE5qRXFiaDRXYktDdkRta1lRT3R4bkt5V1k3Wg?oc=5",
+    "impact": "📰 일반",
+    "time": "11/30 03:14"
+  },
+  {
+    "category": "EU",
+    "tag": "🇪🇺 유럽증시",
+    "press": "Chosunbiz",
+    "title": "AI 쏠림 피한 글로벌 자금, 韓·日·대만 떠나 유럽으로… 스톡스 600 ‘사상 최고’",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSjV0elhVMzhhaV9jRVRPc2x0MnJMNmROaThZWjVTQTlFV1hNdzE1OXprcGM2ZWg1OHpiMVpyUG03bV9xTzR6c1NnZF8yaTNNd08yN09CNUdKZDNMU3RDVHAyS1NUZFVzXzZDNnF3Ynlxc2tkZ3R4VV9STS1STk45OXZkNFNVUEYxNldweGVrS2dzQUIydGNWaEgxX0NEQdIBsgFBVV95cUxNaVB5bUl3TV9pT2NMb1VaN0dWR2pIYVZJQkhWMktLeGZCY3RFa1FOdXEzMjhIbXI3UGw5V2tYQlJhem13YnpXZVNyV1o3V193TC0wTGtzWnhtUDJneXFZRklCRi1LVDJQNXByNmlrbVZMa3kzMU9DZUtrcDFsQlZiMEs3X3lKR2lmS09JQmxJb0ZnQ0xpbC1POG9nYXl3LU5IWWpyaXU2cGJfa2NfZkQzbE1B?oc=5",
+    "impact": "📰 일반",
+    "time": "11/30 03:14"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 금융권",
     "press": "Chosunbiz",
     "title": "금융권, 10조원대 증안펀드 자금 납입 결정…20조원 확대도 검토",
@@ -2938,65 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzaTI4a2RqQ0JwV04yV2JGM1NaQmZTbC1RX2ZRNkZGX2dva1JfcWFaZVoyVHNGSWpqX0FUejZVODlNaUdqQjMyTUxqWmIxQVdGOEE?oc=5",
     "impact": "📰 일반",
     "time": "11/28 09:59"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "중국 당국, '증시부양' 메시지에 주요지수 2년 만에 최고상승률",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iVGdwbElYcnhFNTREZDVhaHFMRlBKUEU3bUhLQWVTdUNtWlg1LUxJMjFPaThNX0NSVElVbkVfQ2pxVzI1ZmRqeXZ2NmNmT3BSWWQ2OS1kYzVFdXV2SjhZLUx1WEg2RkNQckp2SjgyV3lJTTR60gF0QVVfeXFMUEVteEZzYk92ZmxlQXY3cTFKQ1pBT0J2c1cxMklpMVk5ZW92cXk5NzdPTkZkOFZGWTBfS3ZJbXo2SGZxQWNudmZxWTFiWUNDbXNoYmJVWHNyNzNIWWZJcmlMQzJPNGYta2RUUUxGb2ZWLUdxc3A?oc=5",
-    "impact": "📰 일반",
-    "time": "11/28 08:46"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "WSJ \"가계소득 감소·성장 둔화, 프랑스 반정부 시위에 불 댕겨\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5na0hMb3YzQUlucWRqV05SaE5fc3U0cGR3MVlqV2FveGJRaVdwMGd6YnpYY1ZoV3dCOXVSVnJHYnFUTGNXRWZLYm4wQjEwazNBLV9IZklZOVFvWjN3QVhyOVN0cFFOd3JjQmNWWjZJWk1vMFIw0gF0QVVfeXFMTWZQZnVlOEIySV9ENFJCaFRSc3NNTUMxMTR3T2dSNXdrTE5yUmxzX1dWSXpSNWNQUHBQRlZyY0pveTF6Y2JzYXhfVEZ2a0NWTHVZQzMxWjA2QU9QdXpZLXVfb1cybkM2cVptUHdHdnBOS2pVRkc?oc=5",
-    "impact": "📰 일반",
-    "time": "11/28 08:46"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "'방공레이더 지휘통제' 미 공군 핵심 시스템까지 해킹에 뚫렸다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jemw2aW04N1dfZHZaTlFTUFJhZURYanRSNHFxZVpRSWdoUEhJWHdGN2xRamNnNDVLT05PM2RQTDJlY1VmLXdqcnVpOWxDOFNrdEswcTltTE0xU1RvWi1fZng3REc0RWtpeVFWM3NXZ2NuaUdu0gF0QVVfeXFMTXJHaXJRd1RRYUIzTkdLU2xDTEstV05CYkR6M0l4a1Y5U1JZcG1rczVodTVBUnZheFV1emg3VVItUkNqakxXYVZaQlBmOXVfeXNPdXJiek5SOWJvMGhuX0tTSTBTNFQ2eGRodk0yM2I3ZXltTE0?oc=5",
-    "impact": "📰 일반",
-    "time": "11/28 08:46"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "매일경제",
-    "title": "국내 주식투자자, 10명 중 7명이 “손실”…상승 전망 묻자 37%만 긍정",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CRkczZzJWUWZraWM1ZlJsalF2REVPQ25oaDljenlPdUZkdldPWUlKRWdMTUhNcWw3a3hVYTFPbFlyZjY0OGpYZVRqOUVIaHNOdXdqZmNB?oc=5",
-    "impact": "📰 일반",
-    "time": "11/28 08:46"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "NBC Pulls an Ad That Some Described as Antisemitic",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html",
-    "impact": "📰 일반",
-    "time": "11/28 08:46"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "“젠슨 황 불륜 상대와 연계된 중국 데이터센터에 엔비디아 블랙웰 설치”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qU04wUGZ6S1N6TC1samtwbHgtSzB4Rm9TaW9zTFFvN2N0N21meVA0U3RqaHhRTjN3RzBHa3FEUzg5a1VWM0N2cXh0ZTV3TTdnZzVFc3RMdUZLUXM?oc=5",
-    "impact": "📰 일반",
-    "time": "11/28 07:51"
   }
 ]
