@@ -1,5 +1,75 @@
 [
   {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "중국은 미국의 '슈퍼빌런'이다: 브라이언 마스트 의원",
+    "sub_title": "China is a ‘supervillain’ for the United States: Rep Brian Mast",
+    "link": "https://www.foxbusiness.com/video/6409059140112",
+    "impact": "📰 일반",
+    "time": "12/01 08:40"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "S&P 500이 3개월 연속 손실을 기록한 후 주식 선물이 상승했습니다.",
+    "sub_title": "Stock futures rise after S&P 500 posts third straight monthly loss",
+    "link": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+    "impact": "📰 일반",
+    "time": "12/01 08:40"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "저는 73세이고 내년에 RMD가 $88,000가 됩니다. 어떻게 세금을 낮게 유지할 수 있나요?",
+    "sub_title": "I'm 73 with $88,000 in RMDs coming next year. How can I keep my taxes low?",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b4424676-eecd-4c2b-9411-eca501259af2&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/01 08:40"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "백악관 동맹국이 곧 감시자 역할을 맡을 수 있음",
+    "sub_title": "A White House Ally Could Soon Assume Watchdog Role",
+    "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
+    "impact": "📰 일반",
+    "time": "12/01 08:40"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Google과 제휴한 선불 에너지 거래가 지연 후 10억 달러 삭감되었습니다.",
+    "sub_title": "Google-Tied Prepaid Energy Deal Cut by $1 Billion After Delay",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-30/google-tied-prepaid-energy-deal-cut-by-1-billion-after-delay",
+    "impact": "📰 일반",
+    "time": "12/01 08:40"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "TRADING DAY AI 거래는 멍든 한 달을 최고치로 마감합니다.",
+    "sub_title": "TRADING DAY AI trade ends bruising month on a high",
+    "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-11-30/",
+    "impact": "📰 일반",
+    "time": "12/01 08:40"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "유럽 ​​주재 미국 최고 장군, 젤렌스키와 안보 보장 논의 위해 키예프 방문",
+    "sub_title": "Top US General in Europe Visits Kyiv to talk Security Guarantees With Zelenskyy",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-30/top-us-general-in-europe-visits-kyiv-to-talk-security-guarantees-with-zelenskyy",
+    "impact": "📰 일반",
+    "time": "12/01 08:40"
+  },
+  {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "KBS 뉴스",
@@ -2928,75 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVb3ZiQVNoQlZLMVJkZXgzZWdJTHM2NkVrMkpZd2JmSmRuRWEtNUlWdV9PSWpxUkpTSGhnbTBWc1hBcGZIZVJMXzdNakdLSUhkWFROZUFjdHJZM1lRNHU3OWJ4WFlMaVlMQlBlMEtERXg?oc=5",
     "impact": "📰 일반",
     "time": "11/30 08:16"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 디티에스",
-    "press": "Chosunbiz",
-    "title": "[특징주] 디티에스, 코스닥 입성 첫날 100% 급등",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQUtJdnptSVpaYml6dUYwLWlmQm93Ry1aZExBeWJYa2FzWTR5ZUo3cm9ZLVhxS0dTVlJXYmpzVHZxQmwySEZsQWM5b1hqbXkwTFFZV0JZWW9RVmloX3NHV1NBMkV2a3JuY3ZFYWhvdy1oMmE0cjdTR3dOV3liYlpvM21KUFhzQUxO0gGcAUFVX3lxTE5uVnJiY2YxaDBtZ2RHV1JQQ0dub1dFSmVWTTNjbzJ6WV9kWC1Sd01XVFdYUVNxS3dOMnEyY1ZaUUZmUzU1VExDVG90QkRkeDBRRjJWMG1rY1ZwVC1BTEp0NlBuVUtLM3c2R25wOWo4MWtMV3B4UVNOYnBCZmk4cHJnTnp3Q2hPTHRPclpFanhQdTExMlIwY3ctS2xGbg?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "11/30 08:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "월스트리트가 지난주 반등을 바탕으로 나스닥 선물을 소폭 상승했습니다.",
-    "sub_title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce",
-    "link": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
-    "impact": "📰 일반",
-    "time": "11/30 08:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "브라질의 월스트리트는 은행원을 내부로 끌어들이는 데 푹 빠졌습니다.",
-    "sub_title": "Brazil’s Wall Street Revels in Getting Its Banker on the Inside",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-29/brazil-s-wall-street-revels-in-getting-its-banker-on-the-inside",
-    "impact": "📰 일반",
-    "time": "11/30 08:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "경제 캘린더: 고용 시장 데이터에 있어 중요한 한 주입니다.",
-    "sub_title": "Economic calendar: It’s a big week for job-market data",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=95c0ea13-8ad2-4f4d-96f3-a0d06fd565d2&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "11/30 08:16"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "마켓인",
-    "title": "'젠슨황 복귀'에 日닛케이 3.9% 반등…\"AI랠리 부활은 아직\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42bXlEVjBlRzYxN1BUWmNXM29nbXFrY21LbzFPTDRQTFBIUlhWZ0xFdWtva1pnWWR4VWppSXhva2xibDUySUxUTkxGYWd4cVFuaXQtZ0pteHBlN0pXT284dkFLWjBYMVZYcG1ZVmdldHdnQlU?oc=5",
-    "impact": "📰 일반",
-    "time": "11/30 08:16"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 닛케이",
-    "press": "KB Think",
-    "title": "[도쿄증시-마감] 닛케이, 앤트로픽 IPO 흥행 기대에 상승",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jbHZGUUkweXM3Vm01TUdla1VUZ3BwdF9IckNfLVRPWUt5SDhYbGVmUW0yS01yS0U0cnEyby10bjFkc0Etenh4QzVNSVQ4LUdnMWlFOC1rV1FYMm1kZjlRaG1mUU5jSkhvS2VGRkFmTE82Zw?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "11/30 08:16"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "주간조선",
-    "title": "9440억원 다 주겠다는데…노소영은 왜 최태원의 제안을 거부했나",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFUVRyMkl0T3hqMUZ6SkxSZi1RSGRhSDE1VjBxUjl6YjJuZUFlc0VkTjlGSWp4ZlVXYXZ6OGh6NWpwN1RvM2tVd0lfdmtNVG5kMlNzZDZkRU02blUyRzBOdEdmY3p2eWxRMnVz?oc=5",
-    "impact": "📰 일반",
-    "time": "11/30 07:19"
   }
 ]
