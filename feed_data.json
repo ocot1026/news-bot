@@ -2,6 +2,176 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "'가짜 뉴스'라더니…젠슨 황 \"엔비디아 칩 中 우회반출 인정\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tRmZxdG1sWjRYckFGaWxlMmFveEU1OGl4TGFBN0ZTTDROX1RoblZJVFdKR3FacXFFVnZqY0JJVHN2ckM3eWhqc3FZQmRERXNVUkNPSkNVRVlRQQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "DL이앤씨 본사에서 ‘인간 CCTV’로 발령…구조조정 예고편?",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XdHhhckFPYjRmSndiM2M1VXY5UVJxVms1U3l6b1hudGxxbEVlRXBXX0FPMFJMcVNKRktEcjJmSUZ6cUtCemdNUU00cXBNYUpsX3hWSkhpbjBFY1ltTHVwS0xKczVpQQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 뉴욕증시",
+    "press": "연합인포맥스",
+    "title": "뉴욕증시, AI 관련주 매도세에 혼조 출발",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hT1otV3ctREFuRV8zS0xTY3VrUFZnV1FsSEpGb0oydE5DZUNCSHdWWk0tVFhlMnY2Szl6NnVrVENNaXc4VFkxcXdwRjNfTFgydTJ4N2tCdENmUmI2dW44LThVaV9xVjEtYVdKeEYxa1o?oc=5",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "뉴스1",
+    "title": "워런 버핏이 아내에게 한 유언…\"현금 90%, S&P500 펀드에 넣어라\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9La1hHai1OOHVHMk4wU2duZWVqaGd1MUZiNGhxWERHajhNcGg5OFlMQm1Ka0NVbktwMlRfSVFuR2ZISTRHQ0dMeFBqNjFFOEZEb3BVTER0VjFpcllM?oc=5",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "한은 경기본부도 \"반도체 파급 '아직'\"…가격 주도 호황에 시차",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfcUhjMzlKdTZ0c21meDBGazNRb0NSQmdmWjlheW96OXZjQUxLenh5bFZKVkd3MDZ4Vkczdmg5TV9lU1ItMUZrMGZpelBKcWRFX0Z6Q1BnVjJGcnpNZWV2SVdvdkN5dWdXcC1kSUNpUUc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "엔비디아 CEO 젠슨 황(Jensen Huang)이 목요일 공개 상원의 심판을 받게 되면서 무엇이 위태로워지나요?",
+    "sub_title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling Thursday",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7bcccfbc-4f67-42a4-977b-fb3fa1aa9c54&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "워렌 버핏의 죽음 이후 버크셔가 마침내 배당금을 제공할 수 있을까요?",
+    "sub_title": "Could Berkshire finally offer a dividend following Warren Buffett’s death?",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c49f32b8-36b0-4ba9-a650-6c9c72ca9fa3&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Citadel Securities의 Rubner는 반등을 위한 준비된 주식을 대패했다고 말합니다",
+    "sub_title": "Citadel Securities’ Rubner Says Rout Primed Stocks for a Rebound",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/citadel-securities-rubner-says-rout-primed-stocks-for-a-rebound",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "워렌 버핏과 찰리 멍거가 역대 최고의 비즈니스 파트너십을 구축한 방법",
+    "sub_title": "How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
+    "link": "https://www.wsj.com/finance/investing/how-warren-buffett-and-charlie-munger-built-the-greatest-business-partnership-ever-26c911de?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "리처드 웨이즈가 사망했습니다. 그는 한 번에 하나의 박스 세트로 음악 역사를 만들었습니다.",
+    "sub_title": "Richard Weize Has Died. He Made Music History, One Boxed Set at a Time.",
+    "link": "https://www.nytimes.com/2026/12/02/arts/music/richard-weize-dead.html",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Jensen Huang이 Nvidia 패널에 깜짝 등장하여 자신감을 표시했습니다.",
+    "sub_title": "Jensen Huang makes surprise appearance at Nvidia panel in display of confidence",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=60e744ba-0835-4a32-ba9a-3f0d10f804c6&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "워렌 버핏은 건물에 자신의 이름이 필요하지 않았습니다",
+    "sub_title": "Warren Buffett Didn’t Need His Name on a Building",
+    "link": "https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Ro Khanna는 의회의 거래 금지를 지지하면서 4,787개의 주식 거래를 공개했습니다.",
+    "sub_title": "Ro Khanna disclosed 4,787 stock trades while backing congressional trading ban",
+    "link": "https://www.foxbusiness.com/video/6409167745112",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "패널리스트가 엄격한 SEC 규정을 강조함에 따라 의회 주식 거래 금지 논쟁이 심화됨",
+    "sub_title": "Congressional stock trading ban debate intensifies as panelist highlights strict SEC rules",
+    "link": "https://www.foxbusiness.com/video/6409165848112",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "워렌 버핏의 애플 주식 매입 전략 - 리즈 클라먼(Liz Claman)",
+    "sub_title": "Warren Buffett's strategy for buying Apple stock shared by Liz Claman",
+    "link": "https://www.foxbusiness.com/video/6409165633112",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "상원 의원은 피크 시간대에 FAA 실시간 시스템 업데이트를 비난합니다.",
+    "sub_title": "Senator slams FAA live system update during peak hours",
+    "link": "https://www.foxbusiness.com/video/6409163600112",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Jensen Huang은 Nvidia 컨퍼런스에 도착하여 CEO로 복귀하게 되어 '좋다'고 말했습니다.",
+    "sub_title": "Jensen Huang arrives at Nvidia conference, says it's 'great' to be back as CEO",
+    "link": "https://www.foxbusiness.com/video/6409162084112",
+    "impact": "📰 일반",
+    "time": "12/03 06:02"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "KBS 뉴스",
     "title": "‘스시자로’ 행렬에 놀란 일본…“필요 이상 처방 부적절”",
     "sub_title": "",
@@ -2828,175 +2998,5 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-01/hertz-said-to-make-payment-on-its-200-million-bond-due-tuesday",
     "impact": "📰 일반",
     "time": "12/02 01:38"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Venezuela’s Largest Nickel Mine Draws Competing Foreign Buyers",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-01/investors-compete-for-venezuela-s-largest-nickel-deposit-near-caracas",
-    "impact": "📰 일반",
-    "time": "12/02 01:38"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Kazakh Wealth Fund Buys Back Coal Mine Stake as CEO Detained",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-01/kazakh-wealth-fund-buys-back-coal-mine-stake-as-ceo-detained",
-    "impact": "📰 일반",
-    "time": "12/02 01:38"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Bloom Surges on Deal to Supply Power Systems for SpaceX Project",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-01/bloom-surges-on-deal-to-supply-power-systems-for-spacex-project",
-    "impact": "🔥 주요속보",
-    "time": "12/02 01:38"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Nvidia CEO Jensen Huang testifies before Congress",
-    "sub_title": "",
-    "link": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html",
-    "impact": "📰 일반",
-    "time": "12/02 01:38"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Trump reportedly wants a U.S. stake in Nvidia. How past bets have paid off.",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a83b4f9c-5a06-4745-b489-532b2afe27c4&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/02 01:38"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "California Sues Berkshire Over Alleged Gasoline Price Rigging",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-01/california-sues-berkshire-over-alleged-gas-manipulation-scheme",
-    "impact": "📰 일반",
-    "time": "12/02 01:38"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Nvidia CEO says he 'did not believe' Alice Huang was Chinese spy",
-    "sub_title": "",
-    "link": "https://foxbusiness.com/business-leaders/nvidia-ceo-says-he-did-not-believe-alice-huang-chinese-spy",
-    "impact": "📰 일반",
-    "time": "12/02 01:38"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "US Factory Activity Holds Strong on Pickup in New Orders",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-01/us-factory-activity-holds-strong-on-pickup-in-new-orders-hiring",
-    "impact": "📰 일반",
-    "time": "12/02 01:38"
-  },
-  {
-    "category": "CN",
-    "tag": "🇨🇳 중화권증시",
-    "press": "뉴스핌",
-    "title": "항셍테크가 바닥을 기는 동안 中촹예반이 2배 치솟은 이유는",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Fb2V0RHJPQ0NEa2ZkNWVlX294Zm5reEt4dmViLTBTX1MxSjNWMmhYQjRJOURwdmtCN1JoUXdQc1pCM3BfSTBXZnhKRVd2T052SjZGZHdUYldaeklK?oc=5",
-    "impact": "📰 일반",
-    "time": "12/02 01:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "11월 수출 1,216억 달러 '역대 최대'‥올해 누적 수출 사상 첫 1조 달러",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yQ1VkZmliUlJwLXFYUXRVZ0xWZW1CMndGY1V1QkRsRHNFOFpXUU53LUYxUncyZmg4X1Fxa29kb05uOWlSaHEwZ0JJLTc1R0Z1SlJFSzQ1TnVSb3lVOXMwYmRhRDlPWnZfQjF5b0JSOFhMT25V0gF0QVVfeXFMT1RyUUw5ZmxsU2g0UUtKRkJIS19EcVhMYVJTMU83eGN1d3ZvSE9EMEpuNmxZQXVyVWVVZXQ5NWdqRU96NjJ0Q3UtUzlZQXBlN0NyWS1Fb0NwWkNWejhjX1BrRmpxd3hWQmdsM3daMzItTGlpYzE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/01 23:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "JTBC",
-    "title": "[속보] 김정은 차량, 중국 인민대회당 떠나 북 대사관 방향 이동",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IWUM1Z0RSVFpBRG80MGhSeEYzemttQ09lSk9EMnl0TXBPMzVDY3lDNUdGQ1VGcy05QWlYQm5EcjFNVXdiUU5aMVc4bDJJbmxlYjd2cg?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/01 23:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "서울시 공무원 시험 고득점자, 1년 새 3배 늘어",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaU2JudHgtWkRIMG9PX3BYTVJQbGs2OU9BSVAwUlZIM0xqTFFlZjc4V0FjZWdrdGwzWmxZc3lYZURjWkJndVVRWEtjVWxIZGxnRWtkVWM4V3pPUmM?oc=5",
-    "impact": "📰 일반",
-    "time": "12/01 23:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 말레이",
-    "press": "KBS 뉴스",
-    "title": "말레이, 미국에 엔비디아 고객사 명단 제공 요청",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YcnRmZVlDeXduU2lPbzA4YW5yZVpzcmpBMmJMSDdCWmlvMEJFaFBaZy0zdU54SUU3SXVla2RSOFlNYS1JbmNJQ2F0dHhMZERZVm1XOUhTZERXZVk?oc=5",
-    "impact": "📰 일반",
-    "time": "12/01 23:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 산업장관",
-    "press": "MBC 뉴스",
-    "title": "산업장관, 손실 보전 관련 \"이익 모두 보장은 고통 분담 무색\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aZ1VYNlNTYXRfbkxBVkRUbDlCVWd6OW1ObERERXNfbDRtVkIydURnajlFQmlGY3RPcmZEZnczcDQxaHA0Mld4TVE3THBhN1FGRS1lU3hHek45OGhzTlhWekQ0M0REb3hmZ2pZd2lNbFp4Zm5l0gF0QVVfeXFMTWtzMnBPSzJvSVV0UVZNOUswNEs5S05ZeklHYjFidWlrVWphc29pbmhiZ2tNblZGZDctWTRHRm93MzlDTll6MGowOUY4aExxTHk5QXRDeV8tTkR6MTAxSDBMZmx4VkRRUksta2hpMUR3MVpzU3I?oc=5",
-    "impact": "📰 일반",
-    "time": "12/01 23:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "금융정보업체까지 뚫렸다…거래소·금투협 이어 에프앤가이드도 연쇄 해킹",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5LVhEWVZmaHB4WUdQUl91YURycEpJdDZROHR3ektkbm5FQTMxMy1xWXFicUhwS1BuWjFhYVNyeDZDNjdHODl1dzRPdUNrMnY0YXBtX01pb01TTTdDOUYtZXV5X3JGSXhvc0VGNngzRVU?oc=5",
-    "impact": "📰 일반",
-    "time": "12/01 23:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스",
-    "title": "젠슨황 美하원 청문회 정보委 제외…여야 4명만 비공개 질의(종합)",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85NEJTOVU0WERyWTNMQWU3M0dNWTVOYjZOTm9wZkFOeGRKZDJJeTkzSlY0UHlPTE43dWV5Tm9lbXFYRlY5Z3hFMVZUWC03VzZ1d09sWENjLWU4a0XSAWBBVV95cUxNUzRnVkxab1FDQkFpVlhlUmdheUhEakowNjRVdmNtMV8xUXloTWViLVYtVm55QUpVbGZKZXh0ejZOelp5RjBHVFk4aG9KOGgzV2otQzYwR2VzcVI2bVRfc0M?oc=5",
-    "impact": "📰 일반",
-    "time": "12/01 23:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 삼성SDI",
-    "press": "전자신문",
-    "title": "[ET특징주]삼성SDI, 코스피 반등에 상승세",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FNUZDN21rR1c4RnYtWm5PeHYwbW4wc3Z0VDY0d0xaVEdFcUFRQnJsMXE0UGFkVllFZUpnZGtMdzZnUVBVLXRPdVRzWnY1UQ?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/01 23:41"
   }
 ]
