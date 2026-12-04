@@ -1,6 +1,166 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "YTN",
+    "title": "트럼프도 젠슨 황 지지 철회?...정보위도 청문회 예고",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85NXZmVGE4ME9QNzQ1bzd6OHhVZU5xVGxSdE9VbFFtTU5heG9FdTdCYVU1aXA3S0lUcnVDRmh4Qk1SNDBaX3I3eDFwcHRDdXhkNlJSTW9kNFpiR2FKaFE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "WSJ \"오픈AI 매출 두 달째 제자리…4분기 내부 목표 20% 미달\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43SndMZGtEb29sd241aFgtRUJpVkM0ZWg4QnR4ZnA5SFUtbDJWY2E5Zk1Ba2tfMkZDS2dNZ0JFUHc1bGt3M2VfSkloZUpHSmVuRGZxVmQ1SzRUdw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "네이버페이 머니스토리",
+    "title": "코스피 5,500선 돌파, FOMC 피벗 기대와 AI 보안 경보",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zZWlTaGx6UnEyOXpxbTN0Q3ZVUDhGV2stc0l0Vm1GdVg1TGlkYzdlTVhyNFRCQWRaZU5tS2Jrd29OZEVsTXNmMXFMUVBzOFItQUFqUzFpeEk4QQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "‘스시자로’ 되팔았다간…징역 5년 또는 벌금 5천만 원",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52WnhGNF9xaWV4TmhOOGNobjJfVDF2cU0yRjBfcTA1T2NmcGc5bUF5MHRYN2tkc0xOQnBPWWd1MVRhRjlvQ290NWxkcEk1bElhY2d1U1RDQjNTRVU3SDFJdjdxcTI4UQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국무역협회-KITA.NET",
+    "title": "3분기 산업대출 34조1천억원 증가…3년 만에 최대폭",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMFJYZ3gtSDZKTXJnbXExVkN2T1VoTDBwOUhwSDd4VDN3WGIwMGd4OVJ4Q2ZWdjFpMlFidkw2aWpoM0RES2ZvbHNaY0RSS2dfZ2VuaVIyUVN3ajdwcWp6Z2FhejE0T2FvN29RdmNHQ3F3S3liSTZYcGRwajlZQzZYS1VFYjc4Qi1NMi00bUdqRXk5c0NPVEdzbXVaZi12ajlfczg3QlFZYVhsU3NpNU53VGFlYTh2YVNYYmtmc2ZraERWajg4SGFMelN3N3FKZ1ZDQmZ0YnZR?oc=5",
+    "impact": "📰 일반",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 코스피·코스닥",
+    "press": "재경일보",
+    "title": "코스피·코스닥 주가 급락…매도 사이드카 동시 발동 : 한국증시",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKRk9qekw1ZGNuOGtlR2RIQU1XWGJRanBHQmg1Mm9NR1VNTTNOV1o2VHFkQmgyNmZLY0NJemkyYlNsZXBncGJfMXlIdw?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Jensen Huang의 공개 심문",
+    "sub_title": "The Public Interrogation of Jensen Huang",
+    "link": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+    "impact": "📰 일반",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "탄탄한 노동 시장은 연준에게 인플레이션에 집중할 수 있는 유연성을 제공합니다",
+    "sub_title": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
+    "link": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
+    "impact": "📰 일반",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "최신 정보는 다음과 같습니다.",
+    "sub_title": "Here’s the latest.",
+    "link": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-latest",
+    "impact": "📰 일반",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "최종 요율 계산",
+    "sub_title": "A final rate reckoning",
+    "link": "https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-04/",
+    "impact": "📰 일반",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "OpenAI 보고서가 AI에 대한 우려를 다시 불러일으키면서 월스트리트 선물 후퇴",
+    "sub_title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
+    "link": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/",
+    "impact": "📰 일반",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "블록버스터 IPO는 주식으로 시장을 가득 채울 것이라고 위협합니다.",
+    "sub_title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
+    "link": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
+    "impact": "🔥 주요속보",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "오늘의 주식 시장: OpenAI Sparks의 성장 둔화, 채용 보고서를 앞두고 기술 슬라이드",
+    "sub_title": "Stock Market Today: Slowing Growth at OpenAI Sparks Tech Slide Ahead of Jobs Report",
+    "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026",
+    "impact": "📰 일반",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "유럽 ​​매수를 중심으로 주간 자금 유입이 글로벌 주식형 펀드로 복귀",
+    "sub_title": "Weekly inflows return to global equity funds, led by purchases in Europe",
+    "link": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/",
+    "impact": "📰 일반",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Seoul Economic Daily",
+    "title": "Bitcoin Breaks Below 80 Million Won as Stocks Plunge",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWm52T2MtWnFfejU2dXQ2b19HZllwLW1Qc2RONnhNRjNzQi1kWDhmei1pcjg3aWtNWE9zUkR0ZHVDRXBIRlAtTGNMbThSa3I1STEtaFVFa0Y1N0UxenlyM1lsbkFfQW54eDBJZTFmU2d6YzF3MDBwM0R4VzNKcm0xeUNDVTJPMC04TUFYX3RWbEw1OV94anYyNEl3?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "EU",
+    "tag": "🇪🇺 유럽증시",
+    "press": "뷰티경제",
+    "title": "화장품 수출 14.5억 달러·3분기 실적이 갖는 의미?",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95T3EzNC1aLVpSMEhRNWtPQk84Wnh1UlhxT1lyT2kxSmdyX1UtOGN3a09HNE1zRWxPU004bzc3RlhxcDQyWWQ1QXpHZ05sQl9aSDdNbWtFWVM0TVpMbVNLUHdpNTJhQmt3UUE?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/04 20:27"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 오픈AI",
     "press": "연합인포맥스",
     "title": "오픈AI 실적 우려에 亞 증시 급락…나스닥 선물 '뚝'(상보)",
@@ -2837,166 +2997,6 @@
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jZEtRUndXcHV3TkRJNmMzN2N1OWpnQXZ3Vng5S2xaWTc5WFhhS242eWtJYXkyNGt3TDhUR0dQRF94b3hZSWhvTjRuQ241dnFQTlBCeS1PZndHRlUzcGNvaXhvX2M2cThFWWEySEpQdzlfUQ?oc=5",
     "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "한 총리 “2030년 국내 전기차 생산 2백만 대 목표…선도국 수준 자율주행차 상용화 2028년까지”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kU29MNXZhOGdyZmgybjJlVjRZZDA5b0pRdDg4ajQ0Ymk5QTBVTHJ2N2l6cE5xYmotaklEal81cnFOc3FQV2xxWTZER2RCSjlhdV81bFhlM3JkdHc?oc=5",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "네이버페이 머니스토리",
-    "title": "뉴욕증시 혼조, 기술주 밀리고 헬스케어·금융주 올랐다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iNUlsR01iRWJHMXlSaWxNSkZPNHRCdjhpV2tOUkdJbzlDU0hzbko0OTZNNGJyN1FJdV9BU2xqSUctTXM0VkpQb0prU05tXzVjTXdNQ3RTdnk?oc=5",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "머니투데이",
-    "title": "젠슨 황은 환호 속 복귀했는데…돌연 모습 감춘 '불륜 의혹' 女부사장",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kQnZPNlNrdnIyR0ZrallraFJfbTY1S1BJVDJoS0hUM01NY01HTDJ2bWdSYkZWZVpxdUJBeUhBZ0UzcDhXdUx6Y3dqejZuQXY1dzhlYm5qRFBINEVFYy12c2ZtNHVhVUNj0gFuQVVfeXFMTUhMOVJORVpaZlZndDJnUVhRT2xmRWQ4bU54dnM4dHZLa3J2cU9UajNrb2R6R3kyY0RSOU5QSE5NY3phX2FQUFZTd2ZUUTZGMlZFRHhIWUZFQzJFd2NKN19ITHZac2lfbmxRTUoyYUE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한겨레",
-    "title": "미 정부 “AI, 암호체계 안전성에 영향…양자내성암호 전환 서둘러야”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DRzYtQTVBeVg5c2FkTG1aSjF4cWtCeENERUhhX01mRHVDTDNvOHh4N2c2N1ZaZzhGREZkMTJ2Nzh0WklUYW5fOUNtQzl4RmJSM21OQXNBdmtFTFV4c1F5ZUVrLUxQQ0ZMb045Y04yQQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "자본시장 대전환위에 행동주의 전면 배치…트러스톤·얼라인 대표 합류",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VRGNYZ2QweTZDaUJKS1ExNlEtV3UyMmo2TUg4eVJVNXl0Vy16Zm5nZTNuTWhQckN6dWl5WDZ6OU9pMzRmWThXeFpGbDVqZmNXTmlXVWVvVnNLRXJxMDFPOXFzYS11UWppTV9jc29mVmY?oc=5",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "뉴스1",
-    "title": "의대 출신 20대가 만든 AI 비서 돌풍…카드업계도 움직인 '피클' 뭐길래",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aYmYzd3ZyYUEzOC1zWmZnOVo1TERibzdiLXJVdFE2c3JXeXk1UXZzSHFzcWhXckhiNmlZb2NVWTY5MnpFaWIwbDR2bTdMdU9EbG5aOElpVmN6aC11ZHZHa09B?oc=5",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 밸류업",
-    "press": "이코노미스트",
-    "title": "밸류업 공시 상장사 800곳 돌파…전체 시총의 82.5%",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DUHg0NGVBcUk0TTdrMl9Lck1KejFGalBzb1RpWkJXQzk0QWwxV3Y5Rks3MnM2anpMYzYwVndidlF0TlBobEw5aGlETndwX2FBbXgxcnByaVNtYjJIa0NKNVV3?oc=5",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "European shares gain on industrials, tech boost ahead of Huang testimony, economic data",
-    "sub_title": "",
-    "link": "https://www.reuters.com/markets/europe/european-shares-gain-industrials-tech-boost-ahead-huang-testimony-economic-data-2026-12-03/",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Tech companies issue urgent call for advanced security over AI threat",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "The AI Trade Is Cheap, Unhedged and Still Unloved",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/the-ai-trade-is-cheap-unhedged-and-still-unloved-taking-stock",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Indonesia’s Prabowo Signals He May Remove More Police Officers",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/indonesia-s-prabowo-signals-he-may-remove-more-police-officers",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Japan’s Sumitomo CEO Says Profit Could Exceed November Forecast",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-sumitomo-ceo-says-profit-could-exceed-november-forecast",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Razorpay Seeks Up to $290 Million From New Shares as Part of IPO",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/razorpay-seeks-up-to-290-million-from-new-shares-as-part-of-ipo",
-    "impact": "🔥 주요속보",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Nomura Sees End to Indian Equity Funds’ Record Inflow Streak",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/nomura-sees-end-to-indian-equity-funds-record-inflow-streak",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-yen-defense-faces-scrutiny-as-intervention-bar-rises",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "CN",
-    "tag": "🇨🇳 중화권증시",
-    "press": "연합뉴스",
-    "title": "올해 홍콩증시 IPO 자금조달 69조원…6년 만에 최고",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CX05zSG5wTlFNTjRWT2pQT3Y0cGY4X29SOXRBaWJfWkF1UWMyT1VMTFF2QWNYVjNwVWZJa0pFWEFTeGo4RFBTWE1ORW5Bd1ZPajVWNW1vcFF5SzDSAWBBVV95cUxOZ3M4SDZaY2ZoSWxRVS0ybDM5anV2d0pTNnBzNDlpVTVUS3hNSnZXQWZ2MlhtUzdEcXlpRDJVS1kya0lzaGtkWWo3WUxac1pMcktrclZWNjRIYnEwbmxrZnY?oc=5",
-    "impact": "🔥 주요속보",
     "time": "12/03 18:01"
   }
 ]
