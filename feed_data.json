@@ -2,6 +2,106 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "JTBC",
+    "title": "‘스시자로’ 원정구매 논란 여파…일본 병원서 심상찮은 기류 [이슈가 머니]",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hV1ZzTXB5MHVPTHB6cF9EcWdPSTdGWTVHU0NYMFBfcXhpUmNIcmVmQ2VyMHJZSXQySXFrbkMwTHB5TExfLUYyX01nMHZLRkZGRW9GQg?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 03:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "11월 고용보고서, 채용 둔화로 예상치 못한 6,000명의 급여 손실",
+    "sub_title": "November jobs report unexpectedly loses 6,000 payrolls as hiring slows",
+    "link": "https://www.foxbusiness.com/video/6409274160112",
+    "impact": "📰 일반",
+    "time": "12/05 03:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "법무부(DOJ), 뉴욕시 부주택세에 위헌이라고 이의 제기",
+    "sub_title": "DOJ challenges NYC second-home tax as unconstitutional",
+    "link": "https://www.foxbusiness.com/video/6409271930112",
+    "impact": "📰 일반",
+    "time": "12/05 03:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Nvidia CEO Jensen Huang의 상원 증언은 법적 결과에 대한 의문을 제기합니다.",
+    "sub_title": "Nvidia CEO Jensen Huang’s Senate testimony raises questions about possible legal fallout",
+    "link": "https://foxbusiness.com/politics/nvidia-ceo-jensen-huangs-senate-testimony-raises-questions-about-possible-legal-fallout",
+    "impact": "📰 일반",
+    "time": "12/05 03:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "상원의원, 황 청문회 후 엔비디아 이사회 비난",
+    "sub_title": "Senator slams Nvidia board of directors after Huang hearing",
+    "link": "https://www.foxbusiness.com/video/6409272119112",
+    "impact": "📰 일반",
+    "time": "12/05 03:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "크리스틴 라가르드(Christine Lagarde)가 다보스 포럼을 운영하는 새로운 일자리를 얻었습니다.",
+    "sub_title": "Christine Lagarde Lands a New Job Running the Davos Forum",
+    "link": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html",
+    "impact": "📰 일반",
+    "time": "12/05 03:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "백악관 이코노미스트 \"11월 일자리 보고 '특이한 이야기'\"",
+    "sub_title": "November jobs report an 'unusual story,' White House economist says",
+    "link": "https://www.foxbusiness.com/video/6409273791112",
+    "impact": "📰 일반",
+    "time": "12/05 03:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "엔비디아 스파이 스캔들의 중심에 있는 여자 앨리스 황은 누구인가?",
+    "sub_title": "Who is Alice Huang, the woman in the middle of the Nvidia spy scandal?",
+    "link": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal",
+    "impact": "📰 일반",
+    "time": "12/05 03:27"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "트럼프와 케네디가 어떻게 FDA를 기각했나요? 제품 안전에 관한 과학자들",
+    "sub_title": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
+    "link": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html",
+    "impact": "📰 일반",
+    "time": "12/05 03:27"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 중화권증시",
+    "press": "글로벌이코노믹",
+    "title": "中 AI 신성 지푸·미니맥스, 홍콩 항셍테크 지수 전격 합의… ‘글로벌 AI 붐’ 정조준",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSDE5TGsxZ3ZRNFNDUUtUYmsxQVR5bl9rNklFb3pGeXRJaHlUQXM5M1dsSlRmbDhYVDMxYmQ5ekJuT2JkRkNfQmxhTjJTcExsWXhUTlBHR0RyNDA2VkVCT3hWbFJ1cjBkUkpyV3hENzNhdHlkRVZockhSbW41S2hqMjlkZWxmbVk4?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 03:27"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "KBS 뉴스",
     "title": "미국 11월 ‘고용 충격’…예상 밖 6천 명 감소",
     "sub_title": "",
@@ -2898,105 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EZGtIVHRTWVVMSnhnTm9uZTRRSW51Mi12ek94UC05a0gzTWg3QWZYTGdiVTVUeFBkUktoQVZqWEJDSEVvVVpXR2dPenJjQXNMelpBMXAzOGhMXzAzVXZCTDNB?oc=5",
     "impact": "📰 일반",
     "time": "12/04 03:12"
-  },
-  {
-    "category": "CN",
-    "tag": "🇨🇳 중화권증시",
-    "press": "마켓인",
-    "title": "텐센트·샤오미 쓸어담는 중국인들…홍콩 증시 흔드는 '강구퉁'",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95Zko2NWM4UDdDVW94OWx2Qmgycmo5VEUyMzJ0QzVWLUF0SS1rZzhnS0hia2FXY3VqcnNZT3pVQk5LZjY1NzFVVWcxdW5xUHVHNmNseHpvRzVaUVhaLTR4bC1hTTk5WkM2cEF3TElEeS1jMEU?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스TV",
-    "title": "오픈AI·구글 등 \"AI 위협에 암호체계 개편해야\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54aTdZczN1RjF3RlBBRnB5VTR2TktJYmlaSU03MzdRR2hObGJpeWtVZHVPU3ozenBOVUtEeGwwcHNlRVd5QkVibXNaM2E1bnA0VHRGNFZVak9pOXZjNUdtZ2dkbFRhV1U?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "미 상무장관, 젠슨 황 관련 공개 청문회 수용‥\"숨길 것 없다\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vcktjUTBtQkxpSk9zMWlUSmxVMkNxOU5fU3RweklsVGR5VG5obmJCWEs4akE3WGxVcmJiVWxLZUdqY0Z1Y292OEctQVdyelh6VzlQQ1ZKMFdrUjhBQjZ5a2p1YUlyVUg4WG9JTXk4Z0wta19K0gF0QVVfeXFMTVF2NFJvZmEwT1lnVUFJQ19PSENSMUZWWDJkT2diaUZUVm5ZUVRDZktUcHBBVDl4YjJTT2lKbnZNSzFVa2tzTFN0WUs2OG9IS3VuSjdpV041MUNLN2RFNUMzdTh6eDN4V1hkLWVPellkazllZzY?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "YTN",
-    "title": "'이해욱 갑질' 강력팀에서 수사...오늘 고발인 조사",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aOVhTVlhyLXFzTC1nQzRVY3ZkM0M0TTFzSjVVMjZGakRZMjhsWDdWLVQ4dE0taGxoSml0c3lzdHdYZGhLczZDRXZySHhHNlRGLW5SVjBhX0g4R3hRTl9fWU14bVZkSU8zZ1JsN3R2azFYZ3BxY3c?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 SK그룹",
-    "press": "지디넷코리아",
-    "title": "SK그룹, 반도체·AI·에너지에 조직 역량 집중…장녀 최윤정 수펙스행",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03S1JjX09RVWRVcmhNeEVydzRscWZhX2RhdjVsYW8tTVNSRS0yMnEzRW5ZaFJUNnJaUmZqeWliZ0d6OWc4dW50X3lsQ1ctOUI3QjJ1MGZ3?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "소득 증가율 6년 만에 최저…자산 불평등 수준 최고",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93SU9ycGFFb2xRcDFUbThDN0hXMFc1dnAxTE5qUHA4cHBhNzdTeUk3dUFyczJ0bDVWampGV1BVS2N4QnU4RlhFT3JFSHotcklaZjNxZlNhQ25GT1M4ZEk2M1VtMUUtZw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "동아일보",
-    "title": "정의선 “국내 생산 전기차 세액공제 감사…상생 생태계 만들 것”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXLUxkeWJpUm5MU05FSUx6Vkx3LTRyaU13aWMyYjNvNkhfZG9meUlFRDUxQ01USUdYMjZTam5URXkyaTRVc0Nac0EzVzN3d3ZYM19NR2tSLVlmRnVYemtoT3RjQkVwVjZQdFpNaThsdzB2V2ZxR3fSAWZBVV95cUxPOVphelRMRy1IVV9rSV80djhnbGplSE1iT01aYjRkOFo1T3hnRExLVkZzZ2s3UGxGc21CV0Mzdldzc2JvR2dtVkhUZHpxcGxLaENpblAzSmROTlB2R05HOHd1UU8tcGc?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 식약처",
-    "press": "MEDI:GATE NEWS",
-    "title": "식약처, 2027년 식의약 안전관리 예산 8850억원 확정",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GZ2NrM01WcFNOeGhYZ1B4T0loUk5xRnp1cHNzNlAxbDFSaDJiWFg2ZzhRdlowT3BZaFVGOFhUc3ZOZDVIV1hVbG9Od2dlOVJFV3BEZHQ3OA?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "데일리팜",
-    "title": "유로렉스·스카이리치 약평위 통과...엘파브리오 조건부 인정",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TbnhYMUNvbkREeDQwa3lFX2k4WVpyMnd4YWUzb1ZqMTRjLTZJVXlKMkUzX3lCUkNGM21HV2hXTjU5Q1FiVkJ5ZVJ2SlVHaFUwejhQTnFR?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "경남 소비자물가 3.1% 상승…전국 두 번째 높아",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YeGhTNFQyWDBmamRWMW1rOEhtRjRDenhwWGd4aWE1VVpleHBqR3k2clY1WG81VDJwQmhLaTQ1S2hlbkpLUElmYThick9tNTFGZmJJUG9fV3pEblk?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
   }
 ]
