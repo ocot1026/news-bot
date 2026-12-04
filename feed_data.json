@@ -2,6 +2,156 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "MBC 뉴스",
+    "title": "AI 암호위협에 비트코인 5만 달러 깨져‥2년 4개월 만에 처음",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GVlUwRGZVNkg5OHNydVVYYlJvcmJwbktXVGR0M0FKSklkV0t4TW1xT29MTlZSWGJVTlZoSG5kRmNiSDJBRklnYlhGbTJydWFteW1VR19hVGpWZXRNZktfWVlQdW9JZl9ncjM5amx6NTI5cE5W0gF0QVVfeXFMTVpabjMzVmZTRnJXVG82UE5uZjhEMVpfakUwMmM2clJkTGhHNHlUY1ZabHBNRlRCTFNmUmlSYkVJNHJwUFRkbURLYUlWVzQteWc0ZEVGSXUyWGZLUExaRG9Vc0Y0dWV4anJfWE9LTWQzWlBUZkE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 07:39"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 SK하이닉스",
+    "press": "연합인포맥스",
+    "title": "SK하이닉스, 뉴욕 공장 철회설에 \"확정된 바 없어\"…ADR 5%대 급락",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5eWlObmNoX0hPUmVGYXpwZnFaaFk1SmZwcjhRUllXaHE4ZVlUNEZFMXZzOHVjU1laUEtrdXNXTmtSU0JPcTk2TUZrcFNMaEVFM3lsaWZNNGhGRU96VWRVVjMxSHFWTGhvWkhzWEdsZ2g?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/05 07:39"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 젠슨황",
+    "press": "연합뉴스TV",
+    "title": "젠슨황, 미국 핵기밀 취급 최고수준 인가 수년간 유지",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LaHp6LS1laDhiS2pVLVpFSVBfRC0zOExGVnlDSDhIWEVoNkdmY3I1Sk9kUHdaaDl3WnFDOUExYVZ2aWlIM0dPdUdfU3I5RklzNEd0MGtiMmt2QXV0eTZkNV9mdXJaMmM?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 07:39"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "美 매체 \"엔비디아, 분기보고서 제출 연기 전망\"…주가 7% 급락(상보)",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTaC1ETUE0Y01lQ3ZkdHNHeXBWZkRydzBxbTE2dHVtRVI2WkYtU1R5d1VoTjd5OXBrRENEaXlmVW9vU2RvNGg2ek5qZ3lPbXpEdWZSREVEeE1kLWFZam9WcDJUZU1YQTd0YkN6OWtwNmU?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/05 07:39"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "네이버페이 머니스토리",
+    "title": "부동산 하락장 시그널? 2년 8개월 만에 꺾인 서울 집값",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xYlpSMzlDSHo2SjUtQnRJNXhfZGl2cUNLRkpmcDhzbkh3QVhrTGJuOUZrYUpUX2taYU5GWjFJWXNrcWtYVDR2U2plY0RsbWFJT1JxTkQwSno?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 07:39"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "10분기 서류 제출이 지연되면서 엔비디아 주가는 추가 하락",
+    "sub_title": "Nvidia’s stock falls further as 10-Q filing is delayed",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e1aa941f-1997-46bf-a383-ed815d8e6fc0&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/05 07:39"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "엔비디아 주가는 '중요한 약점'을 이유로 10분기 서류 제출이 지연되면서 추가 하락",
+    "sub_title": "Nvidias stock falls further as 10-Q filing delayed, citing ‘material weakneses'",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=189f21c1-9adb-46f8-84f0-9dbcccbc1694&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/05 07:39"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "엔비디아는 CEO와 직원의 불륜을 이유로 분기별 서류 제출을 공식적으로 연기했습니다.",
+    "sub_title": "Nvidia officially delays quarterly filing, citing CEO's affairs with employees",
+    "link": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
+    "impact": "📰 일반",
+    "time": "12/05 07:39"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "엔비디아, 내부 통제의 중대한 약점으로 인해 분기별 보고서 연기",
+    "sub_title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+    "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/05 07:39"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "월스트리트의 Jensen Huang 컴백 파티가 연기로 진행되고 있습니다",
+    "sub_title": "Wall Street’s Jensen Huang Comeback Party Is Running on Fumes",
+    "link": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/05 07:39"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "트럼프, 제재 타격으로 나포된 유조선 매각 입찰서 패소",
+    "sub_title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
+    "impact": "📰 일반",
+    "time": "12/05 07:39"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "11월 취업 시장의 승자와 패자를 3가지 차트로 살펴봅니다.",
+    "sub_title": "The winners and losers of November’s job market, in 3 charts",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=52019b4a-2797-4684-92e4-cc90df63ebe8&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/05 07:39"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "트럼프는 Nvidia CEO가 의회에서 굽실거리는 다음 날 Jensen Huang을 변호했습니다.",
+    "sub_title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/05 07:39"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "삼성, Modexus 솔루션과 150억 달러 계약 성사",
+    "sub_title": "Samsung Nears $15 Billion Deal for Modexus Solutions",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
+    "impact": "📰 일반",
+    "time": "12/05 07:39"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "총리는 £12억 광부들의 연금 현금 이동을 확인했습니다.",
+    "sub_title": "Chancellor confirms £1.2bn miners' pension cash move",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/05 07:39"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "연합인포맥스",
     "title": "백악관 \"美 완전고용 모습…낮은 증가 규모에 익숙해져야\"",
     "sub_title": "",
@@ -2846,156 +2996,6 @@
     "title": "1.8조원 부자 NBA스타 르브론... \"버핏 덕분에 자산 포트폴리오 구축\"",
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWG1HSmcyUUJwOWNHMGpXYi1WS2JpN2VndHFicGZpc0RScVkxRFY5M3FvUk1ISFVOZTNzYVN6YU5PV19CaVBwTlJleTgzaS0za05zaUN5X2hMT3JiRDlkYVlGZlNIb1VUZk1ZcW54cmlBVlJ3R09YNU1lX1BaOVFKUkk0R2IxS2o3WDhV?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 식약처",
-    "press": "데일리팜",
-    "title": "식약처, 내년 예산 8850억원 확정…K-식의약 도약 박차",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUcnJDbTFyeTg0Yk5UOTRLUFVmZnU0R3ZMOGtwNnJ5VmRPR1FJNVZaeDhDcFdqU1VjVjQ4SUp1VEY2aU85ZmxFak9XRXpkV1JMOW95dmNB?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "AI를 둘러싼 변동성이 증가함에 따라 S&P 500의 실제 노출 정도는 다음과 같습니다.",
-    "sub_title": "As volatility around AI rises, here’s how exposed the S&P 500 really is",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=48a1561b-d8d8-44d5-81b5-730c030af4cd&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Nvidia의 Jensen Huang은 AI 생태계에 대한 자신의 책임을 지키기 위해 싸우고 있습니다. S&P 500의 실제 노출 정도는 다음과 같습니다.",
-    "sub_title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
-    "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "실업수당 청구 건수는 1969년 이후 최저 수준으로 급락",
-    "sub_title": "Jobless claims plunge to lowest level since 1969",
-    "link": "https://foxbusiness.com/economy/jobless-claims-plunge-lowest-level-since-1969",
-    "impact": "🔥 주요속보",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Big Tech의 암호화 경고로 인해 비트코인이 10% 이상 하락한 이유",
-    "sub_title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f2ae0aad-07bc-48d3-8277-50abc34d8562&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Jensen Huang은 Nvidia 칩 밀수 증언에서 멍든 질문에 직면했습니다.",
-    "sub_title": "Jensen Huang faces bruising questions in Nvidia chip smuggling testimony",
-    "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "투명성은 많은 문제를 해결합니다: Sen Kevin Cramer",
-    "sub_title": "Transparency takes care of a lot of problems: Sen Kevin Cramer",
-    "link": "https://www.foxbusiness.com/video/6409210484112",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Kenny Polcari는 Nvidia 주식의 가치 평가 및 규제 위험에 대해 경고합니다.",
-    "sub_title": "Kenny Polcari warns of valuation and regulatory risk for Nvidia stock",
-    "link": "https://www.foxbusiness.com/video/6409204665112",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "워렌 버핏이 일반 투자자들에게 90/10 규칙을 권장한 이유",
-    "sub_title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
-    "link": "https://foxbusiness.com/markets/why-warren-buffett-recommended-90-10-rule-everyday-investors",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "버니 샌더스(Bernie Sanders), 첨단 AI 위협에 대한 국가 비상사태 선포",
-    "sub_title": "Bernie Sanders declares national emergency over advanced AI threat",
-    "link": "https://www.foxbusiness.com/video/6409211107112",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Nvidia 주식 슬라이드, 시장 전문가가 분석한 Fed 금리 결정",
-    "sub_title": "Nvidia stock slide, Fed rate decisions analyzed by market expert",
-    "link": "https://www.foxbusiness.com/video/6409209190112",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Huang은 Nvidia 칩이 탑재된 컴퓨터가 중국으로 밀수입되고 있다고 믿습니다.",
-    "sub_title": "Huang believes computers with Nvidia chips are being smuggled into China",
-    "link": "https://foxbusiness.com/politics/huang-believes-computers-nvidia-chips-being-smuggled-china",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "규제 기관은 예측 시장의 인센티브 프로그램, 마케팅 관행을 통제하기를 원합니다.",
-    "sub_title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-    "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "올해 주식 시장을 얼마나 잘 따라오셨나요? 퀴즈를 풀어보세요",
-    "sub_title": "How Well Did You Follow the Stock Market This Year? Take Our Quiz",
-    "link": "https://www.wsj.com/finance/stocks/stock-market-2026-quiz-f3ac090e?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "다우 및 S&P 500 하락, 나스닥은 기술 이익 정체로 이익을 얻었습니다.",
-    "sub_title": "Dow and S&P 500 dip, Nasdaq pares gains as tech gains stall",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=da4f46da-8bac-43db-8883-6564fd35e855&mod=mw_rss_bulletins",
     "impact": "📰 일반",
     "time": "12/04 05:16"
   }
