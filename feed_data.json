@@ -2,6 +2,96 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "미국 11월 ‘고용 충격’…예상 밖 6천 명 감소",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiOVBvMU1mT2d3T08wLUZ6dVY4NWNybVlmRHNITGZ2YzV0amVRWEIxR1p4cGI1MGJySHVBdDVRWjI5QmlTa29NSFRDS3p4bThBZC15ektVODRQMmM?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 02:28"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 앤트로픽",
+    "press": "미주중앙일보",
+    "title": "앤트로픽 주가 신고가 경신…메타 시총 제치고 美기업 9위 올라",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ubWJVM2llZC1JUVhnejFFcVRUSU9hZU1LXzRhQ0tQbDhESjFzcndEVWs1WWt2WTU4Uk8zUmlwU1RGcDA1RWZqWDhJS0JRTWR5ZGk4eHctd0hzZUZyREtVMG9B?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 02:28"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "These companies are top picks to join the S&P 500",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2b56ed6b-ceec-497b-b1cb-46f0260fa8ea&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/05 02:28"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Nvidia shares plummet and US markets slide on ongoing AI concerns",
+    "sub_title": "",
+    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/05 02:28"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "How One Walmart Executive Changed Card Fees Everywhere",
+    "sub_title": "",
+    "link": "https://www.wsj.com/business/walmart-mike-cook-credit-card-fees-visa-mastercard-fedffb2c?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/05 02:28"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Stocks Drop on Jobs and Tech Sector Worries",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+    "impact": "📰 일반",
+    "time": "12/05 02:28"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Stephen Moore says the economy is really strong right now despite November jobs report data",
+    "sub_title": "",
+    "link": "https://www.foxbusiness.com/video/6409271490112",
+    "impact": "📰 일반",
+    "time": "12/05 02:28"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 중화권증시",
+    "press": "KB Think",
+    "title": "[亞증시-종합] 기술주 강세에도 혼조…日·臺↑홍콩↓中 혼조",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16QUJYTzFiSGs1SWJKSy1XWXhxcERjM20teHpmZzJ2b0RGZF80WlkwZ3drWElOWm1MT2otY3VKeEpHR1VCQ05HWlI1TTdLb3FlNW9ZSnMyUVA5NDZQRWc5Wk9IZEpuTkVhZjVpdnRtb3lNdw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 02:28"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 중화권증시",
+    "press": "연합인포맥스",
+    "title": "[亞증시-종합] 기술주 조정…홍콩만 상승",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GV2NKOTYtcjdidEVzdV9DNnhySm5oZE1USGxYdFlacFNMTThIWHdQbDVfUFhadzdSNU1oTnBzcHN5dGlvbkU3S1I0b29lSzhidklubUVzckt3bGZQM194dFRtX0hlcm1ncDV2eEZKN1I?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 02:28"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "MBC 뉴스",
     "title": "\"SK하이닉스, 미 뉴욕주 450억 달러 낸드 공장 계획 철회\"",
     "sub_title": "",
@@ -2906,96 +2996,6 @@
     "title": "경남 소비자물가 3.1% 상승…전국 두 번째 높아",
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YeGhTNFQyWDBmamRWMW1rOEhtRjRDenhwWGd4aWE1VVpleHBqR3k2clY1WG81VDJwQmhLaTQ1S2hlbkpLUElmYThick9tNTFGZmJJUG9fV3pEblk?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내종목",
-    "press": "한국경제",
-    "title": "“바로팜, 공모가 대비 64% 급락…실적 성장에 저평가 매력 부각”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oay1aNFhnVk83QmFKWERDbDFVY0pwVVE0S00yMUc0X0JIanJlVldrSEIxOFR1azBXM1pnb0JReWd1QkdSVjRzMERMQzZVamxnTlh2VTN0bnVLdw?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Who would line up at 3:45 a.m. for the Jensen Huang hearing? These people.",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=66b27144-471c-4528-a810-93b8498d2158&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Sen Tim Scott orders Nvidia to preserve records in China chip investigation",
-    "sub_title": "",
-    "link": "https://foxbusiness.com/politics/sen-tim-scott-orders-nvidia-preserve-records-china-chip-investigation",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Jensen Huang’s Senate hearing just kicked off as Congress ramps up the pressure on Nvidia",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/livecoverage/jensen-huang-nvidia-senate-hearing-congress-testimony-nvda-stock",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Trump Administration Urges California Not to Ban Quartz Countertops",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/03/business/economy/quartz-countertop-ban-california-osha.html",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Here's what to know as Jensen Huang testifies before the Senate: live updates",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=65d1e0bb-6a8a-49a2-bb54-d4754b9e93db&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Nvidia’s general counsel suggests Chinese military companies helped shape U.S. chip rules, lawmakers say.",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-general-counsel-suggests-chinese-military-companies-helped-shape-us-chip-rules-lawmakers-say",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Victoria's Secret to shut down Adore Me plus-size brand after $400M bet, lifts full-year sales outlook",
-    "sub_title": "",
-    "link": "https://foxbusiness.com/retail/victorias-secret-shut-down-adore-me-plus-size-brand-400m-bet-lifts-full-year-sales-outlook",
-    "impact": "📰 일반",
-    "time": "12/04 01:09"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "The housing market may shift in 2027. Here’s what it means for buyers.",
-    "sub_title": "",
-    "link": "https://foxbusiness.com/economy/housing-market-may-shift-2027-heres-what-means-buyers",
     "impact": "📰 일반",
     "time": "12/04 01:09"
   }
