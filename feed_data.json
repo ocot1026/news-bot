@@ -1,6 +1,146 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 OECD",
+    "press": "MBC 뉴스",
+    "title": "OECD, 한국 성장률 전망 올해 3.8%·내년 3.1%로 상향",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DN0VFcnhXVFRDdFpJam1GSndjdzhUc2ZmenpZaWNkR1VGN3hpR2VTOXRHcjVJcjB6Z3hYdWhSUTRHc3IxU051R3BidURFbEVURFAweHlMRENsUFdnc3k5djE1bmVfeEVBWHR0TG9MNlhZZ2Q10gF0QVVfeXFMUE9rQnlCMFJFdEwwMjBFY3ZuSGc1TlNoQ2NnMjhKODRSTFJXc0hULTJJcnBleUp6UXRPel9MMFBIUWJ5MmtRcWZncEtwZHpiVnZHWWNrNTRmdmlLd0pMM1dwSU95ZmYxbHc2ajhFQmhpVDJqd3M?oc=5",
+    "impact": "📰 일반",
+    "time": "12/04 21:38"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "정부, ‘AI 에이전트 장터’ 선보인다…AI 여행서비스도 출시",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVcjZLS29VRzREaXdqU3lYTWV6NW9EcEVObHJqX1RoMWh5dFVfQ1hrR0hjMXF1bkFNVlBMOTh1RVhEYzJkLVVQUkRieEJQM0kwd0ZxczdkUmJCd00?oc=5",
+    "impact": "📰 일반",
+    "time": "12/04 21:38"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "뉴스1",
+    "title": "'역대 최대' 서브컬처 축제 AGF 2026 개막…106개사 참여",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50Y0Q2ck5uV2xMTVlRTmJGcG5aVTEwc1BLaHkzRURqdHF1b1JOVmpERlNpNUpSSk9VTk5LRGRhSjFUM0tSVWo4dGRDRjlFYzJ4QTl4SGZWWEdvOVhubDJWcA?oc=5",
+    "impact": "📰 일반",
+    "time": "12/04 21:38"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "YTN",
+    "title": "[속보] 코스닥 이어 코스피도 매도 사이드카...4%대 급락",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MZF9PdEN2ZGF4dEtraDVlcEZ0cEotVFU0MkpaNXA2V0FmbnZoVlppbEI3dGlKeUh6MzZkNWdPelZrYUdIbVVTSHFWTXRhSUNyRmx4MmYtbFFaMFdnUGkySXo0ZTlXcWdtTFgyQVVZOA?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/04 21:38"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합뉴스",
+    "title": "WSJ \"오픈AI 성장 정체…4분기 매출, 내부 목표 20% 미달\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HQWV6WVRHMUoybWxhT2QxeVllMkJpakhJWGFaaDM4Y1hicnp2RFpMUDFKY3dvMHdidHhwb080NDZ2NTlMX051a3BuMU1MY2xxRThFWTVRNHZySHfSAWBBVV95cUxOdGFYSy10R1BpaDVQWDJfODMzSENFeVVFOUtvSVREWHFUSk94US1remZDeG9tV3dDUmxjSUJyUXBFVVdyZEtMZ1lObjZiOGVOSlJEMVlTb3BNNEdfMGMwWVg?oc=5",
+    "impact": "📰 일반",
+    "time": "12/04 21:38"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a",
+    "impact": "📰 일반",
+    "time": "12/04 21:38"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Economic calendar: November's jobs, earnings reports are in focus",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8e12ee55-7d0b-46bd-8409-2c761effde37&mod=mw_rss_bulletins",
+    "impact": "🔥 주요속보",
+    "time": "12/04 21:38"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "US money market fund inflows hit a 6-1/2-year high on expectations of Fed rate hikes",
+    "sub_title": "",
+    "link": "https://www.reuters.com/business/us-money-market-fund-inflows-hit-6-12-year-high-expectations-fed-rate-hikes-2026-12-04/",
+    "impact": "📰 일반",
+    "time": "12/04 21:38"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "FTSE 100 hits all-time high as defensive stocks cushion AI-led global tech rout",
+    "sub_title": "",
+    "link": "https://www.reuters.com/world/uk/ftse-100-hits-all-time-high-defensive-stocks-cushion-ai-led-global-tech-rout-2026-12-04/",
+    "impact": "📰 일반",
+    "time": "12/04 21:38"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Morning Bid: Stocks stumble near the finish line",
+    "sub_title": "",
+    "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-04/",
+    "impact": "🔥 주요속보",
+    "time": "12/04 21:38"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Potato Chips Are Trouncing Microchips. Don’t Overpay.",
+    "sub_title": "",
+    "link": "https://www.wsj.com/finance/investing/potato-chips-are-trouncing-microchips-dont-overpay-8a413546?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/04 21:38"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "FTSE hits record, set for best performance against Nasdaq in 20 years",
+    "sub_title": "",
+    "link": "https://www.reuters.com/world/uk/britains-ftse-100-hits-intraday-record-first-time-since-july-2026-12-04/",
+    "impact": "📰 일반",
+    "time": "12/04 21:38"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Sterling heads for steepest weekly loss against dollar since May",
+    "sub_title": "",
+    "link": "https://www.reuters.com/markets/europe/sterling-heads-steepest-weekly-loss-against-dollar-since-may-2026-12-04/",
+    "impact": "📰 일반",
+    "time": "12/04 21:38"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 트립닷컴",
+    "press": "뉴스핌",
+    "title": "[중국 특징주] 트립닷컴, 반독점 조사 결과 나오자 1년래 최대 상승",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3VmRLdVd0V29SZ2wxNXFYY1NmajlILVlobHFIcGJCTlgxWkd0V2tWclBsNklvSXlzdEhfODQxM1hGNXhMTTVOYTgyVWlQcm9QOVZZanZ1SXN3WC10?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/04 21:38"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "YTN",
     "title": "트럼프도 젠슨 황 지지 철회?...정보위도 청문회 예고",
@@ -2858,145 +2998,5 @@
     "link": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
     "impact": "📰 일반",
     "time": "12/03 20:35"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Cybersecurity stocks jump, crypto tumbles on encryption concerns",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8a6b1df7-cdb3-46d5-9cfe-715d9be910ec&mod=mw_rss_bulletins",
-    "impact": "🔥 주요속보",
-    "time": "12/03 20:35"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "The Woman at the Center of the Nvidia Spy Saga",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
-    "impact": "📰 일반",
-    "time": "12/03 20:35"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem",
-    "sub_title": "",
-    "link": "https://www.wsj.com/finance/medicare-for-all-is-a-ways-off-health-insurers-have-a-more-immediate-problem-7135b0aa?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/03 20:35"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/03 20:35"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "India's November stock rally spurs jump in equity fund redemptions, executives say",
-    "sub_title": "",
-    "link": "https://www.reuters.com/world/india/indias-november-stock-rally-spurs-jump-equity-fund-redemptions-executives-say-2026-12-03/",
-    "impact": "📰 일반",
-    "time": "12/03 20:35"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
-    "impact": "📰 일반",
-    "time": "12/03 20:35"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Charged Twice for a Rental Car? What One Couple Learned After a $1,000 Mix-Up.",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/03/travel/rental-car-charged-twice-avis.html",
-    "impact": "📰 일반",
-    "time": "12/03 20:35"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "US stock slide suggests rising investor wariness of earnings strength",
-    "sub_title": "",
-    "link": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/",
-    "impact": "🔥 주요속보",
-    "time": "12/03 20:35"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-    "impact": "📰 일반",
-    "time": "12/03 20:35"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d",
-    "impact": "📰 일반",
-    "time": "12/03 20:35"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "KB Think",
-    "title": "[도쿄증시-마감] CXMT발 경쟁심화 우려에 닛케이 67,000선 후퇴",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TVVM2UkZBMW96X0hNZE9FNkpKQk1OTjVhVFp3TzhGLUdfcnJDZGQ5ajdpcTZQcTN0aGxrbXV3TTlaNC00c0RnOFFUN3JyamFvTW5nV3p3ZHJVQ2l1RlRzMWpvcTZ5N2NLbm8xX0poU29Fdw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/03 20:35"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "집값·주가 상승에 가구 자산 5% 늘어‥자산 불평등 역대 최고",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PRDR2U3FzS00zLV9qODFXdzk4NW9FRVg5cDRRM3FoeUs2VFlIMkNBYTFTOEZxTnBiQ25GRUpTWnBPNUtHSnVhTllweExpcVlfT2VITTRCY2xqNVlvN052WVRBZi1NdThIZFRzWW5xU21kRXNx0gF0QVVfeXFMTk9PaW1iY2NnWUw1azEwZDZiZ3dUVERSS3VZMkY3dXlnTGZLRUo2UXdqcjNmcEFEZkZva2NheHlhNzlBNGQya0FOSGFNM2liTkRCbkFmdXZiSEsxdmFNWGhLVGppLVVjX0xGeFZTRnpiTnpFdnY?oc=5",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "지디넷코리아",
-    "title": "내수 10만대 '뚝'...현대차, 제조 혁신으로 돌파구 찾는다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43S2ZRa3ZsVmNJcU5qak5XRnZLZDNxRFNYdFpydFo4MExrRXBfV3NtQW1FTTgxYzdxaVdwb0pfLWJZck9JREdyVjB3eGQ4c2JUTW9ONl9n?oc=5",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 SK그룹",
-    "press": "인베스트조선",
-    "title": "SK그룹, 하이닉스 중심 투자·AI 인프라 조직 재편",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jZEtRUndXcHV3TkRJNmMzN2N1OWpnQXZ3Vng5S2xaWTc5WFhhS242eWtJYXkyNGt3TDhUR0dQRF94b3hZSWhvTjRuQ241dnFQTlBCeS1PZndHRlUzcGNvaXhvX2M2cThFWWEySEpQdzlfUQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/03 18:01"
   }
 ]
