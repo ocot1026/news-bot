@@ -2,6 +2,96 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "백악관 \"美 완전고용 모습…낮은 증가 규모에 익숙해져야\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwTjhGb1FMWTFydXhpU25abnJsMG05UHFZOUxuTk40aEJlejB4OTlzY2oxTl9rbTR6X0dTMlJJVTMtYUZUejZrVU9VWkt0YzdBR2Ewemtpc3dxcFY0WWc5Y0JjRlVxRDgyMlJlMlJfNDM?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 06:34"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 키옥시아",
+    "press": "연합인포맥스",
+    "title": "키옥시아, 최대 2조2천억엔 규모 자사주 매입…발행주식의 25%",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qRWZfamVfTXJXbHhtMkhLR1VVREZYMzJSclE3clp5N3duSTNheVZOMTRueXZ1cmFzalVtMnd4aklfTVdlRjhpeXBNRzllb1cwS1ZBVVI4R21LZ0k3d2hVWGpOSGlzNHFVWmtyYkZLZ0U?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 06:34"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "Investing.com 한국어",
+    "title": "애널리스트 “Nvidia, 상원 청문회 여파로 10-Q 제출 차질 가능성”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55cExXOHJIRmJTNDBJZDNHZi11T0ZiY1VQcy10bnNkRjlUMmQzYXBVV1pjVnpBNzF3WkZLcGpFYUFLX09DRE1DdWRkcG4yMHdWYXV3a3hKZzFhMzRLQm9wNDlwSWZvMEpZdW1ZVVRrcXM?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 06:34"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "OpenAI가 목표를 놓쳤습니다",
+    "sub_title": "OpenAI Misses Targets",
+    "link": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/05 06:34"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "내년에 11개 주요 시장에서 주택 가격이 하락할 것으로 예상됩니다.",
+    "sub_title": "Home prices are expected to fall in 11 major markets next year",
+    "link": "https://foxbusiness.com/economy/home-prices-expected-fall-11-major-markets-next-year",
+    "impact": "📰 일반",
+    "time": "12/05 06:34"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "OpenAI 보고서와 일자리 데이터에 앞서 주식이 혼합되었습니다.",
+    "sub_title": "Stocks mixed on OpenAI report and ahead of jobs data",
+    "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+    "impact": "📰 일반",
+    "time": "12/05 06:34"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "전문가들은 미국 기술로부터 중국을 차단하라는 요구에 이의를 제기합니다.",
+    "sub_title": "Expert challenges calls to cut China off from American technology",
+    "link": "https://www.foxbusiness.com/video/6409236233112",
+    "impact": "📰 일반",
+    "time": "12/05 06:34"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "오라클 주가는 부채 우려가 커지면서 2001년 이후 최악의 해를 향해 하락하고 있습니다.",
+    "sub_title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5ac73694-59b7-43d9-bb0f-837fa4c3f1fe&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/05 06:34"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "글로벌이코노믹",
+    "title": "AI·로봇 거스른 日 기업, 사람 뽑아 주가 5배 터뜨렸다",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSGFucUpGQm9HTlp1TmJoeWE0dUdBRklQQ3lCN1NSZG9LRllwcnBjVUVOcEhXbmpRV3VBazBJdlZQekhJZlJaMXVIcGw4XzFCZ3VvV3Uta2I1NXA0WS14TDZGSGRIYXNHVzBScG0zTzhwQ1FUT2VYbmp5YmtHXzQ1UDZ0aEtSTWEt?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 06:34"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "KBS 뉴스",
     "title": "젠슨 황, 미국 핵기밀 접근 최고수준 인가 수년간 유지…최근 박탈",
     "sub_title": "",
@@ -2908,95 +2998,5 @@
     "link": "https://www.marketwatch.com/bulletins/redirect/go?g=da4f46da-8bac-43db-8883-6564fd35e855&mod=mw_rss_bulletins",
     "impact": "📰 일반",
     "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "중국, 인간과 로봇의 관계 규제 추진",
-    "sub_title": "China seeks to regulate relationships between humans and robots",
-    "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Jensen Huang은 상원 증언에서 Alice Huang과의 불륜에 대해 화를 냈습니다.",
-    "sub_title": "Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony",
-    "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "뉴시스",
-    "title": "日증시 3대 지수 일제히 상승 출발…엔저에 수출주 강세 기대",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tN1QwNERMdXgydmF6aG5VdW4tbVpONU5OVGdfSnFfWU51cjlXMjBmWXhVbHV2cW1JZDNqcHFRWnNLTDhZYXBHWk5nc01mTklTblpNaFJjcWlETlFxZFdMc1ZleVJ6em11YS1Ta0xPVjZjbURRdk1kNNIBeEFVX3lxTE8tN1QwNERMdXgydmF6aG5VdW4tbVpONU5OVGdfSnFfWU51cjlXMjBmWXhVbHV2cW1JZDNqcHFRWnNLTDhZYXBHWk5nc01mTklTblpNaFJjcWlETlFxZFdMc1ZleVJ6em11YS1Ta0xPVjZjbURRdk1kNA?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "CN",
-    "tag": "🇨🇳 중화권증시",
-    "press": "머니투데이",
-    "title": "중국 기업, 왜 홍콩 증시로 몰리나[china story/정유신]",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55Vl9sMkdWdzZsQ2RiUVJwMkY2X3IwOWQxUXVXT2p6U2RjaDdjZDlEbi1LN2o5bjRMNzgyS2gxeUFfM0hTTF8wcUJVNk9WMzhVS1hpT241TngyaFcyaFJYdUp3Mm4zQ21UTDZr0gFwQVVfeXFMT3hqMWlnaXVuNjRXX004QWZQOXM3LVBIc3Jaa29mMnVhMURGTlI3Vmp4bWVqYUlkSFY1bEtjQWRpYm56TTUydzZocXNwcUJ4eFJLcGQxZDR2Nm1WZnQtRWQ2Qy02akZWYlNmX2g0TExCYw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "CN",
-    "tag": "🇨🇳 중화권증시",
-    "press": "EBC Financial Group",
-    "title": "중국 증시 반등, 국가자금 지원 이후에도 소비·기업 실적을 봐야 하는 이유",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yMkQyRjFCbUJZYUVZWFJNa3h6MWZfOFFRRmNWZDB2N2FBQThRXzVsQjR5NWpZVF9WcnUtWjk1U0IwUWFPdDN1bWwzbTZybVlrbEE?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/04 05:16"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "젠슨 황은 돌아왔는데…'불륜 의혹' 女부사장은 사라졌다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqVXF6TkhZYlctaGg0cGdua0ZUanhDNG55OTNkUXh0RENicy1WMEpyOWp4NDJVN2Q5OERsQjNKN3QyMk9vRUpjMHpJNmZYMVgtMWlZejRVb2cwZw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "지디넷코리아",
-    "title": "정의선 \"전기차 구매 부담 낮출 것\"…한성숙 \"정부도 뒷받침\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85dTVUMjRGVEpyRHhKLXRxa3lFeXk5UVlRckd0bXlXMlE2RmQyMzFENEI5OFhLU2hVRG8zVTB1ODJKWDRPVEoxUWVQUEw3MVFUQnU2RHZR?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 비트코인",
-    "press": "연합뉴스",
-    "title": "비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝'",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xNmIyTUwzV1pfMXVYYmwySHRURGJ2Xy1nS2o3NklwR0Q1ZkZ6QmhPcmxvcXpJUURWUm9ubTNucl9VN2xuU0R6ODVtaDJOcDU2dFM5MjFxN3dxTUXSAWBBVV95cUxOR2NpV2FXdHh0TG5MVG1nXzZIM29zMzN5dzFodHBnT1JneHRWOUVHajdoSmNzcDBKQ3NwNG1vak9XUGNrREUwOFJITllRV2hLRUpkTUlPNU9DVVgzQl82UW0?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "YTN",
-    "title": "[속보] 중국 외교부 \"김정은 국빈 방문 이미 종료\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84QTlsMUNKeTJwMmNrMWxGenNMNzVkQlF0TXZYLTVQYVlnU0pSc2tkY1FuVEJHU1drX2hKV3NZUTM2S1lxSmkwSTVrV2NwT0tIUUFNU1dwamNfeWw1NElUejJ6ZUFCMzdkOEVBMVRQMA?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/04 03:12"
   }
 ]
