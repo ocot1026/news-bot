@@ -2,6 +2,136 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "미 국채가, 11월 고용 '쇼크'·AI 불안에 강세",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93RkUwYnpRYnNzUjJ5aHlaQkxpT0pqQ3VCWkRiRkJDMFlkeC1CX3BhSVA3Um5kWlZndGowcUdNNWlXb0ZjTU14M0ZxdUJOdF92YUpGYjhPRzJrVGhmUmk5S2dwZkNFckRXcEZ2WGo5SVDSAXRBVV95cUxQNjhFSGtwemM2azJIOE5oMjFtampodXZUeHl0UG40bXVaME1NaW9vYjZyOUdlWFBET1JNczFFOW45d3RkY2hjN1JQTlJJVUdjenpzR1lNZG41bFFCYTBGMHJsMm10cXFfUFpGbTFnY2lmcDd4Sg?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 04:41"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내종목",
+    "press": "매일경제 마켓",
+    "title": "코스피 이어 코스닥도 매도 사이드카…삼전닉스 6%대 급락(종합)",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHVF9zTndldm9nNGFYUTN5MlFTdjlxcHdyTzY5ZzlwRWpzUUZWNzVRNnQyc1NFeU50dVg4VlRSZWpBTk9LMmJ3NF8xaEFJYmRMRlE?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/05 04:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "AI 에이전트에게 은행 계좌에 대한 액세스 권한을 부여하기 전에 이 내용을 읽어보십시오.",
+    "sub_title": "Read this before giving an AI agent access to your bank account",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=891d2933-7df1-4f0a-9d0a-63c1cf4a0af6&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/05 04:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "폰지 사기꾼 폴 리건, 연방 교도소에서 15년형 선고",
+    "sub_title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
+    "link": "https://www.wsj.com/finance/investing/ponzi-schemer-paul-regan-sentenced-to-15-years-in-federal-prison-59179181?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/05 04:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "사이버 공격 이후 국민연금과 자녀양육 사이트가 다시 온라인 상태로 돌아왔습니다.",
+    "sub_title": "State pension and child maintenance sites back online after cyber-attack",
+    "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/05 04:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "금요일 국채 수익률이 하락하고 있지만 추악한 고용 보고서를 비난하지 마십시오",
+    "sub_title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=782bc9d6-ab18-4868-a5a3-d308dfd0dc0d&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/05 04:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "인기 IPO 주식에 대한 접근을 약속하는 중개회사는 40억 달러 규모의 사기였다고 SEC가 밝혔습니다.",
+    "sub_title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
+    "link": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
+    "impact": "🔥 주요속보",
+    "time": "12/05 04:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Dave McCormick은 듣고 나서 Jensen Huang을 비난했습니다.",
+    "sub_title": "Dave McCormick slams Jensen Huang after hearing",
+    "link": "https://www.foxbusiness.com/video/6409269235112",
+    "impact": "📰 일반",
+    "time": "12/05 04:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 Kroger",
+    "press": "Finviz Market",
+    "title": "Kroger, Dollar General은 인플레이션과 높은 가스 가격이 소비자에게 부담을 주면서 저렴한 가격을 두 배로 낮췄습니다.",
+    "sub_title": "Kroger, Dollar General double down on low prices as inflation and high gas prices weigh on consumers",
+    "link": "https://foxbusiness.com/lifestyle/kroger-dollar-general-double-down-low-prices-inflation-high-gas-prices-weigh-consumers",
+    "impact": "📰 일반",
+    "time": "12/05 04:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "사이버보안 CEO, 데이터 보안은 '고양이와 쥐 게임'",
+    "sub_title": "Cybersecurity CEO says data security is a ‘cat and mouse game’",
+    "link": "https://www.foxbusiness.com/video/6409233852112",
+    "impact": "📰 일반",
+    "time": "12/05 04:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "나스닥은 Nvidia, OpenAI가 기술주 변동을 걱정함에 따라 종을 열기 전에 500포인트 하락했습니다.",
+    "sub_title": "Nasdaq slides 500 points before opening bell as Nvidia, OpenAI worries rattle tech stocks",
+    "link": "https://www.foxbusiness.com/video/6409269048112",
+    "impact": "📰 일반",
+    "time": "12/05 04:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "브렛 아렌드: 주식시장에서 가장 유명한 예측변수가 왜 실패했나요?",
+    "sub_title": "Brett Arends: Why has the stock market’s most famous predictor failed?",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3ec2dfa0-e781-40da-add4-1c148d59b61c&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/05 04:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "카자흐 억만장자이자 국제 체스 최고 SEC 사기 혐의로 기소",
+    "sub_title": "Kazakh billionaire and international chess chief hit with SEC fraud charges",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3936f713-a85a-42e8-99d4-bb878251b570&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/05 04:41"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "JTBC",
     "title": "‘스시자로’ 원정구매 논란 여파…일본 병원서 심상찮은 기류 [이슈가 머니]",
     "sub_title": "",
@@ -2866,136 +2996,6 @@
     "title": "황은 보안 허가를 받았지만 자신의 사건을 신고하지 않았다고 말했습니다.",
     "sub_title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
     "link": "https://www.nytimes.com/2026/12/03/business/huang-says-he-had-a-security-clearance-but-that-he-did-not-report-his-affair-with-a-chinese-executive.html",
-    "impact": "📰 일반",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Jensen Huang의 증언 중에 새로운 타임라인 불일치가 드러났습니다.",
-    "sub_title": "New timeline discrepancies emerge during Jensen Huang’s testimony.",
-    "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony",
-    "impact": "📰 일반",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Amundi는 중국 경제에 대해 낙관적이지만 주식을 경계합니다.",
-    "sub_title": "Amundi is bullish on China's economy, but wary of its stocks",
-    "link": "https://www.reuters.com/business/finance/amundi-is-bullish-chinas-economy-wary-its-stocks-2026-12-03/",
-    "impact": "📰 일반",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Nvidia CEO Jensen Huang이 상원 청문회에서 비난을 받고 있습니다.",
-    "sub_title": "Nvidia CEO Jensen Huang Under Fire at Senate Hearing",
-    "link": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026",
-    "impact": "📰 일반",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "사우디아라비아, 후티 반군이 석유와 금융 목표를 타격하면서 경제를 위해 싸우다",
-    "sub_title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-    "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
-    "impact": "📰 일반",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Hormel Foods, 2027년 소매 부문 압박과 연료 타격 경고, 주가 폭락",
-    "sub_title": "Hormel Foods warns of retail segment pressure and fuel hit in 2027, shares tumble",
-    "link": "https://www.reuters.com/business/autos-transportation/hormel-foods-warns-retail-segment-pressure-fuel-hit-2027-shares-tumble-2026-12-03/",
-    "impact": "🔥 주요속보",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "IPO 이후 슬럼프가 사라지면서 Anthropic은 사상 최고치를 기록했습니다.",
-    "sub_title": "Anthropic hits record high as post-IPO slump fades",
-    "link": "https://www.reuters.com/technology/anthropic-hits-record-high-post-ipo-slump-fades-2026-12-03/",
-    "impact": "🔥 주요속보",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "공화당, 엔비디아 CEO 젠슨 황에 대해 공개, 트럼프와의 갈등 심화",
-    "sub_title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
-    "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
-    "impact": "📰 일반",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Calpers, 연례 회의를 앞두고 Musk의 급여 패키지에 반대 투표",
-    "sub_title": "Calpers Votes Against Musk’s Pay Package Ahead of Annual Meeting",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/calpers-votes-against-musk-s-pay-package-ahead-of-annual-meeting",
-    "impact": "📰 일반",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "미국의 주요 항공사가 Amazon과 제휴하여 무료 기내 인터넷을 추가했습니다.",
-    "sub_title": "Major US airline partners with Amazon to add free in-flight internet",
-    "link": "https://foxbusiness.com/lifestyle/major-us-airline-partners-amazon-add-free-in-flight-internet",
-    "impact": "📰 일반",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Jensen Huang의 Nvidia CEO 퇴임 및 복귀 타임라인",
-    "sub_title": "A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO",
-    "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html",
-    "impact": "📰 일반",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Seoul Economic Daily",
-    "title": "Bitcoin Breaks Below 80 Million Won as Stocks Plunge",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWm52T2MtWnFfejU2dXQ2b19HZllwLW1Qc2RONnhNRjNzQi1kWDhmei1pcjg3aWtNWE9zUkR0ZHVDRXBIRlAtTGNMbThSa3I1STEtaFVFa0Y1N0UxenlyM1lsbkFfQW54eDBJZTFmU2d6YzF3MDBwM0R4VzNKcm0xeUNDVTJPMC04TUFYX3RWbEw1OV94anYyNEl3?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "KB Think",
-    "title": "[도쿄증시-마감] 닛케이 1%대 상승…AI주 매수세 실적 호조주로 확산",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oY0xlZ1VDR0Q1YXNLaWFYRjNXRk1PTUdiR2I2S05JMU0wSGZVR0NlM3FxTlVWV3AxVk1OdUdlTVRvQ2ZMRURXbGlLblZHaTJQRGdXVngyZ2pWOGxTampUYVZIY2k0VnN3Vi1TTW9PNk4yZw?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/04 03:12"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "뉴시스",
-    "title": "유럽 증시 훈풍에 도쿄증시 상승 출발…닛케이 0.30%↑",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EZGtIVHRTWVVMSnhnTm9uZTRRSW51Mi12ek94UC05a0gzTWg3QWZYTGdiVTVUeFBkUktoQVZqWEJDSEVvVVpXR2dPenJjQXNMelpBMXAzOGhMXzAzVXZCTDNB?oc=5",
     "impact": "📰 일반",
     "time": "12/04 03:12"
   }
