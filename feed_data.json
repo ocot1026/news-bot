@@ -2,6 +2,116 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "한겨레",
+    "title": "“미국에 공장 지어라” 트럼프, 300% 관세 또 경고…한국 콕 짚기도",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MQm1tbktJVDZLVnIwOW5QcGhOWEljX3FqRWxfWjJ1X3h6Y3h0bC0yb0EzcnV6aHlsTi0zUnlQTjh2QTJOS3M4eGZiVGhoU3JjS2c1ZWNWNndFcTJaS0dXRkRnWVRCRFRYSDJLbnFFOA?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 23:02"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "비싸게만 팔더니 '초비상'…12년 만에 꺼내든 '반값 명품' [안혜원의 명품의세계]",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBSWdCT1Y0N09vNHN1S3JRc0xjWDVXRWJfVmV2VEU1cEF1X01hdHdVMlpqcTQ3d21xdDd2TzF2bVBYOERtMlNPV3kwLTk0MGhRMkhaMmd4STg2QQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 23:02"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 네이버·아마존",
+    "press": "Chosunbiz",
+    "title": "[비즈톡톡] 네이버·아마존, 외부 AI 비서 차단… 플랫폼 업체들은 왜 문을 걸어 잠그나",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdkFkZHlQZnNrNFVHMmhReE03X21vS25fNFZmOWlnSmY4T2V5NXRPMkFIR015blZnRGpjSktXRlphUmc2NnlmV1NJVC1YdFVnYU1VcHlNLXo1aGg5YnAwSGo3OWFfWWZWUWpzMVJMdEJsNXhhODRMN3N1cEJnbFBvbi1B0gGWAUFVX3lxTE1ub3MzMDZPeGRkWW8yTVI0bVBETkZPbWUxUG1xNDFuVWxHbnB5MVdFMWMyczVSblNxUVZfajBtSDc4MmRiWHNBZlhaRzdaa19ySXZpY0FrdUI2YmkxdVBmNVZaREJPZ0p0NXhtMXBxUkJ2WXh3eVo0RTltZnpQT2xVN3lqMHhDSm81MFpGMFpqdW9KbmVxZw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 23:02"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "美 공장 지으려다 中 허가에 막혀…SK하이닉스, 뉴욕 투자 철회 보도",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uMllmZ203TzBxRzlxbEdKdTB5OFdrQUpqQm1LdWdWenhfYkxGYXZ2VzNUdnR1SVpWMkFUcGxLNnZLT0ZjN0ZQWlBTMURhSmRjUWZ3RWVwYXh6Zw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 23:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Huang의 1조 달러 Nvidia 컴백 랠리는 대부분 사라졌습니다. 종료 확률은 40%로 급등합니다.",
+    "sub_title": "Huang's $1T Nvidia comeback rally is mostly gone — exit odds surge to 40%",
+    "link": "https://finance.yahoo.com/markets/article/nvidia-stock-erases-most-of-jensen-huang-return-gains-as-polymarket-exit-odds-hit-40-122745137.html",
+    "impact": "🔥 주요속보",
+    "time": "12/05 23:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "워렌 버핏이 가장 좋아하는 금융 뉴스 웹사이트가 무엇인지 맞춰보세요",
+    "sub_title": "Guess which financial-news website was Warren Buffett’s favorite",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a88fc5fa-5832-4173-9539-b9b172ee3fc8&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/05 23:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "워싱턴은 엔비디아에서 Jensen Huang을 원하고 있으며 월스트리트는 그가 살아남을 것이라고 확신하고 있습니다.",
+    "sub_title": "Washington wants Jensen Huang out at Nvidia — and Wall Street is betting he survives",
+    "link": "https://www.marketwatch.com/story/washington-wants-jensen-huang-out-at-nvidia-and-wall-street-is-betting-he-survives-48f80176",
+    "impact": "📰 일반",
+    "time": "12/05 23:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Skydance에 새로운 공동 CEO가 생겼습니다. 어떤 사람들은 그를 터미네이터라고 부릅니다.",
+    "sub_title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+    "link": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
+    "impact": "📰 일반",
+    "time": "12/05 23:02"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "M.L.B. 또 다른 고통스러운 폐쇄 상태에 있습니다. 이번에는 월스트리트가 플레이어입니다.",
+    "sub_title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+    "link": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
+    "impact": "📰 일반",
+    "time": "12/05 23:02"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "연합인포맥스",
+    "title": "[도쿄증시-마감] 美 증시 반등·日 기업 실적 기대에 2%대 상승",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CYU92MUQybnEtaFpZRHVzM3IzRzZzRk5FR2pMUVN0TDBkcGRHTHRCQ0d6VjlUSG1IcGVaX3Bxenh1dlFqVXBSRmtxcXlXWHlkTWNDQ2VRcWlpakRSSTh0MWVQRElHVU0tTUcyNHdTdjU?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/05 23:02"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 중화권증시",
+    "press": "뉴스핌",
+    "title": "[홍콩 특징주] 상반기 홍콩증시 자사주 매입 18조 육박, 텐센트가 25% 차지",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rRDNKS3BYV0E5emF2NklCNnJmdzd3YzV4bzJwUmhvdVRXbWRXVG90TDZLN3BLNk1OUnpEd2V5Vnc4bzhkWkgtLU1MMEVMdmpkazRGMXFoS3RKb0ZV?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/05 23:02"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "JTBC",
     "title": "젠슨 황 감싸다 역풍…공화당서도 ‘트럼프 탄핵’ 가능성",
     "sub_title": "",
@@ -2886,116 +2996,6 @@
     "title": "Investors See Bottom for European Autos After Rout",
     "sub_title": "",
     "link": "https://www.bloomberg.com/news/articles/2026-12-04/investors-see-bottom-for-european-autos-after-rout-taking-stock",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Kioxia files draft registration to list shares in US",
-    "sub_title": "",
-    "link": "https://www.reuters.com/legal/transactional/kioxia-files-draft-registration-list-shares-us-2026-12-04/",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "India to Let Banks Sell New Bonds to Ease Funding Strain",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/india-plans-to-let-banks-sell-new-bonds-to-ease-funding-strain",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Swiss Re Announces Weaker Profit Targets With $1 Billion Buyback",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/swiss-re-plans-1-billion-additional-share-buyback",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Who are the winners and losers from the Scottish Budget?",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Oil Glut Seen by Macquarie After Year of ‘Head-Spinning’ Twists",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/oil-glut-seen-by-macquarie-as-banks-line-up-to-flag-2027-surplus",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Europe Rewrites Merger Playbook in Bid to Rival US, China",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/eu-revamps-merger-guidelines-to-allow-more-big-deals-to-rival-us-china",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Prabowo Seeks to Contain Papua Unrest as Deaths Climb to 62",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/indonesia-s-prabowo-seeks-to-contain-deadly-unrest-in-papua",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "연합인포맥스",
-    "title": "[도쿄증시-마감] AI·반도체주 매도세에 닛케이 6만선 하회",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91Q1BkTlgxOWFQVlRwRFkxdEYyVTJjQmJhcmZWUXZDdXZ5SUhicmxEVlRuLVNXT1lsU1djSUZIS2psRloyMkk1NFROaEVqY1I5NHVaWjVFd0syVmFFRTNHUE1lbTBDNVFjQVJ1WDk3bnE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "한국경제",
-    "title": "주가 66% 폭등한 두부 회사…한국 개미들 日서 '보물 찾기'",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCNE5qMTdOOTZ5aklOQ0hiOVlaSENJVGtjZ0E5WG9RQnY3NFViWklud2ZYQl9oWUoxQk1GVGVZUjFxMS1QZGVQUFV1OUIyVXpxNk0xZ01Zd2ZXUQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "EU",
-    "tag": "🇪🇺 유럽증시",
-    "press": "글로벌이코노믹",
-    "title": "유럽 6대 명품기업 시총 올해 2510억유로 증발…中 소비 위축",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQclFWMFdtV1BPMVpkelBwdHliVEZvUF9FcFV0U2U3aDVQZU5xTGhQZ0JOaEhKdHlRbnprQVhEdzNLaGxLZFFGeDlNdkhMRUk4NmxsUy1fWXM5SDg4WU1sQ2dXc2pUdmpwM0k1OVVBS0hCaDU0R21HSzJ5UF9qTDRiLTdsbXdGNENO?oc=5",
     "impact": "📰 일반",
     "time": "12/04 16:57"
   }
