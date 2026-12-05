@@ -1,5 +1,15 @@
 [
   {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "AI 줄다리기에서 미국 채권 투자자들이 입지를 확보하다",
+    "sub_title": "In AI Tug of War, US Bond Investors Gain Ground",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+    "impact": "📰 일반",
+    "time": "12/06 05:31"
+  },
+  {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "동아일보",
@@ -2988,15 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QRXc0b19XNVg2QktUNTAzbXBaalB4TDVPRU9ETTN2NWpFNjhzdEVaejhIQU5LS0stTGFoY2tBcmhDdEJ0c3NvSmZpM3U5ZVpYMTBCRWtpMjVra0dRekdRZjZENnhUbWI2d2I3dDFaSTB1MnFOSnhvYtIBeEFVX3lxTE9QRXc0b19XNVg2QktUNTAzbXBaalB4TDVPRU9ETTN2NWpFNjhzdEVaejhIQU5LS0stTGFoY2tBcmhDdEJ0c3NvSmZpM3U5ZVpYMTBCRWtpMjVra0dRekdRZjZENnhUbWI2d2I3dDFaSTB1MnFOSnhvYg?oc=5",
     "impact": "📰 일반",
     "time": "12/04 19:21"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "청문회 출석 젠슨 황, '사임 요구' 의원들 질타에도 \"후계자 지명 안 해\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UNnFseFc5bWVVdEl2czAyeGxseEdaNm5WVVBGaTJxd0JCOElyTHF5YUlINVF3N0JUb05SOWo4RmlYRnZSc0JaWWE1bV9sbTF6UDBZX2hVMFhiMVZ0Q28tbmtscjdPdlQ2YnBVQmVITGVpRVZZ0gF0QVVfeXFMTXdYd2VBd3N4ODFyNFFnekNmNFFoakQ3QTBnY2tQYmNjQWtacE13WVh3MDZCckJiRGNsTko3Rl9mVEdZSzVsRExfY1VfT0pEdmltaDhRM1c3WmdkamtJQlk5RkQwN0ZwM0Ffai02QzhoY3J0UXA?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 18:07"
   }
 ]
