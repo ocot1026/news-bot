@@ -1,6 +1,76 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 트럼프",
+    "press": "연합인포맥스",
+    "title": "트럼프, 韓·中·日 거론하며 \"美 공장 안 지으면 300% 관세\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rQlZIby1uNmNQWnEyZlpSUm9lb1kzWnFGVkxDSXE0MmZlMlcxUzBDRm5KQkc0dGlMRTZxWThNUnpjV2dYLVcxZng0RWFiTkVZWWRtdExPVnVMbG0zVDRUUktlYkYyUFZrQk5CRnR1WjQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 20:47"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "경향신문",
+    "title": "“다 쳐내줄게 얼마든지ㅋ”…이삭토스트 그 알바생, ‘500만원’ 포상",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nVG84SW5Bejg0c2c3MTFid25EMVNHT1ZLbWY4MngtN0RiU0dlRkVRT1k3a1lTODVQcFo2a2ZOTWt0dURoNzlwQ0ZSbkE0UF84ZE1IcFZLZWYzd9IBX0FVX3lxTE1zZHRVSmdZc0NhTmR0Wmp0RzR2UzRQRkpJZU11Q2RVRFVjNDFsY3JUeG90aHMwN1JqdTJzTURzNjlfNXo0YzRpaGhJVF9hLWI1dWhPbExDZ0MwWEYyWEVZ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 20:47"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "[뉴욕증시-1보] 오픈AI·비트코인에 발목 잡힌 연말 랠리…필리 6.4%↓",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xRVBVT3MxYTMyVXl3My1uekl5TDJWSXVyUlZqckJBbTZST2ZUbWt5b1lwRjFzeDVSQjN6T24xOEdseVh2TktKdWtsNkVzc2l3TzNFcjBsam8xU2ZLS2JPMnBiRldjblhVY0x2Rm1LRWk?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 20:47"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "200조원 부자 버핏의 마지막 길…고향 오마하에 안장",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fZy1OWVhaNmF6VldLUFI1akg4WlhZYUpIeTFjTHBMOTlLY2lPR1g4YWJBRHpMWXRyN0hfMUwtQ3BYT3FocHF1Y2k0a1ptbHpwYzdCMF9zcnhqZw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 20:47"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "조선일보",
+    "title": "李대통령 \"한국, 무역강국으로 우뚝… 기업 이익 지킬 것\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeDlBR0ljU24xOFRzRVVKbVZsWm5BbC1ldjRJbWRPRm9ZM1J6X2d0eW1PQ19xQ3VFR21CN0VlU1dTdEtOYTZoZXlKelM0NUFvcmVKZWhXN0NXVDZmLWpmNHoyaUtRUGIyRVpaY01NQTBGNWhpR2hyQWZxbFNnX3FxRFI0SGxjUmV0cm5kaEtZRQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 20:47"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "영국의 조명을 켜는 것이 점점 더 어려워지고 비용이 더 많이 듭니다.",
+    "sub_title": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier",
+    "impact": "📰 일반",
+    "time": "12/05 20:47"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 아시아증시",
+    "press": "이투데이",
+    "title": "아시아증시, 日 금리인상에도 상승⋯닛케이 1.4%↑",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04MkZCOEZSei1CVFVHNVJEY1pUdmpWaTJWVFExNE9XU3hFRmVGN18tMjk1Wm5hdGNUbnFlbnE3LXg1Z2h3YjJFUzlYMnBGVUdydGJXag?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 20:47"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "조선일보",
     "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래",
@@ -2928,75 +2998,5 @@
     "link": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-12-04/",
     "impact": "📰 일반",
     "time": "12/04 15:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-    "sub_title": "",
-    "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-    "impact": "📰 일반",
-    "time": "12/04 15:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/yen-risks-further-slide-as-payrolls-loom-after-us-japan-talks",
-    "impact": "📰 일반",
-    "time": "12/04 15:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-investors-ignore-huang-senate-drama-with-earnings-booming",
-    "impact": "🔥 주요속보",
-    "time": "12/04 15:21"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "'젠슨 황 악재' 이제 끝?…증권가가 눈여겨보는 종목들 [분석+]",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2UWdyTHF6UzVrN2ZudWRUc0pOa1NJNXkwdjdfWkZFS1J3Y3VYUUVKUTdpTVk1d2JqM1dxOHNjUTVPTV9XRmN5Sy1ReHV6MTNzaU5UOFR6Nmt0QQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 14:13"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "[외환] 역외 숏·산타랠리 조짐에 연일 연저점",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lVU1NemYzUmRuWUo0aGY2MjRGb19zNFhQbl9GaGRGc2lpR3VoeGpvU0s1a3djenlKcnl0ZTVtZjBIRzJKbnVvNUNnVGs1eDFydFhpTF9TWHdmbjJISDAweW5TOFV2bUktRDdHdlVUR1_SAXRBVV95cUxOcG16UkVUdnFWZm9tU3VDWHBpTW5uVlVUQm96N2wtek93ZXJ0Nm5GNU5QZXI0X2dBaklqNFlSS0ZDN0tEakhiQV90X3ZVUGpVcXprbUFBd3g5Z1pVbnA5WDNjX08ya191THl3dk1Dd3FZVjdnWQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 14:13"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "동아일보",
-    "title": "월소득 274만원 이하 청년에 월세 최대 20만원 지원",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lSkhkZkEyZWVkRUtuSHFLMGZFLTd2MURWWEJfVEQzY1lQbkZKS0ZFaEFIVVJkU0FCZjZ2RkIya3BybjhyNzVuZ1lHaXA3LXZzaTFXR25aNkJJWXpqcm1GWTFFczNHZ29EWlpDd1hza2phdVJ4M3fSAWZBVV95cUxQZnFtNFlXQTZSdjNkZlhRLUJkQjZNR05Gc0NETlNmTlNKZGdjbTJDVVp5NnowUHAzYWwzdUlvbjN6aVZFOUdwTVlWb3hlS043UXVsN2tTOFZHU2laQWZrNFRkV05Ud2c?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 14:13"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "[뉴스in뉴스] 서울 아파트값 95주 만에 하락…홈플러스 인수 의향자 등장",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80Wm12LTdzRU13VVJDaVJBQW1aSTJzcDk2eXdZRVloSTAxNEFYZEVjaUd5aFYyN1Y3Mjd3WjVFNkhxenZ5UUtkU1FRc195cTluY2dNaHFkdkRWbkpILWJVZkgwVlNaQQ?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/04 14:13"
   }
 ]
