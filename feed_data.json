@@ -1,6 +1,106 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "YTN",
+    "title": "또 마음 바꾼 트럼프 \"젠슨 황 물러나면 엔비디아도 없어\"...미중러 2차 회담 무산",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnREpHUFVmOEk5RC12U3EtdUJWRWVjX3N3cFpHMWlhYW5nWUYyejhnbzlLbnFJYUlDNlk2Yk8yUHBsbGpSRW5kaDM3c1VBSFU3UDRETUxJNl9WYzFudEE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 12:35"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 엔비디아",
+    "press": "연합인포맥스",
+    "title": "엔비디아, 분기보고서 제출 결국 연기…젠슨 황 의혹·수출통제 조사",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UMlRhMGdkdHJEM1hBQkVWY2hnakJxaXZ6Yi1ib09uaUxfaXNTTS1sbGN2NkdxMTFrRXc2Sk1RNDhOTHRTbm5jNXpFRklVcENnUVR4Ym1sRERSYzRCRHFtekZNRWV4ZHM3SHI3YnNpNEE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 12:35"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "MBC 뉴스",
+    "title": "\"중국 연계 해커들, AI 활용해 미 CIA·FBI 등 잇따라 해킹\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16RHNUN25xTEk5UWI5dEJfY2ZmT21pa1lUUWY0WkpOaFB6bW90YXpDdUlqaEdaUV85TVJ3Z09BWWJOdEd2NUwtUkdScmhTb3Nsc2RWVE5jR0x4QlQ3T05GOTBQVlpQZDRSNTBhWlRWc21Dblpj0gF0QVVfeXFMTTVCclY2OHJxMk1qaDdvYV9hVVhpR2p6OEZrR21aa0RSLXhvV0loaWhBOG1TM1BTbHBPU1ZndTluTnJqa2JzVU9wdXJ1QnhKNUZtaXRGQ3FIak9RZjJCRF81RWpWc25SUkdLUEU0bi11cjJseUY?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 12:35"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "네이버페이 머니스토리",
+    "title": "은퇴자마을·공공임대 확대 소식 속, 서울은 0.02%로 숨 고르기 (11월 5주 부동산)",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oS09raFNSVmhWZjdoUE9qN25OLXNxN3J0NmsyZnZjdDZ6aU9nTFNWWjNRb05uMHBZWUV3ZlktVnpQbU9PVVJ4ZFhrOC0zZkRRV0l5c1hrXy1Ha00?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 12:35"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 삼성전자",
+    "press": "머니투데이",
+    "title": "삼성전자, 20조원 '빅딜' 초읽기…데이터센터 냉각업체 현금 인수",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QUzg3QlJJVlp5S1ItdHNWNmtSaUFDNDFtalZrMmFaVllJNk1qc1lvelY3OHdiSV90c1VWSGpDcGw2MmhZNjVnNFpDaVhXRmxxenRJOEZSMjBHTVlHRWZzclZONlhaOE9ZNktsbNIBckFVX3lxTE83bEJRR05vazJ4ZGMxX0I0YzY0amNjYnJxdnpuaXh5SUY5WWRzOWxRcGdSSW4xbUFQbE9pMTVaYkxqbWQzWkwtNzFiUkJFVnYySGpOVU1Fck5sMlJrSS1SY3MtYVd4c0ZwaElYZEViTjBVQQ?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/05 12:35"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 엔비디아",
+    "press": "KBS 뉴스",
+    "title": "엔비디아, 분기보고서 제출 연기…“재무통제 중대 결함”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VlNBN0o3Z0tTZXpKQ2NHVC1YajczMjFxc2ZybklfZzJQV0FUN0ZaMHlYQzRPb1kwRVFvNm5KSEZuVkV2QmRkZmlMci1jazd4VmRTcDQ5NW9nZms?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 12:35"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "MBC 뉴스",
+    "title": "교보문고 웹·앱 일부 접속장애 후 복구‥\"이용 제한에 사과\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFN1loa0ZpcGppeXFfY2RNb3Z5b0hyUFFTSHhXSGJtSTdsdGhYc1cwVXNTbFctZ0pVQkx3UXZPaE5yMGY3THYxTlBDMWNtWUtScVpUWUpQa19rWVlNLUtLc0R5WXlNNmRaLVBra2pZVnhuSW5I0gF0QVVfeXFMTlNibFFMM2RCeDFzbVVtWG4zMnlRTGVSYVNMRmgwWS1zTmlCcnBoR0JvX3RqX09EX1RLai1JekFVSkRQV0lKckwxTlNwZExsdExHaWxoa2ZYc2c2MGgyakRiWHJ4Mno0eFM0TEJDRzFDbzhNX2E?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 12:35"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "[외환] 美 고용 쇼크에 떨어진 달러…1,310원대로 하락",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sQnlFbzlqbDhhOThGdFZGTG9wMmVNSlYxcXFPMGRBVWREVWI3M1JkYXYzaXJScnk4bFFMbkY5b19zLU9uU0xTdjBfSE9wWWY3ZDVFLXIxSXJmeEtXVmIzM1dPbk9lMkJYb3FhMXZIZUnSAXRBVV95cUxNNTF1bEdhQTY3TUpiaUpBUWppM3VIWTlDYVh1T0d5SmhHYk5xQW9wZlFrMm5zZEFNR1BULWdlVnc5VmVVUW9aTUpjVFdpWGxoSXl0MzNNeFBCbzNjNmhXSHVHMXhrWmlVX3dWM084REFKakN4Qg?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 12:35"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "House panels release Jensen Huang transcript after committees cite 138 'do not recall' remarks",
+    "sub_title": "",
+    "link": "https://foxbusiness.com/politics/house-panels-release-jensen-huang-transcript-committees-cite-138-do-not-recall-remarks",
+    "impact": "📰 일반",
+    "time": "12/05 12:35"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "US economy unexpectedly shed 6,000 jobs in November",
+    "sub_title": "",
+    "link": "https://foxbusiness.com/economy/us-jobs-report-november-2026",
+    "impact": "📰 일반",
+    "time": "12/05 12:35"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 비트코인이",
     "press": "네이버페이 머니스토리",
     "title": "비트코인이 급락한 이유, AI가 암호 뚫을 수도 있어서라고?",
@@ -2896,106 +2996,6 @@
     "title": "국제유가, 공급 과잉 우려에 사흘 만에 하락‥WTI 3%↓",
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mSFl5TWN5QXdwUFdUODlQTGdpbW54cTNKRXNyZWJ5bXdwenViVFp4YUJXdmtBUWQwV3RHT2R6NGY3aFN2WW92UXc2Q3dfNTVUMFU4SkdOckpmbDUtdXQ4WFZKR2ZxZWtHS0w0OF82TUdCbmxG0gF0QVVfeXFMTTl3SGd3eGM2em5Pdmd4OUJmNUJIem1LMG15ZzhjQlhXR2QyNXJXS1V1WHh0V3NkelFrTmRmSlRZbHlqNEI2a29ZQmVVaS1MSXdTdnhYaXpHdWt4V0x3X1JrMkVaSl9PRWlqRV9ESDZOR3B3MDE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 09:03"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "중앙일보",
-    "title": "S&P “반도체 호황에 한국 올해 3.7% 성장, 내년 1인당 GDP 5만달러 가능”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPRUVXWTczZFRET2RlSk13YlF0UTlsY3RFUjkxNEg2V21RR09qRWJkWXZORzFHYW5XWVZ6clRJUjJtcTZVSkhPdHZoa2VTaGNVXzFyU213?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 09:03"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 한국거래소",
-    "press": "인포스탁데일리",
-    "title": "한국거래소, 코스닥 상장사 공시담당자 워크숍 개최",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iQVBRUUNpRWpYRlhyQXVGaDVwcFhZMFBIeWRjWlFSQzRIYVp4Z1g2YXIxelc2cWd0YUVZU0UzX1FVZzdRVk1WZ3lDRmdZMl80LURnU0hjcWdJRUxFeVE5X05GczNlOXhRcFJITm9QSDE1TzVkWFE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 09:03"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Schwab의 Liz Ann Sonders가 보는 2027년 주식 수익률",
-    "sub_title": "What Schwab’s Liz Ann Sonders sees for stock returns in 2027",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d41da138-a9b0-4846-ac82-8043f0d50922&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/04 09:03"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Tesla의 연례 회의에서는 투자자들이 가장 관심을 갖는 사항을 제외하고 모든 것을 다룹니다.",
-    "sub_title": "Tesla’s annual meeting covers everything — except what investors care about most",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c08d9b30-93e4-472d-91d8-aed13aafba24&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/04 09:03"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "트레이더들이 11월 고용 보고서를 기다리면서 S&P 500 선물은 보합세를 보이고 있습니다.",
-    "sub_title": "S&P 500 futures are flat as traders await big November jobs report",
-    "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-    "impact": "📰 일반",
-    "time": "12/04 09:03"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Elizabeth Warren은 칩 전환 혐의로 Jensen Huang을 불러냅니다.",
-    "sub_title": "Elizabeth Warren calls out Jensen Huang over alleged chip diversion",
-    "link": "https://www.foxbusiness.com/video/6409214110112",
-    "impact": "📰 일반",
-    "time": "12/04 09:03"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "AI 사이버 보안 재난을 예방하기 위해 Y2K 스타일의 기술 점검에 대한 새로운 요구",
-    "sub_title": "New calls for a Y2K-style tech overhaul to prevent an AI cybersecurity disaster",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2efda59d-972b-4040-bafd-e05074244140&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/04 09:03"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "LNG 생산업체, 시장 진출을 위해 해상 수출 플랜트에 베팅",
-    "sub_title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/lng-producers-bet-on-floating-export-plants-in-rush-to-market",
-    "impact": "📰 일반",
-    "time": "12/04 09:03"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "미국 칩 랠리를 추적하는 아시아 주식, 비트코인 ​​침몰: 시장 마무리",
-    "sub_title": "Asian Stocks to Track US Chip Rally, Bitcoin Sinks: Markets Wrap",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
-    "impact": "📰 일반",
-    "time": "12/04 09:03"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "은행 그룹, 스트레스 테스트에 대한 연준에 대한 소송 취하",
-    "sub_title": "Bank Groups to Drop Lawsuit Against Fed Over Stress Tests",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/bank-groups-to-drop-suit-against-fed-after-stress-test-changes",
     "impact": "📰 일반",
     "time": "12/04 09:03"
   }
