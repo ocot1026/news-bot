@@ -2,6 +2,46 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "서울신문",
+    "title": "코스닥 이어 코스피 매도 사이드카…‘삼전닉스’ -6%",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ueUpOSThBSWRLZGRiWUxhRlI4Zm5NQzlZUU9MZ19Eb2NTbVUyVzVRb2tRclRWRklqMFBhd0dPM1NMd0k5MlVfc1Z0dkMtTHpyS2pwM0piRWJOcmhXbFFDZTdyaGI5Zzg5YmotTGlyTXJLYzRPUzFvcGlDc000QQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 00:44"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "머니투데이",
+    "title": "내부 통제 결함 드러난 엔비디아, 분기 보고서 제출 연기",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pZjlQQ3ZORlVwZi1IYzJRamU0bW90c3FibDYxUGJVbFN2UXpPUXhuUlNsSjBXY2tzVXNnUkxqV1NPcXphWE9UVk9EUThiOXdiVkhTSFNvNW1Cbk1vaTlsY21INTl4bTBr0gFuQVVfeXFMUENXb3JIUUk3MWllQk5EZ2VmVGR5XzVPTEZPcVRBMnJNQnEyRDFxcmRrTDgwR1dNcnhOWWljS3B4bldOZlJ1dUp5MVZMZkQ2ZndibkpjMldqWHc5SFVSVmNHUHZEUzhmTU9DNU4tOEE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 00:44"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "SK하닉 '60조' 美 공장 왜 철회했나…ADR 주가 7%대 하락",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zRWpYakZtOWZLeVoxOFE0S09fbm1LdkRUMHFsODFwWVNIaFZadGlKNkhxcnNUT2Z4VEcySDVaWEFUQlFfS0stYjU0aFlGUW5xWUFxVzcxQjVJdw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 00:44"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Washington wants Jensen Huang out at Nvidia. Wall Street is betting he survives.",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4e8a0c09-97ef-4340-a4e5-242aeb338d40&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/06 00:44"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "GeekNews",
     "title": "Show GN: awesome-pickle — 비서 AI(피클) 실전 레시피를 함께 모으는 오픈소스 저장소",
     "sub_title": "",
@@ -2956,46 +2996,6 @@
     "title": "2027년도 정부 연구개발 예산 39.4조 원으로 확정",
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YcXRxZ3ptTEhsOTRPREUyTG5rTC1zd2FnUTZDRjYyY1hlOGZsdThMSWxHQjNlekl6V05QWlFIMGRaV3ZvRkx6cWlIbGhMQ3lPUkRJNW1FcmNMQUo0ZGZ6MXVZdWNidTlHRG9veGtITmozZy1aUFViMlQzWl9jZw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "JTBC",
-    "title": "[속보] 윤석열 ‘일반이적’ 2심도 \"무인기, 계엄상황 조성하려 실행\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoVV8tSW9Xd2RyNTEtUmdSSmVDMWNBQ3o5MU94Y2NnT3V4MFlIZ214aElDRzdSOWFLbzhqYkRpUmw1QjBRcnQzQUJhZWRqSFVzSjhQRw?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 경찰",
-    "press": "MBC 뉴스",
-    "title": "경찰, '심야소집 갑질 논란' DL그룹 회장 수사 착수‥고발인 조사",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IdWFyY2lqTlZPOWotR1VyNG1oejlQeEJDeG40Znd6bXMzeTNocWUtZjBLQWJQVGVmVHRydG1aWUpjVkxPZnBOUC1yMjhtQ0xOZDNJdlpPVnNIOVNXc0xJSUVSSWRxTjZSQnVvMlNvczRaa3lha2JR0gF3QVVfeXFMTTM2dmp4ZHdmTTI1MnVvYm9KQXI3WEdBeUZhbWFtVFIxTnViblJydEM5bjcyRjdocWFya0ZJUUVyS2luSTNqRDcyY2lsa3gxRWF5QVo0Zzc0S0RpRXVrdk5GYmstRG9PQnFxMGxzcDZLUEJQYVJuX2s?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한겨레",
-    "title": "비트코인 13% 넘게 폭락…AI의 암호체계 무력화 공포감에",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkdqMzlfM283eVl4OUlCZ25QZDZPUVc5MDUyU3E3OVlheDA0NWFwdlc1SkFXMWRyM2lDTkVCMGxMWUlMZlUxcHFobUF0VkVIMkR0Ylo5V2pkRnVQUGhJMHRGYkN1eldCdG1WNmZjdDJweldLX05tQlJwOGpKVmJxRFVB?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "삼전닉스만으론 부족…증권가가 꼽은 내년 '돈 버는 주식' [빈난새의 빈틈없이 마켓]",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OVlNlQmhJb2UtNHE2czFVV2lXWlFnclZqLXpRam9nZWdBM0xPNmswVTRPUTJ0ZkRjYk5sTi15MkRYM1p5RnZNRW9hUEhweFdQQ1puVXdIM2dkdw?oc=5",
     "impact": "📰 일반",
     "time": "12/04 16:57"
   }
