@@ -2,6 +2,26 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "네이버페이 머니스토리",
+    "title": "7거래일 오르던 코스피, 갑자기 5% 급락한 이유는?",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OT3oxTUQ5NXVoS2VtczdfOFdzWmd0ZXhURjZlMWJkZlNyZjNJdzI2MDJzZWZTWWRRWGZXMENybk1FYVh0ZXFaQXBzODQ3R1JIemc?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/06 03:29"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "더밸류뉴스",
+    "title": "이민주 소장, '버핏 인터뷰한 기자가 잊지 못하는 것' 화제.. 단 하루만에 조회수 26만회",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHbTdyREVxb0xIVkowemFlZS1IMHlzNUlVVzMxTW1URFFVQUZFNEIyZ2RzMkdpeDZGWXhKTjJSUkdvNUROalF6RXpMZG9waXRCMlhKdw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 03:29"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "데일리25",
     "title": "“비싸게만 팔더니 8500만명 떠났다”…명품업계가 12년 만에 꺼낸 ‘이 카드’",
     "sub_title": "",
@@ -2976,26 +2996,6 @@
     "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets",
     "sub_title": "",
     "link": "https://www.reuters.com/legal/government/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets-2026-12-04/",
-    "impact": "📰 일반",
-    "time": "12/04 18:07"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Nasdaq set to lead Dow and S&P 500 lower as AI jitters return after OpenAI report; Nvidia slides after Huang grilling; November jobs report on tap: live updates",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data",
-    "impact": "📰 일반",
-    "time": "12/04 18:07"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "European Stocks Fall as OpenAI Slowdown Hits Tech Sentiment",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
     "impact": "📰 일반",
     "time": "12/04 18:07"
   }
