@@ -2,6 +2,46 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "머니투데이",
+    "title": "트럼프 \"美서 생산 안 하면 300% 관세\"…韓 포함 교역국 압박",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PcHJibzA0eWlkckhxdmJwZkZWWUNHNzdoWGdOdmQ5NnVKMnFaWHRpZEhQTVo4dmU0SzlPZWZ6OFNnV1ZwYlo0UDFjZkhBSTBjTFBTYXBGSGRsVTl0UFFaVFVwWnFkZGpr0gFuQVVfeXFMTzlJUWhtZkI3bmtOdDllZXlpQVpKZHIydWR5Nmw2Z2x1T0pYbFpraGVBT2VSWFk2MVloOTE5ck5pMVRsRDdWdkJzaXBGYnEzcjdIWlpXR0tnWGpPbzhQejRDWjRjUlFaYzRLRFliY3c?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 01:32"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "매일경제",
+    "title": "“자양동 양꼬치거리에 무슨 일?”…노포 주변 빌라값 두배 ‘껑충’",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxbE1ZY3pTV3g1N19EOWdIcUYtejlBMjdlTnZabVVlQ0RXSld0WXZrVXROWnBjT0RhVGkxc3hVSVAyUm92S0VSX0NaRjdIWDZmeEo4N1U2dVM?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 01:32"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "오래된 비트코인 ​​지갑이 12억 달러를 이동하며 암호화폐 시장을 뒤흔들고 있습니다.",
+    "sub_title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
+    "impact": "📰 일반",
+    "time": "12/06 01:32"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "한국경제",
+    "title": "버핏이 고른 일본 5대 종합상사…주가 6년새 6배 올랐다 [워런 버핏 별세]",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KclBrRmg4X3Q4LWV6X1NsbVdDMTlISnNPbkhMcGZ1cUY3OGFwOVZaajRfSkVtQnlzLWQ1UWR3M2dqbTY3NklPREtQT2phelZOdVBWNm4tXy1Cdw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 01:32"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "서울신문",
     "title": "코스닥 이어 코스피 매도 사이드카…‘삼전닉스’ -6%",
     "sub_title": "",
@@ -2958,45 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0amxieXUyX3VEamJzU2dvbnVid0o1UHh3QW1lN1R1MWYzRktvRG9TVTlOU2ZmTGhQbkd2Z3ZfSUgtbFFPcmNiUXNVcWNMNlBoMlZUeW9ENGVsaWhF?oc=5",
     "impact": "🔥 주요속보",
     "time": "12/04 18:07"
-  },
-  {
-    "category": "CN",
-    "tag": "🇨🇳 중화권증시",
-    "press": "비즈니스포스트",
-    "title": "[이주의 ETF] 삼성자산운용 'KODEX WTI원유선물인버스(H)' 9.25% 올라 1위, 중국·홍콩지수 상품도 강세",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaNXdTRkk2XzdPa3Y0cnNSa3dfTHA2STd3T2Q3YllvWEZvaVVLeV9EVXo5LVFsdTg1VGozaXNNMjJfWVFmQ3QzNG1seUNXVkhsS3N3XzBMMDJ2dWVITDQwMmVmdThleDRyR1JqWDV4Zk8tU2M?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 18:07"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한겨레",
-    "title": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wN20xUkkzUzYtc0xOMjhWbERjNGFFS0t6MXNWYlVmS0lUOXFOdHBEaFZGUzUtS2dncjVjU09NajRGS1UycEZzLVhDMVZ6a3NFajM5VHdmZ2JXQTNaRU13M1RsRHVGVVU?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "지디넷코리아",
-    "title": "젠슨 황 여파로 거세지는 中 수출 통제…삼성·SK도 영향권",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XOXNaYWNGdFZZUXY0ZjFpcGVxdGxBT3VyNVNDR2ViOC1US3g2NERFdEtSNkViNFI4ZE1vQ3lvNmRQVzNwdDJ4bzFTN2lXZVA3aURjQ0R3?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "BRIC",
-    "title": "2027년도 정부 연구개발 예산 39.4조 원으로 확정",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YcXRxZ3ptTEhsOTRPREUyTG5rTC1zd2FnUTZDRjYyY1hlOGZsdThMSWxHQjNlekl6V05QWlFIMGRaV3ZvRkx6cWlIbGhMQ3lPUkRJNW1FcmNMQUo0ZGZ6MXVZdWNidTlHRG9veGtITmozZy1aUFViMlQzWl9jZw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 16:57"
   }
 ]
