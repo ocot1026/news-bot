@@ -2,6 +2,46 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "MBC 뉴스",
+    "title": "미국 연준 추가 긴축 전망‥내년 3월까지 3차례 인상 관측도",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fc3ZYbnJ4cGIza1F3RHkzX1M4a1N4WnFSOGdQWEF0SkY0Q0FMQUM4Z3RiYjlqYnRVZGo5R2VYUGc0S3IzOW9rT0FScE1vTE85WTR2TUh2NnFvOEZRTU9HaUgzRl9ZdmotaW9XOFJBZDlLZndV0gF0QVVfeXFMTnJaYldSZnhuRXp2UnNQVk5LLTJHS0lzRjExSjYzMVU3RG0ya21NSlIzZ1VidHBsMlQ1SmpKenlta0szN3lVM2k5bWpybFhxMVdwaXBhb1dxdXVuM09rYUl4WklHVGxpbFdkR1A4TTN1NmxpNVQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 08:13"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "오픈AI·앤트로픽 “인터넷 암호 약점 발견…내년 상반기 시스템 전환”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55Z0lWZU9ZVDlUdTFxUlk5MGlPUmM1dnVKUjRPRkd1SDJHekphTFZBQkNxU1FFY3VkbkhhQXNCRDRRRE5nOTNUSWxOR2gzNmtPVGRYOElVZ0VURE0?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 08:13"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "영국 MI6 국장 “AI 악용될 위험 실재…광범위한 사이버 혼란 대비해야”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MOXY0azRFdHBWZ2JtR3QzREJHQWtOeVVEdFY3WjI5OGpfUlNRc1h6MS1ORGJxTzhLYVRDM3BaZHh5NDRZX1pfQTB0ZmY1Nk9jSlVaY3luVXVfaU0?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 08:13"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "머니투데이",
+    "title": "서울·경기 아파트값 상승세 둔화…서울 매수심리 1년9개월 만에 최저",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12aGhHMWpQOFJnSlBhZkpmdldDM1NVQTY5Y2lDdDZvOG82ekZtVFc1d3RzbDhSNHBXTWxuS2RUa3NuRTJrTlBubEQ2NFhmZzF4cFl2X3lsZk92bUkxcTB5WE1sbXUzNy05Q0HSAW9BVV95cUxOaGZpNTYtS3VOWEVUaFdCMzJLV253SlE0anRlblZ4RlVNT1YyZEVkUEtPcXloUE1uTkhxcEFpR05UVlBrQUJwRDhtWGtyeDhKUFVyNG52b19uX2xVQnJnMVVqa2g4dXE2dl9fWlBCaU0?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 08:13"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "한국경제",
     "title": "“저에게 어려운 메뉴는 없어요”…1,000만 뷰가 주목한 이삭토스트 4년 차 알바생",
     "sub_title": "",
@@ -2956,46 +2996,6 @@
     "title": "월스트리트 주간 연준 금리 전망, 미국 주식시장 반등 시험할 듯",
     "sub_title": "Wall St Week Ahead Fed interest rate outlook set to test US stock market's rebound",
     "link": "https://www.reuters.com/business/finance/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets-rebound-2026-12-04/",
-    "impact": "📰 일반",
-    "time": "12/04 19:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "OECD가 영국의 내년 성장 전망을 상향 조정했습니다.",
-    "sub_title": "UK growth forecast upgraded for next year by OECD",
-    "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-    "impact": "🔥 주요속보",
-    "time": "12/04 19:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 Scams",
-    "press": "Finviz Market",
-    "title": "사기, 소송 및 데이터 센터: 앨리스 황과 결혼한 남자",
-    "sub_title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
-    "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
-    "impact": "📰 일반",
-    "time": "12/04 19:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "스키 장비를 산으로 가져가는 방법",
-    "sub_title": "How to Get Your Ski Gear to the Mountain",
-    "link": "https://www.nytimes.com/2026/12/04/travel/how-to-transport-ski-gear.html",
-    "impact": "📰 일반",
-    "time": "12/04 19:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "암호화폐 산업의 꿈, '토큰화된' 주식이 월스트리트에 상륙했습니다.",
-    "sub_title": "‘Tokenized’ Stocks, a Dream of the Crypto Industry, Have Landed on Wall St.",
-    "link": "https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html",
     "impact": "📰 일반",
     "time": "12/04 19:21"
   }
