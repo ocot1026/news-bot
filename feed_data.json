@@ -2,6 +2,46 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "데일리25",
+    "title": "“비싸게만 팔더니 8500만명 떠났다”…명품업계가 12년 만에 꺼낸 ‘이 카드’",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15djJWX2NuRF9VZ05GUVkwZXlOcWNfZnotMU9qdVRFMU5PT2FGZGt3V0NEQXRVeG83R2RRcE9EdHNYM2M0cndCOGxiMFZHaG12eTUzaGViZWI0V3VGVHZOc1NMV0RiVkNLTW1ZbQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 02:30"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 비트코인",
+    "press": "한겨레",
+    "title": "비트코인, 6천만원 밑까지 추락…AI·양자컴의 가상자산 암호 해독 공포",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44SHd3V2FRTU9JaktlWEZhSmlPaGVybTBSQVc5cldKbFVPdlNDOEJwRmN3VURPTE5KZ3JZTG9mN1M5d3JxQXo4RGVZOUtnLTRNZUcxdWw5NXNpLXVqY19EV2NyaDk2aEU?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 02:30"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "경향신문",
+    "title": "마운자로 제조사도 ‘경고’···한국인들 ‘스시자로’ 싹쓸이에 일본 당뇨환자 발동동",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FbHVFTFl2TUU5VkdoRkhyUldKUWE4OHVsdEFlSkk4ZWpRMUZVcHZZWjU2VG84dFhSZzdVRzdUd2xVck9WQVJTeWFBc2tneXJKSU8xVTRDSDlId9IBX0FVX3lxTE5FMnFXRUUzN1FvQU9aT190V0ZTQXE4cUVhR0tmTWJhUF9FbFQ5SEFfdG5id1RXdWlLbW80c3REOV9TN2tjYXBINTI5UVJVWXlWRExaQ0hObHlkck9wZENN?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 02:30"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "문화일보",
+    "title": "‘세후 500만 원 쐈다’…알바생 일상 폭발적 반응에 이삭토스트 본사, 현금 선물",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WeHNUM0hBSGRzMzkzZ1kxN0h6aXZVR29iaGJ1OTc3Vkd1blNvbUdkN1RoWVBmaGxCVVV1T2I4dGFXVVRCc3Y0YmxMUUhNVll3?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 02:30"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "머니투데이",
     "title": "트럼프 \"美서 생산 안 하면 300% 관세\"…韓 포함 교역국 압박",
     "sub_title": "",
@@ -2957,46 +2997,6 @@
     "sub_title": "",
     "link": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
     "impact": "📰 일반",
-    "time": "12/04 18:07"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "UK Eyes Wind Power Trading Curbs to Tame Soaring Grid Costs",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/uk-eyes-wind-power-trading-curbs-to-tame-soaring-grid-costs",
-    "impact": "🔥 주요속보",
-    "time": "12/04 18:07"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "European shares slip on tech weakness, but set for weekly gain",
-    "sub_title": "",
-    "link": "https://www.reuters.com/markets/europe/european-shares-slip-tech-weakness-set-weekly-gain-2026-12-04/",
-    "impact": "📰 일반",
-    "time": "12/04 18:07"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Japan’s $2 Trillion GPIF Debates Plan to Open Foreign Offices",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/japan-s-2-trillion-gpif-debates-plan-to-open-foreign-offices",
-    "impact": "📰 일반",
-    "time": "12/04 18:07"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 키옥시아",
-    "press": "뉴스핌",
-    "title": "[일본 특징주] 키옥시아, 주식분할에도 주가 '미지근'...개인투자자 유입 제한적",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0amxieXUyX3VEamJzU2dvbnVid0o1UHh3QW1lN1R1MWYzRktvRG9TVTlOU2ZmTGhQbkd2Z3ZfSUgtbFFPcmNiUXNVcWNMNlBoMlZUeW9ENGVsaWhF?oc=5",
-    "impact": "🔥 주요속보",
     "time": "12/04 18:07"
   }
 ]
