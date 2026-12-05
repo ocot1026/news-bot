@@ -2,6 +2,126 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "조선일보",
+    "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 19:50"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 뉴욕증시",
+    "press": "YTN",
+    "title": "뉴욕증시, 엔비디아·오픈AI 겹악재 하락...비트코인도 5만달러선 깨져",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02bXRqeTR5Q3Q4bW1kaTNaWmlCY1dJNl9UdVFTVlZNMWRwNDRHa1VVMncwakxTQzZzLURlNmtuTS11cFNZZTNsb00yQ3NRbVdTRDQwV2FRNzNYMGswN3c?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 19:50"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "11번가 “외부 시스템 침입으로 7천여 명 정보 유출…대부분 판매자”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0czJsbl9CcUc2R1owcVNyUzFMZVczZ3c4RzB2VDNvZGlROGVBMEd0NmRORjJ2SzF0TWhSZmZ3VGlYNml6NjBtYjRjOTVfVWxncEJqbU1vRmtBVnc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 19:50"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합뉴스TV",
+    "title": "1천만 뷰 돌파한 ’토스트 달인’ 영상에…본사 ’일당백 상’ 포상",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNzdZUElEem5ZdmdmWGdoRDB0M2tyQmpVaVo4UlVlRnBRTHRLbmhXejlBcVJRbjFzM2ktYW9YcmtoVzJuZ0lyVEVadUpzZThrS0pUYzVONm8zSjlvYUItSTNxaGlmUHc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 19:50"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내종목",
+    "press": "조선일보",
+    "title": "\"실적은 날았다\"...코스피 상장사, 올해 3분기 누적 순이익 전년 대비 273% 폭증",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY2QwZkp0cWF1OERYX3VtSi1yZ0UzYmtWV2ZYbDdILW0yX0ZTZVc1dS1QNkJnVFpUMC0yVDJlR1BkcHhqbk9HQ29fMEVxOEl4N2lLeHFrZUxvcFRETmx4SHBIMHk1TnAzMFBtQzRCZGk5RW1FM0p1T1d5alRKUHJwVw?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/05 19:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "필리핀 중앙은행, 벤치마크 금리를 더 인상할 수도 있다고 밝혔습니다.",
+    "sub_title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+    "impact": "📰 일반",
+    "time": "12/05 19:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Uncrustables는 부족 가능성을 발표했습니다. 큐 패닉.",
+    "sub_title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
+    "link": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
+    "impact": "📰 일반",
+    "time": "12/05 19:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "일부 민간 메디케어 플랜의 새로운 상한액으로 인해 노인층이 배제됨",
+    "sub_title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
+    "link": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+    "impact": "📰 일반",
+    "time": "12/05 19:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Grand Theft Auto VI는 PlayStation 5를 '모든 곳에서 매진'시켰습니다.",
+    "sub_title": "Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’",
+    "link": "https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html",
+    "impact": "📰 일반",
+    "time": "12/05 19:50"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "뉴시스",
+    "title": "日닛케이, 사상 첫 6만3000선 돌파…기업 실적 기대에 훈풍",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85Njl1NjFJM2xlWGhQNHFHRm93aFYyeGtjNXQ3SFJfSUJUejBfSXdCcGhYbUlQSFpyNXBUUEdQMUpKWkFUeGFkZm5wcUtWc2FqT2xvbjNCMkVaWll1WmhHUtIBeEFVX3lxTE9UZk9yR0FtVEJFa05iOW5JeEV0TTBRNlBqLXJpb25oRlF4Vi1yaGxJQWVlLVFBT0Rxb084enlFSUpSRzg3UVZBdnVjT2oyUTZVTGVNVzFQUDVOejRQNHFURjRzYV9yeEdQWkxGZS1WU0lQNmw3bGYtQg?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/05 19:50"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 중화권증시",
+    "press": "글로벌이코노믹",
+    "title": "中 AI 신성 지푸·미니맥스, 홍콩 항셍테크 지수 전격 합의… ‘글로벌 AI 붐’ 정조준",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSDE5TGsxZ3ZRNFNDUUtUYmsxQVR5bl9rNklFb3pGeXRJaHlUQXM5M1dsSlRmbDhYVDMxYmQ5ekJuT2JkRkNfQmxhTjJTcExsWXhUTlBHR0RyNDA2VkVCT3hWbFJ1cjBkUkpyV3hENzNhdHlkRVZockhSbW41S2hqMjlkZWxmbVk4?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 19:50"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 중화권증시",
+    "press": "KB Think",
+    "title": "[亞증시-종합] 기술주 조정…홍콩만 상승",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uT01ZRDI1WEk1SHFYNlRoZ2NUV2xQZUFGTFpub1VqdDEwWGJGWGtTclRIaDNyUUQ0NTJYUVFpR0FKYTBya1pva3c4RlpON2Y4dlpZRTg3SzhkOGM5RDNFMzBSNENicFZuOFRtWUxaajMwUQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 19:50"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "JTBC",
     "title": "젠슨 황 \"내가 먼저 접근\"…중국 호텔서도 앨리스 황과 만나 엔비디아 정보 노출 가능성",
     "sub_title": "",
@@ -2878,125 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80Wm12LTdzRU13VVJDaVJBQW1aSTJzcDk2eXdZRVloSTAxNEFYZEVjaUd5aFYyN1Y3Mjd3WjVFNkhxenZ5UUtkU1FRc195cTluY2dNaHFkdkRWbkpILWJVZkgwVlNaQQ?oc=5",
     "impact": "🔥 주요속보",
     "time": "12/04 14:13"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "머니투데이",
-    "title": "'톱3' 역사 시작된 울산서...\"새로운 미래\" 현대차, 전기차 시대 연다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Q0U2MWxiZmI5RDNTVlJ6bFBkcnItN1NLZ3lJSTB4cUNOMTdHUTJxVWRlN3FoTDBORi1LMzRUaFBEdmRCX0VtdElNNFJKUkxaX01fcVN2UXFCNk5OYzJwZXlYNTZSZVhtMEpwY9IBckFVX3lxTE1rOUtLcmJxU2N0T3dOcE9BcHRUMk10M3hJUlhqalR2eVJTN21KdjRvbmxJUzZXLVBUNk95anNXNHdFZV93MGdoNUVMV25TWGcxamZQeTZabnVpdHo1dVptOXFQTWFFSlJETDRsNGdGbjZTUQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 14:13"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내종목",
-    "press": "연합뉴스",
-    "title": "[특징주] 美 전력 인프라 투자 가속화 기대…전력기기주 강세",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RZHNJZDRCdC1MRFh2dTVXLWJCWlVuc2lhNHRsSHdQQmgxUERwWlIzd2tQZmxJQ0txTGI4c3JfNnQ1U0VEUkFGRUVTTGZlZDQtRHNwNTVQdkdDTEZvbGtpMNIBYEFVX3lxTE9RZHNJZDRCdC1MRFh2dTVXLWJCWlVuc2lhNHRsSHdQQmgxUERwWlIzd2tQZmxJQ0txTGI4c3JfNnQ1U0VEUkFGRUVTTGZlZDQtRHNwNTVQdkdDTEZvbGtpMA?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/04 14:13"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 삼성전기",
-    "press": "센머니",
-    "title": "[특징주] 삼성전기, AI 반도체 투자심리 회복에 8%대 급등…SK하이닉스도 5% 강세",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41YUJZME1JUHFGT0xrZDdOdmNwR0pVUllQMTBFOE5OY2ZteGdmWC02QURtRTJfQlRvZkhCYUF0NS1FcXJTaktud0c2WElUNklkTGlCV0xJU1pRaElPYUxLWk5wVG5FMkZZeFdWbw?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/04 14:13"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Bitcoin at two-year low over AI encryption fears",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/04 14:13"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Philippine Inflation Cools to 7.4% as Fuel, Food Costs Ease",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat",
-    "impact": "📰 일반",
-    "time": "12/04 14:13"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한겨레",
-    "title": "젠슨 황, 엔비디아칩 중국 밀반입 첫 인정…앨리스 황 ‘구명’ 시도까지",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jYVBaV1ZUQTFHRnkwb3J6aDBTOC1KZFNGYjQ0UjY5MlZaTm5LcXRVVHl3bTZ2clEwT2ZTSEVDVjd2TkNYYmZoaEtmdE04cXJDNDQ3NFBsMzdvSWV4bjVpRHFUOFRkVnFCR3k3UTIzQQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 13:00"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "네이버페이 머니스토리",
-    "title": "AI 보안 경고에 엇갈린 뉴욕증시… 비트코인 2년 만에 최저",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXbjJ5YXpvdG9HcXMwUGItWEpNdXVxYkNBNUdEcDR4d0c2UlY1dGhTRkVKMklYT18xR19wR2ZLMTk4S21OV2lpdC1VVmwtZjROZTBsMHg5U2c?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 13:00"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "[외환] 네고·코스피 상승에 1,310원대 진입…2년 2개월래 최저",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEakhrbkFqMVQyVUNRdTVMc3l3dWJHem5JYnlRbTk1aWVrWW9MUE1Pdlcwck5Db1lDYThIR2RVWUxrQ25mYnBTY1FkNURNOTFJY2oxRkppRHg3WHV4NEZDRDRhZVN5b1BHTVE4WTRscmrSAXRBVV95cUxOZmFDSXRyZS1HaVRJMFotYVNXdTFQbkZReTVuN2JUXzFSZWtnOHFtdDgwNi1VX25IMFdkYkNhbWRoUkFqTWo4SVhjNnVVSjZGempITHltcnB0OWxQclJ3OGFkdzJKR2dRdmN3NHpkOXNBajJ5dw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 13:00"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한겨레",
-    "title": "“저축하고 남은 돈 써라”…워런 버핏이 남긴 ‘슬기로운 재테크’ 원칙",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRnBGQ0Z2RHlkLUJWVmVnMnpOQ0ZqRVpUMGVSVjBsdkJQdGUzUFBkN210akZ1dWpjdWVLOUpwTVJ4ekU3OGhrWFFhQkhjcEliSFRzbUFUSFc2ZlA1d2tmLWJhZS04bURlTjdPVlF6bDdfdVhrVkNaeXdrNk9kVUd1Rkl3?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 13:00"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "데일리메디",
-    "title": "최태원 회장 장녀 최윤정, SK바이오팜 인공지능 총괄",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zZEV6MWwyOGV3X19CQ3BnbU5XaEtvQ0dtNktWMEcwbXZSblJJVHR2WE12MzBPcFJoTmc4LTRqTVdWTHJYZEZJc2NjUlo0OHR1N25tRkhEajdWN0Y3M0pXM1FCbw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 13:00"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "AI발 암호체계 위협에 미 증시 사이버 보안주 급등",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tY0tjajZPdlhvLURuaHRENXNVM0Q3cGw5YWVPLVlDbFFRWXlSb2Zzb2VseGFaOGZvMEtlV1lyRDB1cWlhcVYtTnhQc1BHNmV4b0hFMnJnY2w1Nlk?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/04 13:00"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "대한민국 정책브리핑",
-    "title": "깊이 있는 심사를 돕는 심사 비서, '심비'를 소개합니다! - 영상 | 멀티미디어",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUtKWE95Njlpd2c1WG5FNkl1bGxzWWZtc3VKNExJRWpoTDRobUpwaGVXMFJBeTRIVzFHSlRtdVp6ekRaaENMckxKVVUxMm1sTnRaUFJGRG80WXVBUlBQeVNqcmtlZC1XUTBOME1COEU0ZHFwZVF1UUhvbnJIc243aGJVeWV4dGNZRXc?oc=5",
-    "impact": "📰 일반",
-    "time": "12/04 13:00"
   }
 ]
