@@ -1,5 +1,65 @@
 [
   {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합뉴스",
+    "title": "비트코인 4만달러선까지 급락…양자 공포에 한달만에 반토막",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKOGFvRWFFakVRbkZ3WFRtbEFrOWNkS29qUjJpbWlpMzhwR1hRVTZPYzAwZWtUVWRqSUp2V1NvR3J1MDdENjFEZzM2RlBNYi01UUM5d2xTd2FSWEnSAWBBVV95cUxPRDJkbklTSm0wYURVV3Ywcjg5N2tkY3J5NFg2M0FxX2VSc0QxV0ZWT3U2bks0WW1EaDZmUlhkUGFMVDdJQ2swbFBTMUg4RGJMY3FYN2o5VEFzRmlJVUp1SGM?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/06 06:29"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "데일리굿뉴스",
+    "title": "전국 주유소 기름값 29주째 하락…서울 평균 1,800원대",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13NnpSMF9ESzR2RXMxSENwc09vMkJ0R0ZqNzJLeUFXenFFTk1mQzRjYWNRZnQxTmVUNzBBbzNjeTlLYXFUbUlZSDJ6S2RqMEpYLUN3ZEhKYlMwNzZUOVVFY2JTX2pJejZzWnd6OdIBcEFVX3lxTE1wZ193dTVCRnhuTWM1VHNHUHlIVTdGeVcyQ28xSTdLYW43TVRkdDNUOUxvbDZ0Y2xnazJKZjQ4T3F1emt1TUZJLUo0QlNVbGs3ZkkwbWJhNTBxNzhxNV9taW5Kb0pZWkd5MG4xeHMzU1Q?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 06:29"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합뉴스",
+    "title": "수출 하방 받치는 HBM 등 복합구조칩·SSD…11개월째 세자릿수↑",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FbjFGdklvd1VCeXBkU3piaVMzVGlGcmFSY3pJWnF1MnZ5d3J1b0FxQUtYOW5vbXJYcWZDa3ZiaHJYQ2ZZX1ZnWTFZaEVIcHpnbWRWUmRmejdMazDSAWBBVV95cUxPLWtzTmp3anl4LTlsXzE2SElsYlJ5aHF4RGtLbGxmNER3Qk44Rkt2NHlsTWJZNXEtcHJZWEhUNUY4WU5SSjhHOHJYTGk2T3NoWmhLWEtuc2MyWlVuRXlwZ2I?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 06:29"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "머니투데이",
+    "title": "\"너무 올랐나\" 서울 집값 떠받친 강북, 매수심리 식는다",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwc3NSM25qekR4Q185YnpTZUFLM2Y3TGYwdUpYR0NGQXhmbk9STU5RWFpiWDlkcmRkbHk3bkpOZUxsdmFfYzdoSk96a2g5VkJXRV9vZS1fa0JZblVBS3RGOHJqNTVWdWFfbWfSAW9BVV95cUxOMDQwSURlMWZUN1h4ckRVTjJtbGg1WmZsT1RSZjBYSklFU0I5SFZHeTJma0tSUTN6YXk5dFZleWNvMkxINGR2azZQVFZ3VHl5WWN2blBjVEYtMkthUmpSU3FhX2J6bTJNOXFXbEFINms?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 06:29"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "적당히 술을 마시는 사람이 더 오래 산다는 연구 결과가 나왔습니다. 하지만 건강 때문일까요, 부 때문일까요?",
+    "sub_title": "Moderate drinkers live longer, study shows. But is it due to health or wealth?",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7033db23-62e4-4c31-bc4d-c981c0716c2a&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/06 06:29"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "적당한 음주자가 더 오래 산다는 새로운 연구 결과가 나왔다. 하지만 건강 때문일까요, 부 때문일까요?",
+    "sub_title": "Moderate drinkers live longer, new study shows. But is due to health or wealth?",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7ed55911-3251-4c04-9dd7-1c19c94b0c7c&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/06 06:29"
+  },
+  {
     "category": "US",
     "tag": "🇺🇸 미국증시",
     "press": "Finviz Market",
@@ -2936,66 +2996,6 @@
     "title": "'블루미'를 세지 마세요",
     "sub_title": "Don’t Count Out ‘Bloomies’",
     "link": "https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html",
-    "impact": "📰 일반",
-    "time": "12/04 19:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "독일 화학산업 분위기는 11월 소폭 개선되나 겨울 둔화 예상",
-    "sub_title": "German chemical industry mood improves slightly in November, but winter slowdown looms",
-    "link": "https://www.reuters.com/markets/europe/german-chemical-industry-mood-improves-slightly-november-winter-slowdown-looms-2026-12-04/",
-    "impact": "📰 일반",
-    "time": "12/04 19:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "주식은 OpenAI 보고서와 일자리 데이터보다 앞서 하락",
-    "sub_title": "Stocks fall on OpenAI report and ahead of jobs data",
-    "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
-    "impact": "📰 일반",
-    "time": "12/04 19:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "OpenAI 보고서가 수익에 대한 두려움을 되살리면서 주식 하락: 시장 마무리",
-    "sub_title": "Stocks Slide as OpenAI Report Revives Payoff Fears: Markets Wrap",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
-    "impact": "📰 일반",
-    "time": "12/04 19:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "CEO 퇴임으로 우려가 커지면서 그리폴스는 2024년 이후 최악의 주를 맞이할 예정입니다.",
-    "sub_title": "Grifols Set for Worst Week Since 2024 as CEO Exit Raises Concern",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/grifols-set-for-worst-week-since-2024-as-ceo-exit-raises-concern",
-    "impact": "📰 일반",
-    "time": "12/04 19:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Brookfield, 회사 간 대출에 대해 영국 세금 문제에 직면",
-    "sub_title": "Brookfield Faces UK Tax Challenge Over Inter-Company Loans",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/brookfield-faces-uk-tax-challenge-over-inter-company-loans",
-    "impact": "📰 일반",
-    "time": "12/04 19:21"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "뉴시스",
-    "title": "AI 불확실성에 日증시 일제히 하락…닛케이지수 6만선 붕괴",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QRXc0b19XNVg2QktUNTAzbXBaalB4TDVPRU9ETTN2NWpFNjhzdEVaejhIQU5LS0stTGFoY2tBcmhDdEJ0c3NvSmZpM3U5ZVpYMTBCRWtpMjVra0dRekdRZjZENnhUbWI2d2I3dDFaSTB1MnFOSnhvYtIBeEFVX3lxTE9QRXc0b19XNVg2QktUNTAzbXBaalB4TDVPRU9ETTN2NWpFNjhzdEVaejhIQU5LS0stTGFoY2tBcmhDdEJ0c3NvSmZpM3U5ZVpYMTBCRWtpMjVra0dRekdRZjZENnhUbWI2d2I3dDFaSTB1MnFOSnhvYg?oc=5",
     "impact": "📰 일반",
     "time": "12/04 19:21"
   }
