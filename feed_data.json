@@ -2,6 +2,96 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "미 고용 예상 밖 감소…“다음 주 금리인상 전망 유지”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZ3F2UDBpYTFBM20tOXZJOXhCY090M3V1M2Z1YkFwd2dpNV9NN3EtN3VZaUV3R252UFMtQlA3S2FMWUlub3RSb25oZkhQLXN5RlZ5SWlsWnplRFk?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 09:43"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "워런 버핏, 고향 오마하서 조용한 가족장…아내 곁 영면",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94c0dkVVVWSDJBX3hkUEJpTk9WMTd2RGFMLVJ2ZG5uOXpJZnBoakZUcnhTX3hHV1VMNW5fLTJVSjZTdjBVMHJsTnJvYlpKR2RPS3k2cDhyeDNNTWFMNWdTZHZRVU5vRU9qUmVzb21EM1c?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 09:43"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 트럼프",
+    "press": "KBS 뉴스",
+    "title": "트럼프, TSMC 미국 공장 기공식서 “반도체 지배해야 미래 지배”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IOGM0QVZoVFA4eEx1ZWYyeU1tbnJJWVVxNDZ6aE1kbGJ2R09jbTQwWFZSUzVZb0RZNnJOcTZRdlBJS19SOVo0bEJ0ZXNiaHM2UjNNWHk5Nk8wVzA?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 09:43"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "“삼성전자, 미국 냉각업체 모덱서스 20조 원 인수 막바지”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JT3Zxd29ieWlRQUhESHR1dzg3dXdjT1FpZXlkUFBiUFF3SmE5T0lVcW9ReFI5NmVlamhHOGNZZDkzbnpJenVYY1FTbkl0U1RJczJKWEZWZVFfS1U?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/05 09:43"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "JTBC",
+    "title": "‘스시자로’ 원정구매 논란 여파…일본 병원서 심상찮은 기류 [이슈가 머니]",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hV1ZzTXB5MHVPTHB6cF9EcWdPSTdGWTVHU0NYMFBfcXhpUmNIcmVmQ2VyMHJZSXQySXFrbkMwTHB5TExfLUYyX01nMHZLRkZGRW9GQg?oc=5",
+    "impact": "📰 일반",
+    "time": "12/05 09:43"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "젠슨 황, 의원들에 거듭 '기억나지 않는다' 답변",
+    "sub_title": "Jensen Huang answers 'I do not recall' to lawmakers again and again",
+    "link": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
+    "impact": "📰 일반",
+    "time": "12/05 09:43"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "파키스탄 반군이 대규모 광산 프로젝트를 공격해 인질을 잡았다고 당국이 밝혔습니다.",
+    "sub_title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+    "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+    "impact": "🔥 주요속보",
+    "time": "12/05 09:43"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "거의 하루 종일 주식을 거래합니다: 새로운 '밤새' 세션에 대해 알아야 할 사항",
+    "sub_title": "Trading stocks almost all day long: What to know about new 'overnight' session",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a985b2c5-0464-4292-bc58-9711240ce642&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/05 09:43"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "S&P 500에는 에너지 및 의료 부문의 주식이 추가됩니다.",
+    "sub_title": "The S&P 500 is adding these stocks from the energy and healthcare sectors",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b4809975-f47d-45ff-9b15-4bf71829aa61&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/05 09:43"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "경향신문",
     "title": "“SK하이닉스, 뉴욕주 450억달러 낸드플래시 공장 계획 철회”",
     "sub_title": "",
@@ -2906,96 +2996,6 @@
     "title": "TRADING DAY AI, 기술 의심 소용돌이",
     "sub_title": "TRADING DAY AI, tech doubts swirl",
     "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-03/",
-    "impact": "📰 일반",
-    "time": "12/04 07:14"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "AI가 암호화폐 거래를 삼키겠다고 위협하고 있다",
-    "sub_title": "AI Is Threatening to Swallow the Crypto Trade",
-    "link": "https://www.wsj.com/finance/currencies/ai-is-threatening-to-swallow-the-crypto-trade-b7b83c8e?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/04 07:14"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Charles Payne: 황의 청력은 과대광고에 부응했습니다",
-    "sub_title": "Charles Payne: Huang hearing lived up to the hype",
-    "link": "https://www.foxbusiness.com/video/6409233863112",
-    "impact": "📰 일반",
-    "time": "12/04 07:14"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "트럼프는 연준의 '인플레이션이 좋지 않다'며 강한 경제는 더 낮은 금리를 요구한다고 말했습니다.",
-    "sub_title": "Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates",
-    "link": "https://foxbusiness.com/politics/trump-dismisses-feds-inflation-yips-says-strong-economy-demands-lower-rates",
-    "impact": "📰 일반",
-    "time": "12/04 07:14"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "의회는 Nvidia에 대해 분노하고 있습니다. Jensen Huang의 워싱턴 문제는 이제 막 시작되었습니다.",
-    "sub_title": "Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning.",
-    "link": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255",
-    "impact": "📰 일반",
-    "time": "12/04 07:14"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "의회는 격화되었고 Jensen Huang의 워싱턴 문제는 이제 막 시작되었습니다.",
-    "sub_title": "Congress is fired up, and Jensen Huang’s Washington problems are just beginning",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e0b3b8e7-c4b4-41b1-978e-b3b8f3884668&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/04 07:14"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Jensen Huang은 어려운 질문에 직면합니다",
-    "sub_title": "Jensen Huang Faces Tough Questions",
-    "link": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/04 07:14"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "트럼프, 연준의장과 오전 통화 공개…금리 인하 촉구",
-    "sub_title": "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
-    "link": "https://www.foxbusiness.com/video/6409227087112",
-    "impact": "📰 일반",
-    "time": "12/04 07:14"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "복귀한 젠슨 황: '다시 돌아와서 기쁘다'",
-    "sub_title": "Jensen Huang on return: 'It's great to be back'",
-    "link": "https://www.foxbusiness.com/video/6409187281112",
-    "impact": "📰 일반",
-    "time": "12/04 07:14"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Lou Baseense: 초당적인 에너지 허용 법안은 타협과 협력의 전조입니까?",
-    "sub_title": "Lou Basense: Is bipartisan energy permitting bill is a harbinger of compromise and cooperation?",
-    "link": "https://www.foxbusiness.com/video/6409228170112",
     "impact": "📰 일반",
     "time": "12/04 07:14"
   }
