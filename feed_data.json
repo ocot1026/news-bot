@@ -1,6 +1,106 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "경향신문",
+    "title": "비트코인 흔든 ‘양자 공포’ 뭐길래…AI 암호 경고 사흘 만에 4만달러대로",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OZndDdFdQMXRETmV5TnBjRWR4VXhGbHlidVA2enQzVERtWnZKdTJSX1lpWTVObENYNmk5M0NRY0NCaVh2aGc0anJIN3JQYThkM1ZtUFlqQm92Zw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 20:44"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "마켓인",
+    "title": "서울 집값 상승 멈췄지만…95주간 강남·서초 10%대, 한강벨트 20%대 올라",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xYXhCTlowcDdOTURfUVlaREM4YU5oOFZycjlwS3o2eHJoSEMyb3psU0Z1WklVSDFLQ2ZXTFVqQkVVRDBzTVNXVXhScnRYYWhOeTJ3RG1BYkhiMEVJODJfYUdSSnBQSk1IQzRHd3M1dmdfMU0?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 20:44"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "최근 5년 실질임금…20대 '나홀로' 감소",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zeDlTaXNpYWtCTEpsUHVFWWpFc1doXzRFRll3UlUtVkF3LUZyVE90OHcxdkRBSXpnbF9PN1B4Q2tfVTdacGpYZXpqVjB3cHN4NERMTGNlbjlrQQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 20:44"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "JTBC",
+    "title": "이 대통령, 임광현 ‘주가 누르기 독소조항 삭제’ 게시글 재공유…\"국가 역량 총동원\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KeXVYTDg3U0NON0h5eFJPV2xLWE5RZHhhd0E0UVNfckhodHVoV0puSlVKeS1MVWhmZ1JWMDZiblZtWllXREJUeUpIaWFmNTJUSzdoRA?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 20:44"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 엔비디아",
+    "press": "조선일보",
+    "title": "엔비디아, 20년만에 분기보고서 제출 연기…젠슨 황 스캔들 영향",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0hnbjJxcVpkNmUxbEVmUlpPNWhTOHVjNDROZUZybnREOFpBNGVhajNPZWY5d01od3ROSUR0S1lmUVd3RnhzOXdoQkxRb01VQ0hic0JRRVk3UXRtNWcyb1h3R0dtUUF4SU4xc3hrN1ZiZXRsSTczRFVuMzc3OUJVYjFmYw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 20:44"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 GS건설",
+    "press": "연합뉴스",
+    "title": "GS건설, 사가정·여의도서 1조6천억원 정비사업 수주",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5dXBmbEl1Y1p3a2hPdnh6a3pMWXR2OGprdDhOS2c2Z2VGa2ZCcXEwaDJkWTNVQ3cwbFpxQzRxVmVqUjMzdWZLaC1xbElvaDVRUTFKc0VvRnVWMWfSAWBBVV95cUxOY19HMGJwMGRSdGVxN1dKV29Sa2N5bU0tXzZYSTdLZmtYRzY5QVAzNTdJMUVHdVVjYjZObzdtVnZLZko3YTdHU050WmJLN2VEaXgxb2lVU0ZTcGw5U2VES3c?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 20:44"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "24시간 거래가 다가와 골칫거리와 기회를 가져옵니다",
+    "sub_title": "Round-the-clock trading looms, bringing headaches and opportunities",
+    "link": "https://www.reuters.com/legal/government/round-the-clock-trading-looms-bringing-headaches-opportunities-2026-12-04/",
+    "impact": "📰 일반",
+    "time": "12/06 20:44"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "중국 규제 당국, 확정 자금 196억 위안 반환 추진",
+    "sub_title": "China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds",
+    "impact": "📰 일반",
+    "time": "12/06 20:44"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "아주경제",
+    "title": "日 증시 덮친 코어위브 충격…이번 주 기업 실적이 시험대",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TZC1NY2dmZUxscjJPRHMzeGRpTGtjd0t1dW94RllQd0JpR2NWXzBvWkNBYTVvXzdpUm43Q0VLcTQtZnpQZ0NZMFNBczBnLWczZWJnWl9MTl9tZ9IBWEFVX3lxTE5JVEhxRlJhVWphX2hzM0RXR0gyS2RXRU5EUlJ0eGJqNTVteWJUdjVWOWNoZHBNN2hYQjlJeWc1aW1HQUZNWWVwWDVXU091bTB6c0hLNzBUTlA?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/06 20:44"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "연합뉴스",
+    "title": "KKR \"韓기업개혁, 투자 매력 커져…AI·반도체가 실적 견인\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pd2NzTVd6ZjBwVDA2ZU9uWFJjVVlmQVU2Z3NOV0hhMWVpTWxjSjJNejVyWU16aXo4dGVJQ0xZWkhaNTg4VWxmMF80M180ZGZKSjRXUkJLWHlENnPSAWBBVV95cUxOOGVKaEpndUdqYzZRT181VDlGTWppNEYzbzhJYS1IbXJnMENiQzZPdEt1bFJ5VGd4QzR3X2tQU3Y4UWFKSTBZS0wxc0lpXzh6a2ZwTExYS0M2NG1OcmVXWFM?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/06 20:44"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 한경협",
     "press": "경향신문",
     "title": "한경협, “최근 5년간 20대 청년 실질임금만 1.6%↓…비정규직 비중 40→44%”",
@@ -2898,105 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BU205LWM0YjZDUW43d0Fkc2FCd09wRGpHczctRFR4UUNIUmRseHZlMjhpSGV5alRkQ0djNU1WblIxT0dac1lXOEpZeWllOFpwbU5DSEFwcVFjWXg2MFZZYTJXcm1zV0hZTU5KRHpVbUw?oc=5",
     "impact": "📰 일반",
     "time": "12/05 05:32"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "[잇슈 컬처] ‘투자 귀재’ 워런 버핏 도서 판매량 급증",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iRnN4eVNrYm1DbGx6bkxkODFFZlpNcjRrM3oxb2JVOXV6LTlTOU1fSFBMSkFDYndLN3k2dXNtWGotd2ZfNWI1WThQZE5CTjVDNmVkaGVQVnJfOUE0U3JVakF4WXFtZw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 05:32"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Jensen Huang 청문회 내내 Nvidia 주식은 강해졌습니다: Michael Lee",
-    "sub_title": "Nvidia stock got stronger throughout the Jensen Huang hearing: Michael Lee",
-    "link": "https://www.foxbusiness.com/video/6409266715112",
-    "impact": "📰 일반",
-    "time": "12/05 05:32"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "비트코인, 49,000달러 아래로 하락, 4년 만에 최악의 2일 하락세로 향함",
-    "sub_title": "Bitcoin sinks below $49,000, heads for worst 2-day slide in 4 years",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=146f3784-5414-45aa-8c47-275eb40d1fac&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/05 05:32"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "프랑스 채권은 '위기 영역'을 벗어났지만 2027년을 조심하세요",
-    "sub_title": "French bonds have exited 'crisis territory' but watch out for 2027",
-    "link": "https://www.reuters.com/business/finance/french-bonds-have-exited-crisis-territory-watch-out-2027-2026-12-04/",
-    "impact": "📰 일반",
-    "time": "12/05 05:32"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "NSA 양자 컴퓨팅 경고로 인해 암호화폐 시장이 흔들리면서 비트코인이 50,000달러 아래로 떨어졌습니다.",
-    "sub_title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
-    "link": "https://foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets",
-    "impact": "📰 일반",
-    "time": "12/05 05:32"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "미 국채가, 11월 고용 '쇼크'·AI 불안에 강세",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93RkUwYnpRYnNzUjJ5aHlaQkxpT0pqQ3VCWkRiRkJDMFlkeC1CX3BhSVA3Um5kWlZndGowcUdNNWlXb0ZjTU14M0ZxdUJOdF92YUpGYjhPRzJrVGhmUmk5S2dwZkNFckRXcEZ2WGo5SVDSAXRBVV95cUxQNjhFSGtwemM2azJIOE5oMjFtampodXZUeHl0UG40bXVaME1NaW9vYjZyOUdlWFBET1JNczFFOW45d3RkY2hjN1JQTlJJVUdjenpzR1lNZG41bFFCYTBGMHJsMm10cXFfUFpGbTFnY2lmcDd4Sg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 04:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내종목",
-    "press": "매일경제 마켓",
-    "title": "코스피 이어 코스닥도 매도 사이드카…삼전닉스 6%대 급락(종합)",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHVF9zTndldm9nNGFYUTN5MlFTdjlxcHdyTzY5ZzlwRWpzUUZWNzVRNnQyc1NFeU50dVg4VlRSZWpBTk9LMmJ3NF8xaEFJYmRMRlE?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/05 04:41"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "AI 에이전트에게 은행 계좌에 대한 액세스 권한을 부여하기 전에 이 내용을 읽어보십시오.",
-    "sub_title": "Read this before giving an AI agent access to your bank account",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=891d2933-7df1-4f0a-9d0a-63c1cf4a0af6&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/05 04:41"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "폰지 사기꾼 폴 리건, 연방 교도소에서 15년형 선고",
-    "sub_title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
-    "link": "https://www.wsj.com/finance/investing/ponzi-schemer-paul-regan-sentenced-to-15-years-in-federal-prison-59179181?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/05 04:41"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "사이버 공격 이후 국민연금과 자녀양육 사이트가 다시 온라인 상태로 돌아왔습니다.",
-    "sub_title": "State pension and child maintenance sites back online after cyber-attack",
-    "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/05 04:41"
   }
 ]
