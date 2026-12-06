@@ -1,6 +1,126 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 트럼프",
+    "press": "JTBC",
+    "title": "트럼프, 대문자로 \"미 금리 너무 높은 건 연준 잘못…대폭 인하해야\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMa1Mwc1NVVEFXTXpRVnFSLV91RWhKakJyUldiMGFDcHpWWS1vUklXaG1NUjV0REhkVzZVQmlWVG1mT1dNSVNZQXc2Y2JwcDZaNDJmLQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 08:14"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "머니투데이",
+    "title": "[기자수첩]'성긴 그물' 된 주가 누르기 방지법",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtOHRtN19YWmx4OVZIWnFsUFRTaHhBNXVxWTVSRVFrWVV5eHpEdmtTTVB3dFNXM3BvVWdaS0lrRnA0NUE0dElQdHZQMVhFaDhaTUlpWENnZUV0OVZSRGlBT0l3NkI5alRN0gFuQVVfeXFMTUNGTFcwUFU3LTNiUlBRRUpOMnNNQkxpSUxPNGFZV2VaVndIeXZUblpGY0RjdWZ4N0w0M25rcDJHNThONGR5T2VSSlhrdHBXWUNhU2ZTRkdpVS1fek8xRGg2cjZySkFLTklzTzFnZXc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 08:14"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 노동부",
+    "press": "YTN",
+    "title": "노동부, '이해욱 갑질' 오늘부터 본격 감독...\"면담·설문조사\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lV1U0M3NWZDI4aWg4cGJ2clhmcmgtSWplNlQybzZpaUJEakJUOUJhbXlSdmRidHlZM3NMd1k4bFRpalM3dDR6UzM0OWZiUVdKdDNwY0ZEZy14cE1sR2c?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 08:14"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "“미국 안보국, AI기업에 ‘암호해독’ 연구 중단 요청…중국 우려”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzQWFzX3dyYUIySWJaLUdBTjlFNTV4NTEtUmVxLWgtcVpidzFqSjgwQ1hBMW5zbjRWTEpYaThReE8wWERwZXJXYTRTY3JrSm0tYmxuSGtUMjRKb1E?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 08:14"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "조선일보",
+    "title": "\"내년 수출 1조4000억달러… 반도체 37% 늘듯\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVS1EMXZsQ2RRTnZUc2lKVUs5NVFhaFc5cVBrN0EtcGVURzdJeTJrRjc4RVdxenZ4UE5uQzVtY0ZIZkdVMU5WcjM3N1RFaG1HazVsZGhIdzR3MkRMMDhhS0ZLdHl2UjJZTUw3bWVCQUxXaWVEcGpLWGY5SkNPZDRFb0xxb1pJdWR3UzNieDNB?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 08:14"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "중앙일보",
+    "title": "“개미가 훔칠 건 딱 두 가지” 돈 2배 불릴 버핏의 철칙",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41MGJTTEVreFVwQ0dXS0U2eUlBS1pzaXNyY1ZDS0pLV2JTWDVlc3ZqUlRiNEF6MmNpSTNtTzIxU3gtb2lCRDMwN1dSMXdCWGZaaXdJcXdn?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 08:14"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "Investing.com 한국어",
+    "title": "비트코인은 왜 양자 보안 전환에서 이더리움보다 어려움을 겪을까?",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WVG94cFpWLWY3TEJyX2NFY3RtaU00aXZtWDRZdU5udHZfQ0J3a3JiYlB3ZWpRUGhCYnU2aVlRN0lfR0hRa1lSX1JUVWtwR2dkTXhUR1hQMWtYeHRsR1Z3dk1LclNwaE4zVkktempqY3dRN1U?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 08:14"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 SK하이닉스",
+    "press": "뉴스드림",
+    "title": "[특징주] SK하이닉스, 6% 급등…한 달 만에 140만원선 회복",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Xc2ROYjctVU5oYk9QVG5UQWdETXdpYWVkRXNPak1QeUpxVGpneUhzYjlnOVQ0TGcwcVYybWNNWmNELWxUbkN6aHA2amIzd0hKUUc1dXRUVnd3cHNrSEdYUEdaWTNVcDEycUHSAW5BVV95cUxQM0owR2hCZ0Rhc0hwZW95c1hncUg5djFwV1pqSXdVTVhwY3otT0RHN0hzOHB0VDNYZnFnay1CZE5CdXRFWlJKM0NIbEt5Mnl1ekZpMGNJYVBzRXFRbXlhcGpiZGxYNXhiWFZmMW9EQQ?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/07 08:14"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "나스닥 선물은 거래자들이 기술 거래를 보고 연준 금리 결정을 기다리면서 상승합니다.",
+    "sub_title": "Nasdaq futures gain as traders eye tech trade and wait for Fed rate decision",
+    "link": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+    "impact": "📰 일반",
+    "time": "12/07 08:14"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "아시아 주식은 AI 우려로 인해 미국 주식을 추적할 수 있습니다: 시장 마무리",
+    "sub_title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+    "impact": "📰 일반",
+    "time": "12/07 08:14"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "맨시티의 속임수 뒤에 숨은 강력한 인물과 세부 사항 - 958페이지 이상",
+    "sub_title": "The powerful figures and detail behind Man City deception - over 958 pages",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/07 08:14"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "비건뉴스",
+    "title": "일본우정 중간 순이익 62.9% 증가…유초은행 실적 견인",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KM0RxeEVXTGFRQXN4dk4tNHlkcUpiQWNWSlFqdVhZNXg1SjRkOEFKdmxidkxNQkx0TGgtVzBsQVZJYlFCRXcxbXpSbHEyQ00xaXFYUjhIcmpFSWsxUklUSUtpTHVxQQ?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/07 08:14"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "KBS 뉴스",
     "title": "암호체계 무력화 우려 비트코인 급락…‘AI 사이버 혼란’ 경고",
@@ -2878,125 +2998,5 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
     "impact": "📰 일반",
     "time": "12/05 17:00"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "트럼프 \"각국 관세에 미국 타격‥미국에 공장 안 지으면 300% 관세\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVXVvSFVYZk1wenUwVHNvRXpJd0lCb0h1YUNaUVBVRnZTMmw5Ukl1TVU5bnk5VGtfNFBuQnRWZ1pnT3Z5ellCUWNOS3E0bzVKYlQ1cWpGVmtXeks2ZVp3aGdIQ1QzNV9BNlBkSjlKSDBGS0N00gF0QVVfeXFMT0hLUnZVYnBzNXhub2M4VTJaVU1YY0hRQ1pWYVFtU1BRMUVwQ3oyRTZQdGdMTHAwbVFnMGJYeUFWQVRjX01tX085RWJIempUaUtMWWRsUy1MdElSZm82NmtxZTBQUUFPSVh5NUxINEMtUzNlYTQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 15:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "네이버페이 머니스토리",
-    "title": "은퇴자마을·공공임대 확대 소식 속, 서울은 0.02%로 숨 고르기 (11월 5주 부동산)",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GQmR6VjBZa1FQUUY3NzBwOXFqSlJrSG1kaVNBTU9DMG9ySE1YejhVeEhKSGRaeVJ6aklKS2MyVmpKZHZ2em85VTRKQktob1FRTlE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 15:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "이데일리",
-    "title": "‘마트’ 위에 ‘아파트’ 짓는다는데…홈플러스 정상화 해법 될까",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR1BYV09wcHhuUmc3a1BhYnRlMkFvcE5UMDRqcC1hb3ZBV1ZNRUVua2tlQ01TVVQzaXlTTmRMUW1uOW4tcGw3bUw0TFctN0VOb3R3Q1B1MlM2UGxScndiemttQnRHTnlKak4tSTV6NUNLRnhIOGVTWm9pUlc1dGpycA?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 15:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스",
-    "title": "\"SK하이닉스, 美뉴욕주 60조원 규모 낸드 공장 계획 철회\"(종합)",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmWU54NmV5YURFNTJtNWJqYWJTcnZ4SHB6MFVReHR6VnFpSGhVYl9WLWhFODc3LVZ3bXFVOHBKUkVNSl85ekRmZjltb2Y2aUlUMlQyaWlIOHZwZTTSAWBBVV95cUxPUzZob3hYeGpZakdBUDJtclNscGNvUHRTZjZPRmJ1TkhXbWowc1BfRi1pNjViVDdfNjJSWHc0Nnh2OUk1eTdaazV3bFFUb0NIVXZBRmZsdlotOVc3VC1nREk?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 15:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "트럼프 “미국에 공장 안 지으면, 300% 관세 내게할 것”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95a2d3R0Ffckowazl0UEJRSVNDN1ZLZUxDdVJIajdNT1ZuT3FLdGVNeFd2TXJYN1YxWk9CdVlFWVhxX2JvblA3azIteGhWejlNQmxiam0tNmVfZFk?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 14:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "뉴스1",
-    "title": "'양자컴 공포' 비트코인, 14% 급락해 4만달러대로…\"FTX 파산 때와 비슷\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TUV91blphNXlkakhvZHloRkZmNVZ2X1BsdDJuaC1IRnF1dmdVQjRiWjZzWmw3WmV6MnFLTTJYVlJoYk9wRHh1U3I0Vkd3b0p2dzZHMXlDZ0FPVDRrR3EzYVY0aXNldw?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/05 14:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "뉴스1",
-    "title": "美 11월 비농업 고용 6000명 감소…'9만명 증가' 시장 예상 크게 하회",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sLXVsSDVZdDEtbHFqUDRCUzY0bmlvaktoMVdIRDJGZ1NMR1hxb3NCZnB6dkFtSEFYTDdvcXJmVEpzWlFlTjJPLUN0QVFOYmFYUnJXWlh0MTQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 14:41"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-    "impact": "📰 일반",
-    "time": "12/05 14:41"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Meta's Muse Charm hits the market",
-    "sub_title": "",
-    "link": "https://www.foxbusiness.com/video/6409274908112",
-    "impact": "📰 일반",
-    "time": "12/05 14:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스",
-    "title": "\"삼성전자, 美 냉각업체 모덱서스 인수 막바지\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WSmNYWGlpMExlOGlHd1R6WWJRRDJSbGo5Y3FRZE5QMWZwYjhxNVBHR3JicFFUVXNOS3c5R1lCdjlBTkR5dW1ZQ3hWRmlxTDBGM3pOMUhzYUE1YmPSAWBBVV95cUxNVk0xMUw0bk1NQXVvVmVhLXNCR2w2WXFueHJaOWttT25RcE9rTTA1MmNnUjNrQnM5TFAtTFJ6eDltNlA5RHdYU2NtSE43a0RsUGVSVWxmSnZFc2g1c2FQSWs?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/05 13:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "조선일보",
-    "title": "[산업X파일] ‘스시자로’ 열풍에 항공사도 발칵…마운자로 갖고 비행기 잘 타려면?",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMEc3UWNKN2wtek1GeTYzNWEyMTNBSW1nVUxudnRvek1jRGNZNTNuSHNsdDJFaDBRY2pzaTdkcVc0SkFFTjMyeW40V2QzcWhVR1U2MFlQaDBOdm5FSEc5NHRhbGZNSU1iZkNRQlF6S01lSDdXa2lUbmdIaHFrNTNUSW0wa0ttRUZPemoxdmk5Yw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 13:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국무역협회-KITA.NET",
-    "title": "수출만으론 통상 압박 못 넘는다…투자·협력으로 전략 전환 필요성↑",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWjhTdHh0SXNxbk1vVklCOHhzVEJ3dV85ekpfdUpHX1ltcjNGdldUXzJ5anFFc05BSEpYTVhjTmtxNi1kWld5ZEV6cHBCcldSRkZraXhwMUVZVTB5cF8yNzgxYmlubW9FaHBkSFdvbDY0WDlSNkFVR0c1UnRRQ19EdE5pZlNNS0dpdTJUWko5XzM2ajA0ZWg0aUNoN09qdmJDWmpkQzhvcTJlbDg1LTB5ei1BTm51bmFEM1Y0Q29RTE1aNG5WZ3BwVE91eW85Zm9Gek50eS1R?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 13:41"
   }
 ]
