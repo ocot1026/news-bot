@@ -1,6 +1,106 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 비트코인",
+    "press": "KBS 뉴스",
+    "title": "비트코인, 암호체계 무력화 우려에 급락",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByVGd0ckFpcjlaUDlSOTA3R3lUUWY3YktQamt6Wm1ic05WLXNVdjZfd252WHJzbjB1d1ZPVHZFdkVmdkhUOWs0QVNvZVZoZXdFeGJELWxGejhZRDQ?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/06 15:39"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "\"인터넷 암호체계 취약점 발견\"…오픈AI·앤트로픽 공동 발표",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oWjVmVVpwdEhJeFViSVYySTlnVW9FTmgtYnJCd29PSkdaRWpxc3N4VkRxbDlKVS13bVMxV0RfdmdzR2FZU3REMlAxLVZQdkdSRVpBQ3JIMGdaa3hLRzROekk2TnpfVU5TSWJ6dHlrOE4?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 15:39"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합뉴스",
+    "title": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKNU43YU5XR3RiOVBHaUdfa2VWX3ExNjdUY1M0Tzc4OVo3enlqUHNQclduLVpkM2lQdldhNVFac1ZFVnhnTFhlOHpvTW1nTlNLQjl4V3MxM012MzTSAWBBVV95cUxNU0FCanZCMTc0bFZQUWxYaVdyb0RTaHVwS3lVSURMcU9mMzlrYnp6N3Vqb2oyTm5JbDRvTzJ4a2FsZVZXdmNYcnlxX0VYbGpqNTV4bVNETUFkNVlyZGZLano?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 15:39"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "오세훈 \"中로봇 깜짝…서울 곳곳 테스트베드로\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4TGJ6bHdNck43RlZ1LTlHdzd1dS1pajFzSnQ4NlBlbkZyOWFOMERKXzJoZVhISDVmSl9WS1RXWm10ZjQwbzFieTEwVFl6aUZRVy1OdzdINFNPQQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 15:39"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "MBC 뉴스",
+    "title": "미국 캘리포니아, 새해부터 인간 상담원 연결 의무화",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sNFlQTzFlVzFTdTFORnlmbmdlbWlzeEhTem1DeUlzSnFBbEtJd01NeGNsaGVYMmJzRTZna1hHcWh0VU5lVjA0dktaWDRtc0hVME5MRlZzZzJ0LWFCUFBFakt3OEFZaG43TmlrbVdsMlZBcUdk0gF0QVVfeXFMTUszZTBNbk5NaVc1aXc0NG1VOVZ3dXYwb2ZNVVVGOHBWNjJ6X3F3UkhRR2xXRy10QVJXcFRkLWxvN1Vuczh1Q0piQ0FvYzNwdUlJalBIbEZrLXpvUngwWjd1aExQS0JiSnBGTE5ZeEVBU3hEMUo?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 15:39"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "靑 \"'주가 누르기 방지법' 독소조항, 李대통령 지시로 삭제\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YZEFnTmNieDJ2UEl5M3JKdGxLQWsydGJHSzJ4cHU0UUJBZVQzbVd6dzJ6UHg3V1pnZm1CNTRfUVhJdGRneDA1azdZQ0NQYkdBV0hHYkNrckRmdTdjRHFpNXU2YmkwalZKQ28wUUxqQ0w?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 15:39"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내종목",
+    "press": "연합뉴스",
+    "title": "코스피 이어 코스닥도 매도 사이드카…삼전닉스 6%대 급락(종합)",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00QmtHSnNab3ZCbl9oZW55Ri1WM2ppM2dFai1OUFJzbmo3aHI1V3JaVFRkeVFTSjYxdHJ1VE1pRlZ5SnU0ZUZPNmlQVHhJVWJjRFptWlNtWFNtc1HSAWBBVV95cUxPeEJuVGx1WThPUmpKWml4ejdxenJCSTFkOXNIcDhJTjJETmtSVjllTURVelM5QkNCVjJqN1hOWWpKY1k5OHRQUC1hX0Fmd2RmN2R6eFlnUGRibjdtdHdtT3g?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/06 15:39"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Australia House Auctions Struggle as Property Downturn Deepens",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
+    "impact": "📰 일반",
+    "time": "12/06 15:39"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+    "impact": "📰 일반",
+    "time": "12/06 15:39"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "조선일보",
+    "title": "\"코스피 거품? 일본 대비 1/4 저평가, 총수가 진심 주가 상승 원하는 이 주식 사라\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTTUyZzM5Z3Jna0N2WUo4ZDZ5Rzh4TXZibXE5YjZnbFljMy1FOHJMT3BfNWp5cTFNNFlKSnZ3R296clNhTmM2ei1VLWg3MmNPeFJqejVQV2EzWXNzN0FYclVISWxfSzV5Y0tXQ1ZVSlMwLTg3bG1MNWFrYWUwT28xVg?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 15:39"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "연합뉴스",
     "title": "\"직장 조직문화 100점 만점에 57점…25개 지표 중 18개 F등급\"",
@@ -2896,106 +2996,6 @@
     "title": "2027년도 정부 연구개발 예산 39.4조 원으로 확정",
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNRXFLT25fYXhMN1h4U3J0cnlSVmZIamVPVTRITW53Nm9QOGlGVHNNeUhwWGpjVGhva0RUT1ZiNUk4YjdKVzFqeXJtVzdUc1dGejljYzBpZFdDSEU5bDlkb1ZkbmhrMGdOLWdsVVR5TGVfWm45cjQ5a25hRzY0ODYwaTM4UklSMVZVTmwtbmFhVzJvRFozei1VaTVlNjBwYXNaTnRRM2FBS21MN0VzdzNYMTZzN3BrTWtWT205YkNqWDc2R1NsU1VEOEh5NEtRWXdmdVNlOXB2ajUzbEtyRGx2dmctQlc1SU9hN0dOSURfM0lIR0VrZGhBOFl0M0hwYnZNUmFWRXRTcmtzMWVlaC04NWxNSVBTNnRYdnhoalhCZFBYbmlXWTY1VVpIMVlRN2dRc0s4V1JJRmgwOE9IN3luakItTXZBU3llRDRMOC1ncWFDMEpvVl9iWmRR?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 00:03"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "뉴스1",
-    "title": "의혹 쏟아지는 DL그룹 '갑질 논란'…오늘 경찰 고발인 조사",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90aWthU3lENGVWS2dTRDVGeG5nV0NyRG15dmJHMXJwS3M4bGNUcDFXUXpBV1Y5MDZaZGY1ZXpvelg3Zm4xdEw3V01CNE83NUdMQ2JuU05KbjhpcHVHOWJtU2s5Z0s?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 00:03"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "조선일보",
-    "title": "[속보] 美 11월 일자리 6000개 감소… 8만6000개 증가 예상 뒤집어",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFEwOGRUSHY4N3hCMUZyOHhYXzZKR19tcGs4bFRFSWJ0MkdpWF83NFdTc1ZTTlMxYUF3MHNOaG9lSGQ0YVZxNFpIRk82aGJqUmJLWFFvNVV4OVphTmVLQTVnaUVJZmViVERGdHZxRDF1YTFMdDR1MlA4QndEa2N2TlMzZ2VrUzFE?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/05 00:03"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "대한민국 정책브리핑",
-    "title": "관세청 '모두의 수출' 종합대책 추진…수출 유망기업 3000곳 발굴·지원",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kd3hiNkpqSExkcGZBZTQ1TXhMRExxOWRRWW5HbUFNYXJGbHBXXzRCX012dUxHNUZCb1YtdW9fNUtsTF9QZVJrNVlxenRmM2JKVl9oUW5QdTJNLS1LMUxGX3dPeFB6bFkwWVdmRw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 00:03"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Dow opens higher, S&P 500 and Nasdaq fall as investors digest a weak jobs report",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=995ff8a6-d61c-4540-bddd-2ee0b0b6515b&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/05 00:03"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day",
-    "sub_title": "",
-    "link": "https://www.reuters.com/world/india/indias-swara-baby-products-86-million-ipo-gets-bids-only-66-shares-final-day-2026-12-04/",
-    "impact": "🔥 주요속보",
-    "time": "12/05 00:03"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "US unexpectedly sheds 6,000 jobs in November",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/05 00:03"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "You’re About to Make Your Last Mortgage Payment. Now What?",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html",
-    "impact": "📰 일반",
-    "time": "12/05 00:03"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
-    "impact": "📰 일반",
-    "time": "12/05 00:03"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Treasuries Rally as Traders Pare Fed-Hike Bets on Weak Jobs Data",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets",
-    "impact": "📰 일반",
-    "time": "12/05 00:03"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "US lost jobs last month as unemployment ticked down",
-    "sub_title": "",
-    "link": "https://finance.yahoo.com/economy/article/the-us-lost-jobs-last-month-unemployment-ticked-down-133629425html-140949325.html",
     "impact": "📰 일반",
     "time": "12/05 00:03"
   }
