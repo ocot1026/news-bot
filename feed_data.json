@@ -1,6 +1,86 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "주가누르기 방지법 막판 손질…\"대통령 지시에 독소조항 삭제\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iVzBUT195Y2FqbWpiYlQ5amN6Zlhma2ZpNUt1SlVLRU5CanI0MmVzaFREM2FHdXZzOER6UHRRYWRwa05zYU0xdTJOeENwdFhxZkVoRElPOVI2QQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 04:19"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 노동부",
+    "press": "YTN",
+    "title": "노동부, '이해욱 갑질' 내일부터 본격 감독...\"면담·설문조사\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MZjZNREZvenBJSkRGX0kyUFR1elYxWi05VzF2ZHlXdF9hRDRncG5VYzNqYlRHTFFFVHVPTVNXZ0ZYWGNheUhHS2puY2dlVzc1VFRUWVlPUHVnWGlKQmc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 04:19"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "뉴스1",
+    "title": "\"젠슨 황, 무좀 걸렸나\"…상원 청문회서 포착된 검은 손톱, 의사도 '주목'",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kZDgwV19DRjhjSkhNUkRYRlR5V2dBYmtCVFdBV3FiUlJWb0lvSFNMZVpqSkY3TlZfWmVxbnFPZ053RWNxUVlGMElJVU5qY2hfWWVJbXk0WG14ZmF5?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 04:19"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "JTBC",
+    "title": "뉴욕증시 일제히 하락…엔비디아·오픈AI에 무슨 일이",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yWDM0UVZpb0dxaTZDVndLbWRPSXk3MEFnQkNabFNHa3VqZ2RPT1R6UmtYNGRFYUU4eDF1cVY3UUpvdGdtRkJJU3RmdV90V28xWGttZA?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 04:19"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "미주중앙일보",
+    "title": "“술 약속 줄이고 무지출 챌린지”…코스피가 만든 ‘검은 연말’",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2YlVTdWh6N2Vrenh2Rkw1TW1icVFjWDltNTFNeFFWNVhFVXhyVzVnZVdVWGtkamgwdHlSaHJyV2FrVEdKVGdXYlNjOGJaMlBrODVJdzdmN0g5Q1FuRUZIdXdn?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 04:19"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "강원일보",
+    "title": "금융자산 10억 이상 강원 부자 8,800명⋯1년 새 19% 늘었다",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBib1JrdFhIWDZtdERPYW82T2VwbUlvNUFIWmpERUthTHBhSnV0U3dWemNkR2xsMmhBa05sSnpQbUswQVlBSS1hNU9SOUZXczJZSm51cFY5ejBrMVE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 04:19"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "AI 거래가 파열되고 있습니까, 아니면 디플레이션되고 있습니까? 전략가가 중요하게 생각합니다.",
+    "sub_title": "Is the AI trade bursting or deflating? A strategist weighs in",
+    "link": "https://finance.yahoo.com/markets/article/the-bubble-is-not-bursting-its-deflating-making-sense-of-a-volatile-ai-trade-190139914.html",
+    "impact": "📰 일반",
+    "time": "12/07 04:19"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "TradingView",
+    "title": "일본 닛케이 지수, 경제 지표와 기업 실적에 힘입어 AI에 대한 낙관론 고조되며 3일 연속 상승",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkU1FhaUlYWHRQUTU5djluVWdHZnZ3dmVOcV93b1RpaVZoQmFnM3U4VDFpcGVveENVdU94WXUxVG1fOEZiQlFKRExTbUlrcEsxQlE1OG1LUEVRdnhheWJjbDJVRi0xazlvbXJjQTBldm8zRlpPbGFz?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/07 04:19"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 오픈AI·앤트로픽",
     "press": "뉴스1",
     "title": "오픈AI·앤트로픽, 인터넷 암호체계 취약점 발견…양자내성암호 전환 속도",
@@ -2918,85 +2998,5 @@
     "link": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5?mod=rss_markets_main",
     "impact": "📰 일반",
     "time": "12/05 11:18"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Lessons From Years of Conversation With Warren Buffett",
-    "sub_title": "",
-    "link": "https://www.wsj.com/finance/investing/lessons-from-years-of-conversation-with-warren-buffett-4837a326?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/05 11:18"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "A succession plan is ‘good governance’: Arm CEO amid Nvidia controversy",
-    "sub_title": "",
-    "link": "https://www.foxbusiness.com/video/6409285176112",
-    "impact": "📰 일반",
-    "time": "12/05 11:18"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Arm CEO responds to reports he was considered as potential successor to Nvidia’s Jensen Huang",
-    "sub_title": "",
-    "link": "https://www.foxbusiness.com/video/6409292705112",
-    "impact": "📰 일반",
-    "time": "12/05 11:18"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2e745b4e-481a-48eb-8519-6f9fa8139bdb&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/05 11:18"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "미 고용 예상 밖 감소…“다음 주 금리인상 전망 유지”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZ3F2UDBpYTFBM20tOXZJOXhCY090M3V1M2Z1YkFwd2dpNV9NN3EtN3VZaUV3R252UFMtQlA3S2FMWUlub3RSb25oZkhQLXN5RlZ5SWlsWnplRFk?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 09:43"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "워런 버핏, 고향 오마하서 조용한 가족장…아내 곁 영면",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94c0dkVVVWSDJBX3hkUEJpTk9WMTd2RGFMLVJ2ZG5uOXpJZnBoakZUcnhTX3hHV1VMNW5fLTJVSjZTdjBVMHJsTnJvYlpKR2RPS3k2cDhyeDNNTWFMNWdTZHZRVU5vRU9qUmVzb21EM1c?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 09:43"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 트럼프",
-    "press": "KBS 뉴스",
-    "title": "트럼프, TSMC 미국 공장 기공식서 “반도체 지배해야 미래 지배”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IOGM0QVZoVFA4eEx1ZWYyeU1tbnJJWVVxNDZ6aE1kbGJ2R09jbTQwWFZSUzVZb0RZNnJOcTZRdlBJS19SOVo0bEJ0ZXNiaHM2UjNNWHk5Nk8wVzA?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 09:43"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "“삼성전자, 미국 냉각업체 모덱서스 20조 원 인수 막바지”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JT3Zxd29ieWlRQUhESHR1dzg3dXdjT1FpZXlkUFBiUFF3SmE5T0lVcW9ReFI5NmVlamhHOGNZZDkzbnpJenVYY1FTbkl0U1RJczJKWEZWZVFfS1U?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/05 09:43"
   }
 ]
