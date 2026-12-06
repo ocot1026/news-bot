@@ -1,6 +1,46 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 오픈AI·앤트로픽",
+    "press": "뉴스1",
+    "title": "오픈AI·앤트로픽, 인터넷 암호체계 취약점 발견…양자내성암호 전환 속도",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VLThydkZNM3lPOGhZUjhCejd2dFV3Uk00VTJENGowY0Z1bDJBcDVYSGJQbmY3a3ZqN0k5UTlXejd5dUtIUjdYRS1IdHkwQllvanFyMmNKaWEydkxGTWtTMUEyVTVmcWFF?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 03:14"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "트럼프, 연방 금리 '거대' 인하 요구…'시간이 핵심'",
+    "sub_title": "Trump calls for 'giant' cut to federal interest rate: 'Time is of the essence'",
+    "link": "https://foxbusiness.com/politics/trump-calls-giant-cut-federal-interest-rate-time-essence",
+    "impact": "📰 일반",
+    "time": "12/07 03:14"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "일요일 미국 주요 증권거래소의 24시간 거래 개시",
+    "sub_title": "Round-the-clock trading arrives Sunday for major U.S. stock exchanges",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4309ffa2-790a-454c-814f-bb00448b6f40&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/07 03:14"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "황의 워싱턴 재난은 엔비디아 투자자들의 악몽이 될 수 있다",
+    "sub_title": "Huang's Washington disaster could become Nvidia investors' nightmare",
+    "link": "https://finance.yahoo.com/technology/article/jensen-huangs-washington-disaster-could-become-nvidia-investors-nightmare-130000605.html",
+    "impact": "📰 일반",
+    "time": "12/07 03:14"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "YTN",
     "title": "LG가 장녀 부부, 주식 의혹 무죄 확정...공소청 상고 포기",
@@ -2957,46 +2997,6 @@
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JT3Zxd29ieWlRQUhESHR1dzg3dXdjT1FpZXlkUFBiUFF3SmE5T0lVcW9ReFI5NmVlamhHOGNZZDkzbnpJenVYY1FTbkl0U1RJczJKWEZWZVFfS1U?oc=5",
     "impact": "🔥 주요속보",
-    "time": "12/05 09:43"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "JTBC",
-    "title": "‘스시자로’ 원정구매 논란 여파…일본 병원서 심상찮은 기류 [이슈가 머니]",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hV1ZzTXB5MHVPTHB6cF9EcWdPSTdGWTVHU0NYMFBfcXhpUmNIcmVmQ2VyMHJZSXQySXFrbkMwTHB5TExfLUYyX01nMHZLRkZGRW9GQg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 09:43"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "젠슨 황, 의원들에 거듭 '기억나지 않는다' 답변",
-    "sub_title": "Jensen Huang answers 'I do not recall' to lawmakers again and again",
-    "link": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
-    "impact": "📰 일반",
-    "time": "12/05 09:43"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "파키스탄 반군이 대규모 광산 프로젝트를 공격해 인질을 잡았다고 당국이 밝혔습니다.",
-    "sub_title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-    "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-    "impact": "🔥 주요속보",
-    "time": "12/05 09:43"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "거의 하루 종일 주식을 거래합니다: 새로운 '밤새' 세션에 대해 알아야 할 사항",
-    "sub_title": "Trading stocks almost all day long: What to know about new 'overnight' session",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a985b2c5-0464-4292-bc58-9711240ce642&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
     "time": "12/05 09:43"
   }
 ]
