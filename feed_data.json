@@ -1,5 +1,45 @@
 [
   {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "헤지 펀드, 광범위한 AI 혼란에 대한 장기 옵션 베팅 구축",
+    "sub_title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil",
+    "impact": "📰 일반",
+    "time": "12/07 00:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "연말이 다가옴에 따라 주식 자금은 7% 상승했습니다.",
+    "sub_title": "Stock Funds Are Up 7% as the Year Nears End",
+    "link": "https://www.wsj.com/finance/stock-funds-are-up-7-as-the-year-nears-end-b5558871?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/07 00:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "AI 챗봇은 투자자를 Bogleheads처럼 만드는 데 능숙합니다.",
+    "sub_title": "AI Chatbots Have a Knack for Making Investors More Like Bogleheads",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds",
+    "impact": "📰 일반",
+    "time": "12/07 00:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "일체 포함. 어린이로부터 장난감을 보호하려는 노력에도 불구하고 장난감은 여전히 ​​구입하기 쉽습니다.",
+    "sub_title": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
+    "link": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
+    "impact": "📰 일반",
+    "time": "12/07 00:31"
+  },
+  {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "KBS 뉴스",
@@ -2957,46 +2997,6 @@
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5eWlObmNoX0hPUmVGYXpwZnFaaFk1SmZwcjhRUllXaHE4ZVlUNEZFMXZzOHVjU1laUEtrdXNXTmtSU0JPcTk2TUZrcFNMaEVFM3lsaWZNNGhGRU96VWRVVjMxSHFWTGhvWkhzWEdsZ2g?oc=5",
     "impact": "🔥 주요속보",
-    "time": "12/05 07:39"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 젠슨황",
-    "press": "연합뉴스TV",
-    "title": "젠슨황, 미국 핵기밀 취급 최고수준 인가 수년간 유지",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LaHp6LS1laDhiS2pVLVpFSVBfRC0zOExGVnlDSDhIWEVoNkdmY3I1Sk9kUHdaaDl3WnFDOUExYVZ2aWlIM0dPdUdfU3I5RklzNEd0MGtiMmt2QXV0eTZkNV9mdXJaMmM?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 07:39"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "美 매체 \"엔비디아, 분기보고서 제출 연기 전망\"…주가 7% 급락(상보)",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTaC1ETUE0Y01lQ3ZkdHNHeXBWZkRydzBxbTE2dHVtRVI2WkYtU1R5d1VoTjd5OXBrRENEaXlmVW9vU2RvNGg2ek5qZ3lPbXpEdWZSREVEeE1kLWFZam9WcDJUZU1YQTd0YkN6OWtwNmU?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/05 07:39"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "네이버페이 머니스토리",
-    "title": "부동산 하락장 시그널? 2년 8개월 만에 꺾인 서울 집값",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xYlpSMzlDSHo2SjUtQnRJNXhfZGl2cUNLRkpmcDhzbkh3QVhrTGJuOUZrYUpUX2taYU5GWjFJWXNrcWtYVDR2U2plY0RsbWFJT1JxTkQwSno?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 07:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "10분기 서류 제출이 지연되면서 엔비디아 주가는 추가 하락",
-    "sub_title": "Nvidia’s stock falls further as 10-Q filing is delayed",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e1aa941f-1997-46bf-a383-ed815d8e6fc0&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
     "time": "12/05 07:39"
   }
 ]
