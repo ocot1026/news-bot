@@ -1,6 +1,36 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 유캐스트",
+    "press": "Chosunbiz",
+    "title": "[특징주] 유캐스트, 코스닥 입성 첫날 15% 급락",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWZYR0IwejV6QUdSSWVQVWUzVVZhRWF2QTBVaU1lbUo0WXFUNlBKM3ZNdDFnSjNIckM4X2xBRzNnZFpxOWxWZHVQcktHSFRtQVNqcC1UTDBzLTZIVVR3MnNuZEZEUXdueEJhbmw3VGdwcjV2U1pXaHhXSFA1VW9QYjFfZTVSdmJn0gGcAUFVX3lxTE43QjBzdzZ0alc3UWx2Si1TZm83S0wyUVp4NEdtemNGVEhydk5iM1BlMlhuLVZCaGJXQ3A0dmpZcjBUcEJBamxqaVVWcHVINWNGYUVoNi1UYjREc2Uxa1FralE3cWJhbjRVellKRWdzQ3JrS1BPS3lYbC1mRExoZXRYd2xlWDY4SUtlWEdqT25OWTVtbmVmS1p1MzZ6NA?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/06 17:51"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "중국 시민은 공산당에 모든 것을 말해야 합니까?",
+    "sub_title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+    "link": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+    "impact": "📰 일반",
+    "time": "12/06 17:51"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "두바이 교도소에서 18년 만에 영국 남성 2명 석방",
+    "sub_title": "Two British men freed after 18 years in Dubai prison",
+    "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/06 17:51"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "KBS 뉴스",
     "title": "미국 CIA 국장, 젠슨 황 ‘불륜 미신고’ 공개 비판",
@@ -2968,35 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16QUJYTzFiSGs1SWJKSy1XWXhxcERjM20teHpmZzJ2b0RGZF80WlkwZ3drWElOWm1MT2otY3VKeEpHR1VCQ05HWlI1TTdLb3FlNW9ZSnMyUVA5NDZQRWc5Wk9IZEpuTkVhZjVpdnRtb3lNdw?oc=5",
     "impact": "📰 일반",
     "time": "12/05 02:28"
-  },
-  {
-    "category": "CN",
-    "tag": "🇨🇳 중화권증시",
-    "press": "연합인포맥스",
-    "title": "[亞증시-종합] 기술주 조정…홍콩만 상승",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GV2NKOTYtcjdidEVzdV9DNnhySm5oZE1USGxYdFlacFNMTThIWHdQbDVfUFhadzdSNU1oTnBzcHN5dGlvbkU3S1I0b29lSzhidklubUVzckt3bGZQM194dFRtX0hlcm1ncDV2eEZKN1I?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 02:28"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "\"SK하이닉스, 미 뉴욕주 450억 달러 낸드 공장 계획 철회\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sUVpPVmZCM2lhZS1OTFB3SlZpWUQ0T3RvbUxuekNPNUIwNkdhbHdycjJiR2tpRG5DQ2pxQnY0YW1qZF9XdHVuOWVqdGVFTTc0eG0zamZYU015UVNPOXJHMFhBaGFfY1BCYUVnSEVtT2RNYk5w0gF0QVVfeXFMUEktZFgwTm5XT2JiMElBV0pmb3RwRmYtZjc0MFJlOEllM1BMOW83VXpmbjhrLVhqMDVzcTh6alltYi1NYWRjSjhEOVBSTWt0ZU84VjI1cURRek1LUGttMU1PX2xVb1lsYTdRcTEzb0dJYWEtVlg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 01:16"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 OECD",
-    "press": "KBS 뉴스",
-    "title": "OECD, 내년 한국 경제성장률 전망 3.1%로 상향",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PbU85dlNIVUNMN25oTzJJTF9WaGFLUkEyNkJ5cTN4TloxdG8wZjZuLS14QzZIeThfdmpFeHBhVy03VkdmU3o5Q2MyYXI1THMza0N6bHJSNGZmdE0?oc=5",
-    "impact": "📰 일반",
-    "time": "12/05 01:16"
   }
 ]
