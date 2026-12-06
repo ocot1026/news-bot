@@ -2,6 +2,46 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "암호체계 무력화 우려 비트코인 급락…‘AI 사이버 혼란’ 경고",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IaGY5Z2V5NzVFSnc5TDljaHpiTHJkRmd4OFBsVUx0cGd3cXhwaHA0YzBGRlRCdUNlZE96dTFObEtnQjQ4cmlmTi10a2duZnQ4clpYUHNfTVJ6WVk?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/06 23:44"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "강남 빌딩에 140억 쏟아부었는데…2년도 안 돼 '날벼락'",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tYVFqeDVuazgyak5YLWp1OFhnbmdvSlpUNGwxWjVYdFdNUVZSdHdCOVBkU3NubmZ3U182amdkT2lkSEhwcTJxRkJGbDdPX3NDSGwwVk5oLTJtUQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 23:44"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합뉴스",
+    "title": "은행 정기예금 금리 줄줄이 인상…연 4%대 상품 속속 등장",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNTTNMaUVSeVpjMmZoSUE0d0F5R3BjOGhlUndSUnN2YU9Sa0VLZjJBX0l6RE95SzFhMHZOdC1iQUI1NGlnbVY4RmdkY1RqTDNITTNFRVg1eHlRaEnSAWBBVV95cUxPOUdxTmRWVmNLQXRZVHJFNE5Ed2VLTi03VTBUbGhTYTg5dTlPSjlieEVaRnJYNFlzWW5HOW9hbkpLOXFBcGtDOWl5Y2plSlZEaXlNdkJrNjAzR0tUWHZyaWo?oc=5",
+    "impact": "📰 일반",
+    "time": "12/06 23:44"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/emerging-market-investors-are-getting-less-afraid-of-the-dollar",
+    "impact": "📰 일반",
+    "time": "12/06 23:44"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "마켓인",
     "title": "코스피 반등 탄력 시험대…젠슨 황 후폭풍·FOMC 주목",
     "sub_title": "",
@@ -2956,46 +2996,6 @@
     "title": "10분기 서류 제출이 지연되면서 엔비디아 주가는 추가 하락",
     "sub_title": "Nvidia’s stock falls further as 10-Q filing is delayed",
     "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e1aa941f-1997-46bf-a383-ed815d8e6fc0&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/05 07:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "엔비디아 주가는 '중요한 약점'을 이유로 10분기 서류 제출이 지연되면서 추가 하락",
-    "sub_title": "Nvidias stock falls further as 10-Q filing delayed, citing ‘material weakneses'",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=189f21c1-9adb-46f8-84f0-9dbcccbc1694&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/05 07:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "엔비디아는 CEO와 직원의 불륜을 이유로 분기별 서류 제출을 공식적으로 연기했습니다.",
-    "sub_title": "Nvidia officially delays quarterly filing, citing CEO's affairs with employees",
-    "link": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
-    "impact": "📰 일반",
-    "time": "12/05 07:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "엔비디아, 내부 통제의 중대한 약점으로 인해 분기별 보고서 연기",
-    "sub_title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-    "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/05 07:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "월스트리트의 Jensen Huang 컴백 파티가 연기로 진행되고 있습니다",
-    "sub_title": "Wall Street’s Jensen Huang Comeback Party Is Running on Fumes",
-    "link": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
     "impact": "📰 일반",
     "time": "12/05 07:39"
   }
