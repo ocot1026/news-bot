@@ -2,6 +2,166 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "MBC 뉴스",
+    "title": "LG에너지솔루션 \"외부 사이버공격으로 중단된 생산시설 15곳 중 7곳 재개\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56VTBCYUxHWDk1T25jMk9WNUptbktDRHBFMkktVFJOd2NDcDFOR1pxeVlJUTE0U2dQV0FMcE5qQXhqMWx1NDNCOXhCTnF6a3hlZTUxUkFWQTFVOG1DS0x3Uy1EcEF5amp2Q1gzU3o5ZlBVRFpy0gF0QVVfeXFMUENNU1BQdmFLbU1RVTRUMUNNMXpkbzZOMFZneDlwNlNSQmJZQzRERHJOeURuVGVraXhIWS0wUk1WZno3SXlPMFBpVWo5Z1pObXQ5X1JpU0pwc3Z0QkZfTWdaZUNVUjFkN0JZdUp4RG5JbWxUWFc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "월가 전문가 \"연준, 역사적 생산성 향상 간과…12월 금리 인상은 실수\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLYXRZNl9hTm1BSEVMRko0M2JpT0ozTVZRVVJOOFZFNzluT25xZlYydlBoYl9iSDZsbmN5RmlMdHFKR3RMdGZ3YzBzTF9ydmh4OWJmX1QwQ3ZDdWFIeDZNendPQ2VwTGI3T1VWQ2FoaU7SAXRBVV95cUxORTZKLXFfb2xPN3hlVHhUMU9BMGtpWVR6Y1EzVTFoSDkzZlZGdllfTldzRnMxYjFVeVB1ajhodWxoYkl4N0lIWEo1NTA4U2ZSMDhwdHRIa25hb2d0STVfTnBjMUJkVlZGR3VldEI2QlU4dlotSA?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "갈수록 박해지는 감사보수…매출 6조에도 못 웃는 회계법인",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Dek01bnNRR2gweXQ1a1JiOUxrbThrb19sN2twWmdxX09iWmJYVkVhaHpmV0tBUGJCd2FSZXV4R3BlZTQtR3pOanVzOS1GZGV6eThidE1GdUJjQzBGa1gwaTNLdHlFdjFDVXVKMGtaMWc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Jensen Huang’s return ‘temporarily saved the market’: Tuttle Capital Management CEO",
+    "sub_title": "",
+    "link": "https://www.foxbusiness.com/video/6409395343112",
+    "impact": "📰 일반",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for earnings",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2fcca101-a777-4681-a97e-87f1e51d4b35&mod=mw_rss_bulletins",
+    "impact": "🔥 주요속보",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "SpaceX-Tesla Merger Fails to Launch",
+    "sub_title": "",
+    "link": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Nvidia under pressure again as questions mount over Jensen Huang's leadership",
+    "sub_title": "",
+    "link": "https://www.foxbusiness.com/video/6409385590112",
+    "impact": "📰 일반",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Tesla shares plunge as potential SpaceX merger is called off",
+    "sub_title": "",
+    "link": "https://www.foxbusiness.com/video/6409378174112",
+    "impact": "🔥 주요속보",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 Tesla",
+    "press": "Finviz Market",
+    "title": "Tesla, SpaceX end talks to combine companies over core disagreement",
+    "sub_title": "",
+    "link": "https://foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement",
+    "impact": "📰 일반",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Economic expert explains why bonds are getting more interesting",
+    "sub_title": "",
+    "link": "https://www.foxbusiness.com/video/6409298650112",
+    "impact": "📰 일반",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "We must stop attacking people creating innovation: Nancy Tengler",
+    "sub_title": "",
+    "link": "https://www.foxbusiness.com/video/6409391618112",
+    "impact": "📰 일반",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "US economic data improves as markets react to Q3 GDP growth",
+    "sub_title": "",
+    "link": "https://www.foxbusiness.com/video/6409391210112",
+    "impact": "📰 일반",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "OpenAI and Anthropic flag cryptography weaknesses as companies transition to post-quantum security",
+    "sub_title": "",
+    "link": "https://www.foxbusiness.com/video/6409388058112",
+    "impact": "📰 일반",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Banks have been taking cybersecurity risks 'very seriously,' Neil Chilson says",
+    "sub_title": "",
+    "link": "https://www.foxbusiness.com/video/6409385846112",
+    "impact": "📰 일반",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Consumers expect inflation to ease, but another concern is growing",
+    "sub_title": "",
+    "link": "https://foxbusiness.com/economy/consumers-expect-inflation-ease-another-concern-growing",
+    "impact": "📰 일반",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+    "sub_title": "",
+    "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+    "impact": "📰 일반",
+    "time": "12/08 06:57"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "조선일보",
     "title": "60년 동안 매년 19.7%… 워런 버핏의 수익률 마법",
     "sub_title": "",
@@ -2838,165 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yWDM0UVZpb0dxaTZDVndLbWRPSXk3MEFnQkNabFNHa3VqZ2RPT1R6UmtYNGRFYUU4eDF1cVY3UUpvdGdtRkJJU3RmdV90V28xWGttZA?oc=5",
     "impact": "📰 일반",
     "time": "12/07 04:19"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "미주중앙일보",
-    "title": "“술 약속 줄이고 무지출 챌린지”…코스피가 만든 ‘검은 연말’",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2YlVTdWh6N2Vrenh2Rkw1TW1icVFjWDltNTFNeFFWNVhFVXhyVzVnZVdVWGtkamgwdHlSaHJyV2FrVEdKVGdXYlNjOGJaMlBrODVJdzdmN0g5Q1FuRUZIdXdn?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 04:19"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "강원일보",
-    "title": "금융자산 10억 이상 강원 부자 8,800명⋯1년 새 19% 늘었다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBib1JrdFhIWDZtdERPYW82T2VwbUlvNUFIWmpERUthTHBhSnV0U3dWemNkR2xsMmhBa05sSnpQbUswQVlBSS1hNU9SOUZXczJZSm51cFY5ejBrMVE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 04:19"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "AI 거래가 파열되고 있습니까, 아니면 디플레이션되고 있습니까? 전략가가 중요하게 생각합니다.",
-    "sub_title": "Is the AI trade bursting or deflating? A strategist weighs in",
-    "link": "https://finance.yahoo.com/markets/article/the-bubble-is-not-bursting-its-deflating-making-sense-of-a-volatile-ai-trade-190139914.html",
-    "impact": "📰 일반",
-    "time": "12/07 04:19"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "TradingView",
-    "title": "일본 닛케이 지수, 경제 지표와 기업 실적에 힘입어 AI에 대한 낙관론 고조되며 3일 연속 상승",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkU1FhaUlYWHRQUTU5djluVWdHZnZ3dmVOcV93b1RpaVZoQmFnM3U4VDFpcGVveENVdU94WXUxVG1fOEZiQlFKRExTbUlrcEsxQlE1OG1LUEVRdnhheWJjbDJVRi0xazlvbXJjQTBldm8zRlpPbGFz?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/07 04:19"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 오픈AI·앤트로픽",
-    "press": "뉴스1",
-    "title": "오픈AI·앤트로픽, 인터넷 암호체계 취약점 발견…양자내성암호 전환 속도",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VLThydkZNM3lPOGhZUjhCejd2dFV3Uk00VTJENGowY0Z1bDJBcDVYSGJQbmY3a3ZqN0k5UTlXejd5dUtIUjdYRS1IdHkwQllvanFyMmNKaWEydkxGTWtTMUEyVTVmcWFF?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 03:14"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "트럼프, 연방 금리 '거대' 인하 요구…'시간이 핵심'",
-    "sub_title": "Trump calls for 'giant' cut to federal interest rate: 'Time is of the essence'",
-    "link": "https://foxbusiness.com/politics/trump-calls-giant-cut-federal-interest-rate-time-essence",
-    "impact": "📰 일반",
-    "time": "12/07 03:14"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "일요일 미국 주요 증권거래소의 24시간 거래 개시",
-    "sub_title": "Round-the-clock trading arrives Sunday for major U.S. stock exchanges",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4309ffa2-790a-454c-814f-bb00448b6f40&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/07 03:14"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "황의 워싱턴 재난은 엔비디아 투자자들의 악몽이 될 수 있다",
-    "sub_title": "Huang's Washington disaster could become Nvidia investors' nightmare",
-    "link": "https://finance.yahoo.com/technology/article/jensen-huangs-washington-disaster-could-become-nvidia-investors-nightmare-130000605.html",
-    "impact": "📰 일반",
-    "time": "12/07 03:14"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "YTN",
-    "title": "LG가 장녀 부부, 주식 의혹 무죄 확정...공소청 상고 포기",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56T1pnR25XaFVkTHREUUJaS3dvemp0WDBfRGtjdTBtSXdsc1lNTHlCUFFGZUxGbmp1X0VpRjRza2F4Vi1BMExhMkhaU3lHT3QyS2lzcFlMY3Byc0dpaVE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 02:22"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "이데일리",
-    "title": "\"비트코인 극도로 안전하다\" 게시글에 맞장구친 일런 머스크",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbzJRdUdhbFlxZ3hDcjlpNnFCUTdGWC1fc3l6cHpmb1UwVHZRd0V6UjlqbFBVbGNTUUo3SVdXbUdJbVR4dTR4eTlVbVlxTk1iaENzTEJ5U0NlMWJYZFpCdlJJcEJOaFVMbDVtVDAwdUdWQ09Hc3B1aEhFaS1iRnk1aA?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 02:22"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "뉴스1",
-    "title": "\"美정부, AI 기업들에 암호 해독 관련 연구 중단 요청\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pVTJ6Mi04NTAydUhqRVh0S2R6Q0d0ZVhrTHBuV3UtekhtZTc3dWxsT0R3ckJhZHVRNERLanktVmlobEFRR0tKOXg4VDRYcnVibXFwVG9KbGQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 02:22"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBC광주방송",
-    "title": "정기예금 금리 줄줄이 인상…증시 불안 속 예금잔액 7달째↑",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3YkNCMjJxWFNCenJwZTJQVXhWTWctWXZzVko5VzZMOWRxWk9BSFZKdTEtUFp2Y1BNMVcwaFpDT21USlJ6OGItZGVGMlloOU8zaEtMdmw1SGRqM2FvaThGWHhB?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 01:28"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "[단독] '여수 1호' 석화재편 타결…차등배당·독립이사가 묘수",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0SWZfQmxDSkVqaU9wb0prUlBtRm0wQkNwQ2NGYjhNbU5YNUowaHpUbFBVVzIxcmlHa2lmYkZzS1hZS3Y5Zk9YeWZOR1FSUS16eHk2cVRwS29EQQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 01:28"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "‘미공개 정보 주식거래’ LG그룹 장녀 부부 무죄 확정",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01TGtZQlp2SmsxdTkyaVY1U3dReGRERDc4M3NuQlN2ZGNJLUk5bGlyNFJoU05ZRUNOMnZfYjJVaTRHQ09QRnNUUldEWFZJbkRieURIakxncVg4NGM?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 01:28"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "주간조선",
-    "title": "'부자 아빠' 기요사키, 가상화폐 전부 팔았다…이유는 AI",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EaGZoRlRORXVHQ1VQaDlXdk9reHFaZVZsdmRiWFdXWjdobGRsWnFlbEc0UG9QQ3g3NjJkeUhnZ0ZpM1E1WUZwZ2tjdkhYSWI4UGNmckF5Qk1uVExPR2YwNkRGdm84MTJ4VzVB?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 01:28"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한겨레",
-    "title": "워런 버핏 ‘스러플’ 관계였다…공식 석상엔 아내, 집에선 아내 친구",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kV3NLOVZOTDRxeWdDZ1p5UHNDRUJkWmx6a3BBM1JCbXFTd2Fnem5iVjkzRUNZZDdjbFFCN1QteGxlR3ZjRkIxS2lFd29VMGhFUnRQQmFnVl9hLW9DcklFbzVhVjV0ZHVURUFVTHRqbw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 01:28"
   }
 ]
