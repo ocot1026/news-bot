@@ -2,6 +2,126 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "[뉴욕증시-1보] 엔비디아發 불안에 테슬라 쇼크까지…필리 4% 급락",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91cG16VE9yb2MtdnVsRjhfcXFyX0ptUlFPbWNWVDV6RjlRTnE3bDBEQmI2RjhUR2g1QjBYdjlwNGI5eWVrVTcta2owbGtYVmhGMEVNbTFTNktKTFZfcTBtTW5MNkZoQjNIRGpmbVZXT3A?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/08 08:00"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국제유가",
+    "press": "KBS 뉴스",
+    "title": "국제유가, 혼조세 끝 1.9% 하락 마감…공급 과잉 전망 우세",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBQVJ4emJzeWtuaUlnWFU5ZExGdDRBZ2haeEFpeWpoclBKZGtGbW9jaDlGcnI4VF9Yb1FkWm5qTVJHY19tWmY1MXZTWGlOLXBmb3VTUjVjR2JKcGs?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 08:00"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 유진투자증권",
+    "press": "연합인포맥스",
+    "title": "유진투자증권, 다올 인수 논란에 \"주주가치 보호\"…공개매수는 미정",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sV0ROanN1YWdMdlFuRUE4enNnU2JzYk1ubjFNdm15T3pzUXFNUE9PeUNqWjlacnNaMXJPZEI2TnBpdjNxOHVVQjZXeTlpNnBBX2tsTVdRb04xa3J2S1ZrZU8yQUVQbVpCMEJUd04yOGY?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/08 08:00"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "나스닥 23시간 개장 첫날…엔비디아 낙폭 확 줄었다",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hallTbmZqd1o1RVYtZkhVM2ZvYTljWDd6WW0xVjZ6SU1wNzB2S3hLdnlGTkhES2FhR09sQ24wSThxYWJPNGN0RExHVEN0UmdYTm1hSkYtclVZUQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 08:00"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "UK social media ban for under-16s to start on 26 May",
+    "sub_title": "",
+    "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/08 08:00"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
+    "impact": "📰 일반",
+    "time": "12/08 08:00"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Northern Star Rejects Latest Takeover Offer From Gold Fields",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields",
+    "impact": "📰 일반",
+    "time": "12/08 08:00"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Is the AI encryption scare just a blip for bitcoin, or something worse?",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=00aa9d8f-ef56-4a77-bb7d-c12bde752c06&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/08 08:00"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd",
+    "impact": "📰 일반",
+    "time": "12/08 08:00"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "TRADING DAY AI, Nvidia jitters set gloomy tone",
+    "sub_title": "",
+    "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-07/",
+    "impact": "📰 일반",
+    "time": "12/08 08:00"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Buyer of Bankrupt Hospitals Lands in Bankruptcy Itself",
+    "sub_title": "",
+    "link": "https://www.wsj.com/pro/bankruptcy/buyer-of-bankrupt-hospitals-lands-in-bankruptcy-itself-7256e0a1?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/08 08:00"
+  },
+  {
+    "category": "EU",
+    "tag": "🇪🇺 유럽증시",
+    "press": "미디어펜",
+    "title": "[美증시 특징주] 메타 돋보이는 급등…유럽서 AI에이전트 '뮤즈' 출시 호재",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZZmlMQzJ6OUZUOG9mS2txT2lYSS1HaVhLTGh6R2drbHhOSFhMWFVYa0ktZzlDZ3Z4TVNZTmpNdDZNelpibFdHRU5kRnlMQVAyU09WdTRmU0rSAVhBVV95cUxPWWZpTEMyejlGVDhvZktrcU9pWEktR2lYS0xoekdna2x4TkhYTFhVWGtJLWc5Q2d2eE1TWU5qTXQ2TXpaYmxXR0VOZEZ5TEFQMlNPVnU0ZlNK?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/08 08:00"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "MBC 뉴스",
     "title": "LG에너지솔루션 \"외부 사이버공격으로 중단된 생산시설 15곳 중 7곳 재개\"",
     "sub_title": "",
@@ -2878,125 +2998,5 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-06/us-says-f-16-fighter-downed-near-iran-was-due-to-friendly-fire",
     "impact": "📰 일반",
     "time": "12/07 06:20"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "트럼프 \"美금리 너무 높은 건 연준 잘못‥대폭 인하 필요\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxZk1BX0x5YjRHT0lKYWc5WGROWnprckZ5dnhFZ0luQnRvaC03bTFBU2doeGFERmFJX3dHcXhPMGwtWC1oNmMyNEF0cWJ1SWw2VDcta0hvVkpObmEyRDVncFpaWDJFOGtGT2s5ZU9zNW4zNHFD0gF0QVVfeXFMT3Q1SnBIM0tWU2VpaDRvbnNnbEJrR1J2YjBOSE5ySlJVTTN4c1VVX21ocmZYalNVZ2FROHBRY1lkUE5UWWM2ZnlOc1M3V1FBR3B6MkhYV19oLU1EbnM1QWdFeDZ6SFNWMVlaTEZqZVRoaDJnRWs?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 05:20"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스",
-    "title": "LG家 장녀부부, 미공개정보 주식의혹 무죄확정…공소청 상고 안해",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14WDBtbngxcmZ1OWNKcENlZW4xSnpFQTBVLWg0QUtSMldDRmpDRUVVaWhCRzBDRkU0SFRzWjBKODJOaEV2VEJEb3V1TnRVMkJsd0NPdlYzT1kybWPSAWBBVV95cUxOVU5SYnNfU0JZZ2d3Q0xXQ0tlVXo5R1cyR1J2U1ljRlg2b0FCLWh4T2R4eWlkdmFaZUc3VzZpdDNjREN4SVZxVVZkbElVSzBOeUE0aW4xVGdONlpydVExWTc?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 05:20"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "경향신문",
-    "title": "경총 “기업 99.5%, 업무에 AI 활용…44%는 AI로 신입 채용 축소 영향 전망”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyaF9oM0poQmVMYlJ6Sk5GV0lYMXRBdW1rMFRMYjVwTHVsNWNRWDNld0taelBFRFpUWEUyVjB0cXZ3NmRybmRDS1VnQ2pfNVlwUGk4T2doYlhNZ9IBX0FVX3lxTFBVS0F1S253d19vYXg2UW5jeWgtOE1XbGQwaUtZSGJwN09kUDBhLW5KMzIyQXJJUG92TTgyMDVYb1JSX192LUp0cEFyNGE1RmpfaXB5Z2dMQzNpRllYck5B?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 05:20"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "차체만 사고 배터리는 구독…중국산 전기차 공세 꺾을까",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUnRkZnpaYVl3emhaVGFLN3E3UnRGRGN0MllnYWJNTGpKUzdlUEM1VHBRTlZKUnpoa2VfTUs5U242RENicUptWWtsX2dIU2pPaEo1V3Z3NXRLcWM?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 05:20"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "YTN",
-    "title": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95d3J4dl9PaUhORldVeUNlZ0NDTVZhMXJFTTR2LUxOeVh5RVI0TkpVbjJqTUdoQ1NKQVNvMHdDb3JjT05BUWxuNmwyTTFVdW93T0dDaGdlMHh3TFQtTkE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 05:20"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 유캐스트",
-    "press": "매일경제 마켓",
-    "title": "[특징주] 유캐스트, 코스닥 신규 상장일 28% 하락(종합)",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tZ19YSk13QmtpREVzR3U1dFU3aDZreU9TWFFuSVlMRkVYNFFLSmlQTENFVVFYSWtEbkNZT3Y3eUhxaVd4LWlVdkNvZ3JkWDgyb2c?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/07 05:20"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "호주, 세계에서 가장 공격적인 금리 인상 주기 중단 예정",
-    "sub_title": "Australia Set to Pause World’s Most Aggressive Rate-Hiking Cycle",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle",
-    "impact": "📰 일반",
-    "time": "12/07 05:20"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "슬로베니아인, 부유층 시민에 대한 세금 부담 완화 계획 거부",
-    "sub_title": "Slovenians Reject Plan to Ease Tax Burden on Richest Citizens",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
-    "impact": "📰 일반",
-    "time": "12/07 05:20"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "주가누르기 방지법 막판 손질…\"대통령 지시에 독소조항 삭제\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iVzBUT195Y2FqbWpiYlQ5amN6Zlhma2ZpNUt1SlVLRU5CanI0MmVzaFREM2FHdXZzOER6UHRRYWRwa05zYU0xdTJOeENwdFhxZkVoRElPOVI2QQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 04:19"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 노동부",
-    "press": "YTN",
-    "title": "노동부, '이해욱 갑질' 내일부터 본격 감독...\"면담·설문조사\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MZjZNREZvenBJSkRGX0kyUFR1elYxWi05VzF2ZHlXdF9hRDRncG5VYzNqYlRHTFFFVHVPTVNXZ0ZYWGNheUhHS2puY2dlVzc1VFRUWVlPUHVnWGlKQmc?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 04:19"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "뉴스1",
-    "title": "\"젠슨 황, 무좀 걸렸나\"…상원 청문회서 포착된 검은 손톱, 의사도 '주목'",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kZDgwV19DRjhjSkhNUkRYRlR5V2dBYmtCVFdBV3FiUlJWb0lvSFNMZVpqSkY3TlZfWmVxbnFPZ053RWNxUVlGMElJVU5qY2hfWWVJbXk0WG14ZmF5?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 04:19"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "JTBC",
-    "title": "뉴욕증시 일제히 하락…엔비디아·오픈AI에 무슨 일이",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yWDM0UVZpb0dxaTZDVndLbWRPSXk3MEFnQkNabFNHa3VqZ2RPT1R6UmtYNGRFYUU4eDF1cVY3UUpvdGdtRkJJU3RmdV90V28xWGttZA?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 04:19"
   }
 ]
