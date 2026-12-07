@@ -2,6 +2,96 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "한겨레",
+    "title": "랜섬웨어 공포에 멈춘 LG엔솔…39시간 만에 라인 10곳 재가동",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qNDFPNm0tUXFrWDlnTzNQNzJzZ1VxOVNJYXZoSU5BNWtSTkVvclA2eVhIQ3MwdVJCeERqSHJocHJiSE9wRnlDelZpb2pFcE9fUTlpa1hxSkE4aWN3MjV3cGJXbE01VGNES1E?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 03:25"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "‘증권사 직원 사칭’ 리딩방 기승…“가짜 앱 설치 조심하세요”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YWpIcFBhNFg3eDdYRVdzZ2tQSm5ub2RSUjhXdDR4elVGc2prVUlUenBkNFZtU0FlR3p5M2k4U1NPODRJb29JVVNULTBBSktOVHQ0Si15R2M1bzhHcFlrWVVjVWdBZw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 03:25"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+    "sub_title": "",
+    "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+    "impact": "📰 일반",
+    "time": "12/08 03:25"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Without Tesla, SpaceX Is on Its Own Dime",
+    "sub_title": "",
+    "link": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/08 03:25"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Winners and losers of the failed Tesla-SpaceX merger",
+    "sub_title": "",
+    "link": "https://finance.yahoo.com/technology/article/tesla-drops-10-as-spacex-merger-talks-collapse-winners-and-losers-160233369.html",
+    "impact": "📰 일반",
+    "time": "12/08 03:25"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "OPEC’s Crude Production Slipped on Saudi Setback, Survey Shows",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/opec-s-crude-production-slipped-on-saudi-setback-survey-shows",
+    "impact": "📰 일반",
+    "time": "12/08 03:25"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Founders of Uncle Nearest Whiskey Brand Charged With Fraud",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/founders-of-uncle-nearest-whiskey-brand-charged-with-fraud",
+    "impact": "📰 일반",
+    "time": "12/08 03:25"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Higher-Ethanol Gasoline Gets Renewed Chance in Farm Bill Push",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/higher-ethanol-gasoline-gets-renewed-chance-in-farm-bill-push",
+    "impact": "📰 일반",
+    "time": "12/08 03:25"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Vista Equity Slashes NYC Office Space by Half Amid AI Rollout",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/vista-equity-slashes-nyc-office-space-by-half-amid-ai-rollout",
+    "impact": "📰 일반",
+    "time": "12/08 03:25"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "연합인포맥스",
     "title": "머스크 원했는데 왜 깨졌나…테슬라-스페이스X 메가딜 좌초 결정타",
     "sub_title": "",
@@ -2908,95 +2998,5 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms",
     "impact": "📰 일반",
     "time": "12/06 22:49"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "마켓인",
-    "title": "2020년 이후 12월엔 6번 중 4번 상승…급락에도 ‘산타랠리’ 기대하는 이유",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vUXlLdWF6TzludXNmendma2hISGF6NkJIelowcUwxZ1k2eWdFMUhvMzg1cjh5TXFweDF2WjQySVZUWlpmeGNNdVJzS2NDdG1UMGZXYWZHdXIyQm8xU3JXVnVMOGpZRHAxelZZMXh6YmxoWkU?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/06 21:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "아파트값도 강남 찬바람, 강북은 고공행진",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnZGRoSlBVR1pQbUYzN0NzY2hESWZOZERvYzFvbVpQazdZZVZNX2ZBbDFxTVpMYjl5R2NtT1dkUGphX2g4c0FHVXY1cmFlM0RvaHdRZGVDMi0tZw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 21:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "“종이명세서로 돌아가라” 미 사이버안보 전문가의 경고 [이런뉴스]",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GNFNWS3hpQ203NkFXaXBtVEZ4U2g1RHpNS3pXNDlXcWlKOF9IQUtwR0liblRoVFB1VDJENXVyNmJmYTQwTm56ajhpTmh1b05YOFRQWEFwVlhyLXc?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 21:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "마켓인",
-    "title": "엔비디아 보고서 지연, 오픈AI 매출 정체…다시 불거진 AI거품론",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0YktySDllWDJVRThGYWc1Z3BWdXY3T0JYNmJvMy02eGZLdTlpcUJQSFU4TDgtSjYzUVZ5Um9lZ2lrN1VCZXpNZllZZDR3Tm5kVloySHdrbm1iM1RWamZPZng3YW5lbGRlUkdIdWluSzkxUTg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 21:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "경기일보",
-    "title": "주가 상승에 ‘금융자산 10억 이상’ 부자 54만명 돌파…역대 최다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MeTFJdF9qa0xja0o3Um9iT3Ezdm55amxvak9aVlVYbG5JbFpubzVRYTdLZmRfVlNHM2dYQU1iTUZ1bmRjZ3VFV09vWkRDbkwxS0RvNUN0TjNxSU0?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 21:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "전자신문",
-    "title": "AI 쓰는 기업 96% “업무시간 줄었다”…대기업 절반 “신입 채용 축소”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZQnJyMnhONUo5VTU4VzJlSWRMcHozWkZmWV9sMUNKVlJmS3NnaVlZQ0lKMWlTYkg5WUZEMDJaai1pdWl2cEFZVVVKMWFlUQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 21:38"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Fed decision, chip earnings, Nvidia fallout: What to watch this week",
-    "sub_title": "",
-    "link": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html",
-    "impact": "🔥 주요속보",
-    "time": "12/06 21:38"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Experienced Workers Are Winning in America’s AI Economy",
-    "sub_title": "",
-    "link": "https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/06 21:38"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Business secretary warns against laws to slow AI development",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/06 21:38"
   }
 ]
