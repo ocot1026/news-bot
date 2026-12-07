@@ -2,6 +2,76 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "조선일보",
+    "title": "60년 동안 매년 19.7%… 워런 버핏의 수익률 마법",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVGgtcnk0NFlSMjh4aGZZdGRQT29XS0FvZ1Z5anVPUHRLYzFzT1BqX1Q2dWl4Q1hxeklRZ011UjFmb3R2dV8wejd0X3R5aWk3MFllLV9CZHlfQXlBVG1oV1l1THFtVEgtUzRhNGFtZ0J3MWxqdEMwY2xYQS1hWUx6aE9kVjcwVS1nTTF3?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 05:56"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "머니투데이",
+    "title": "샘 올트먼 \"AI 특이점 임박…기존 반도체 가치 달라질 수도\" [IT썰]",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zQ1dXeDVFUkZ5VHNlY200NDZGamkxdk1xMG93QWpwTU41UDg3bmQtb2hIc0h1cGtjQmgzbm85U1FrX2UzWUc5TVVyZVVLUVNxLTBGckpoME9EZUlUVXQ2UFVlQzlRUWfSAWxBVV95cUxOdVpYdzdpZHdhcGNNRXdJZUItNGpPdW1kZUt1Q1BraHZvSlEyWDRSbnM4YzNOdzFITy1MRHQ3dnpkZ1VpWUZUSnREeGNsc2xSeUNHaEFQUkhoaUR5OGxJTWZsaHNyVzZ6c2tKWGc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 05:56"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse",
+    "sub_title": "",
+    "link": "https://www.reuters.com/legal/transactional/tesla-faces-pressure-prove-cybercab-optimus-plans-after-spacex-deal-collapse-2026-12-07/",
+    "impact": "📰 일반",
+    "time": "12/08 05:56"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Coca-Cola, PepsiCo fuel consumer staples sector",
+    "sub_title": "",
+    "link": "https://www.foxbusiness.com/video/6409295412112",
+    "impact": "📰 일반",
+    "time": "12/08 05:56"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Florida Pension Cuts Stock Holdings on AI Concentration Risk",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/florida-pension-cuts-stock-holdings-on-ai-concentration-risk",
+    "impact": "📰 일반",
+    "time": "12/08 05:56"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "TPG Said to Near $6.5 Billion Deal for ParetoHealth",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/tpg-said-to-near-6-5-billion-deal-for-paretohealth",
+    "impact": "📰 일반",
+    "time": "12/08 05:56"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Lilly Sets $30 Billion Buyback as Obesity Drug Sales Soar",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/eli-lilly-to-buy-back-30-billion-in-stock-after-glp-1-windfall",
+    "impact": "🔥 주요속보",
+    "time": "12/08 05:56"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "머니투데이",
     "title": "테슬라·스페이스X '합병 무산' 소식에…테슬라 장외서 9% 급락",
     "sub_title": "",
@@ -2928,75 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kV3NLOVZOTDRxeWdDZ1p5UHNDRUJkWmx6a3BBM1JCbXFTd2Fnem5iVjkzRUNZZDdjbFFCN1QteGxlR3ZjRkIxS2lFd29VMGhFUnRQQmFnVl9hLW9DcklFbzVhVjV0ZHVURUFVTHRqbw?oc=5",
     "impact": "📰 일반",
     "time": "12/07 01:28"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "뉴스1",
-    "title": "6000가구 재건축 이주·학군 수요에…'비상등' 켜진 강남 전세시장",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jckhIOG0zejE1T1M0M3VaaXNSZFA0ZmtnbktFTFc2MlF4MDdMcFhjN2d3RGZDV3FBeWE1VW5iZGRnS0hUYUF3Tjl1TnBtdGQ4Y2lYZzRGVm1tTkU?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 01:28"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "JTBC",
-    "title": "‘AI 활용 능력’ 강조하더니…정작 신입 채용은 ‘반토막’",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MV3dFZVBGZWk5cEQ5dmRvbms3T3kxLTJ2MlZzWGZlMDd5VUZkb0daVll5eW5UUklsOXNjZE1BVThCczZuSFBkVFRDWFAtX1VWWGJTNg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 01:28"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내종목",
-    "press": "연합뉴스",
-    "title": "[특징주] 美 전력 인프라 투자 가속화 기대…전력기기주 강세(종합)",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pc2dCLTMxUHlLNHZBQ2UzcWl4QWhqazFZbWZ0RGxXV1djRm01N0ZjTWpNMi16QlVuVl9MR3piNTEzWGVpaklFZ2JBck1GRWQtZnVVay1qNXl0SknSAWBBVV95cUxNSGxWbnA2M2k3TnNqVlBQWFBTc0l2MGZqQVQ2LXA0MXBqb2lfR1Fqcy1DVm5HYnk3a09kOVd1XzNSZV93YU1IT1NPcEdxdVhIb1M4NE1Ga2RsVmhvM2QzZ1U?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/07 01:28"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "버핏은 억만장자 기부 모델을 세웠습니다. 늘어나는 부의 격차가 이를 시험하고 있습니다.",
-    "sub_title": "Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.",
-    "link": "https://www.wsj.com/finance/investing/warren-buffett-giving-philanthropy-aea83cb5?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/07 01:28"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "주식은 두 가지 큰 골칫거리에 직면해 있습니다. 새로운 AI 의심과 연준의 다음 금리 결정입니다.",
-    "sub_title": "Stocks are facing two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-    "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c",
-    "impact": "📰 일반",
-    "time": "12/07 01:28"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Jensen Huang은 주식 시장이 직면한 골칫거리 중 하나일 뿐입니다.",
-    "sub_title": "Jensen Huang is just one of the headaches the stock market is facing",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fc06bcde-c2a0-4187-9cef-5e7cc7e8d77c&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/07 01:28"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "헤지 펀드, 광범위한 AI 혼란에 대한 장기 옵션 베팅 구축",
-    "sub_title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil",
-    "impact": "📰 일반",
-    "time": "12/07 00:31"
   }
 ]
