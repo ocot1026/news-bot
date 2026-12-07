@@ -1,6 +1,116 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "코스피, 0.34% 내린 5,223.94 마감",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UQVRvb2Rtd2pwZjVGRVRCeUozbW9qS29qeUJzTVZwVlNsV3pEWXlYeDVVeEdEOWV5NEk4c3U3UDRPZGd1SGxlUEtzalFTVF9idkVGa05SaVhSOXh6TmVWWElfcHZVbG9mekRHWFhVSTHSAXRBVV95cUxPZ0h2OEw5ZS1ZR2h2Zzlzdl9pdjRxU3VZRk8tTV9OelhLLVVSN0gzYmtwMkFpcTVremtzZzQ5b0FKaUt1cmZRVVpmbG9mcmRvV1hRU0dEQzVybHBHOVRBdnY3dXhFVHNfU2RlQUd6ZDAwUnY1Sg?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 15:50"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한겨레",
+    "title": "암호학 거장 “비트코인 붕괴 가능성 낮아...한국 2031년 전환 목표, 늦어” [인터뷰]",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DX2hNaTZ0a283Rmxzc1VfRXlCNmxab3BrdHpkX2hQZWlBVnRYb1pBeVZocURYQmNIclI4U1B1TWZicDdpVmRMLUNDM3ozUWh3YzRHMzlOa1JJSUNyeFhxMlNQVTZlYUdudGZvc2ZXUQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 15:50"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합뉴스TV",
+    "title": "한경연 \"내년 한국 경제 3.9% 성장…반도체 빼면 1.6%\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TVTVrSjdxaEtuQmg4RmJHQUtBS2UxQ0h6QWg0Z1pGSkxLczFYRkxqclRuZk9CcGtCenlKT0RFUmZreFFkSDQ4Qm1zNFEwV21xLThXemlESXFuSDBPd1dIcTRkOE5LVDQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 15:50"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "네이버페이 머니스토리",
+    "title": "보고서 못 낸 엔비디아, 월가 AI 랠리에 제동",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yWlhjQUpnd0x2WnBOcTFoY3RORzdGeFVWclpPLWZITG5yQ2VDQ016aDJ5Vjh1SzdqUVVQcUtnX2tnMDVDV1Ficjg2TjVZcWs1VEtFUkRGYks?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 15:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Indian stocks set for modest 2027 gains as macro support fades, Nomura says",
+    "sub_title": "",
+    "link": "https://www.reuters.com/markets/asia/indian-stocks-set-modest-2027-gains-macro-support-fades-nomura-says-2026-12-07/",
+    "impact": "📰 일반",
+    "time": "12/07 15:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Polish Billionaire Sebastian Kulczyk Doubles Down on Namibia Gold Mine Bet",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/polish-billionaire-sebastian-kulczyk-doubles-down-on-namibia-gold-mine-bet",
+    "impact": "📰 일반",
+    "time": "12/07 15:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 Great",
+    "press": "Finviz Market",
+    "title": "Great, now we have to watch Nvidia 23 hours a day",
+    "sub_title": "",
+    "link": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-07/",
+    "impact": "📰 일반",
+    "time": "12/07 15:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "India’s Stock Margin Loans Hit Record as Retail Confidence Soars",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/india-s-stock-margin-loans-hit-record-as-retail-confidence-soars",
+    "impact": "🔥 주요속보",
+    "time": "12/07 15:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade",
+    "impact": "📰 일반",
+    "time": "12/07 15:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Malaysia Resumes Search for Flight MH370 Missing Since 2014",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/malaysia-resumes-search-for-flight-mh370-missing-since-2014",
+    "impact": "📰 일반",
+    "time": "12/07 15:50"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 항셍테크지수",
+    "press": "뉴스핌",
+    "title": "[홍콩 특징주] 항셍테크지수, AI·로봇주 비중 확대... 20개 신규 편입 리스트는?",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43WnBpVHloallrVVB3dnMwSG9mZ2JOckhmS2NhTWlDQzlwdlRWVWdtSjBGOGdjUWhUVjR6ZTBObE1Rd0phemliTVQwZmVpUlN4eUc1NlFyR2prai15?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/07 15:50"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 LG엔솔",
     "press": "한겨레",
     "title": "LG엔솔, 사이버 공격에 전 세계 생산 전면중단…피해 규모 미공개",
@@ -2888,115 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JYUpNUWR6MF9ybHRZdkxaREh0OVNZb0hFWVNmdVFKY1FZbkhyYnlobW5zSUtham53YjM4d25zeHpVdzFRQm9UWEJ5a0RrN0x2Vk1SSXc1WlJ1dw?oc=5",
     "impact": "📰 일반",
     "time": "12/06 07:19"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스",
-    "title": "비트코인 4만달러선까지 급락…양자 공포에 한달만에 반토막",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKOGFvRWFFakVRbkZ3WFRtbEFrOWNkS29qUjJpbWlpMzhwR1hRVTZPYzAwZWtUVWRqSUp2V1NvR3J1MDdENjFEZzM2RlBNYi01UUM5d2xTd2FSWEnSAWBBVV95cUxPRDJkbklTSm0wYURVV3Ywcjg5N2tkY3J5NFg2M0FxX2VSc0QxV0ZWT3U2bks0WW1EaDZmUlhkUGFMVDdJQ2swbFBTMUg4RGJMY3FYN2o5VEFzRmlJVUp1SGM?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/06 06:29"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "데일리굿뉴스",
-    "title": "전국 주유소 기름값 29주째 하락…서울 평균 1,800원대",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13NnpSMF9ESzR2RXMxSENwc09vMkJ0R0ZqNzJLeUFXenFFTk1mQzRjYWNRZnQxTmVUNzBBbzNjeTlLYXFUbUlZSDJ6S2RqMEpYLUN3ZEhKYlMwNzZUOVVFY2JTX2pJejZzWnd6OdIBcEFVX3lxTE1wZ193dTVCRnhuTWM1VHNHUHlIVTdGeVcyQ28xSTdLYW43TVRkdDNUOUxvbDZ0Y2xnazJKZjQ4T3F1emt1TUZJLUo0QlNVbGs3ZkkwbWJhNTBxNzhxNV9taW5Kb0pZWkd5MG4xeHMzU1Q?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 06:29"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스",
-    "title": "수출 하방 받치는 HBM 등 복합구조칩·SSD…11개월째 세자릿수↑",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FbjFGdklvd1VCeXBkU3piaVMzVGlGcmFSY3pJWnF1MnZ5d3J1b0FxQUtYOW5vbXJYcWZDa3ZiaHJYQ2ZZX1ZnWTFZaEVIcHpnbWRWUmRmejdMazDSAWBBVV95cUxPLWtzTmp3anl4LTlsXzE2SElsYlJ5aHF4RGtLbGxmNER3Qk44Rkt2NHlsTWJZNXEtcHJZWEhUNUY4WU5SSjhHOHJYTGk2T3NoWmhLWEtuc2MyWlVuRXlwZ2I?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 06:29"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "머니투데이",
-    "title": "\"너무 올랐나\" 서울 집값 떠받친 강북, 매수심리 식는다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwc3NSM25qekR4Q185YnpTZUFLM2Y3TGYwdUpYR0NGQXhmbk9STU5RWFpiWDlkcmRkbHk3bkpOZUxsdmFfYzdoSk96a2g5VkJXRV9vZS1fa0JZblVBS3RGOHJqNTVWdWFfbWfSAW9BVV95cUxOMDQwSURlMWZUN1h4ckRVTjJtbGg1WmZsT1RSZjBYSklFU0I5SFZHeTJma0tSUTN6YXk5dFZleWNvMkxINGR2azZQVFZ3VHl5WWN2blBjVEYtMkthUmpSU3FhX2J6bTJNOXFXbEFINms?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 06:29"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "적당히 술을 마시는 사람이 더 오래 산다는 연구 결과가 나왔습니다. 하지만 건강 때문일까요, 부 때문일까요?",
-    "sub_title": "Moderate drinkers live longer, study shows. But is it due to health or wealth?",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7033db23-62e4-4c31-bc4d-c981c0716c2a&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/06 06:29"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "적당한 음주자가 더 오래 산다는 새로운 연구 결과가 나왔다. 하지만 건강 때문일까요, 부 때문일까요?",
-    "sub_title": "Moderate drinkers live longer, new study shows. But is due to health or wealth?",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7ed55911-3251-4c04-9dd7-1c19c94b0c7c&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/06 06:29"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "AI 줄다리기에서 미국 채권 투자자들이 입지를 확보하다",
-    "sub_title": "In AI Tug of War, US Bond Investors Gain Ground",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
-    "impact": "📰 일반",
-    "time": "12/06 05:31"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "동아일보",
-    "title": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DaDFlc2NERk1DTzNLWERNS3hLVF9xeVZYcGtWbThOcTF4MzZhVGNwYkFZbHg1X2pHTkxJcFVVOHQzQVVFQ2EzVTlPaWUtdmtmQ0RPdkxiWFBaQXF0eThqZ0szdEljWno1Z0NNTUgybEhVWmk2QkHSAWZBVV95cUxOYmZDak5aeEJKXzRQTTVvM2JIa190R2VkSkx1dTBrakMxRmRqSXBPRzFWaFhqRWxBTzlKcXFhWkpKWVdRSk12aGNaQ3VHaHpOQnF4SGd3bFJrTGtLNzc2d01nVWpfV1E?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 04:31"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "조선일보",
-    "title": "\"게임 속 캐릭터가 눈앞에\"… 국내 최대 애니메이션·게임 축제 개막",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTjRBMGFBbVNtMVYzZmFKdWhNQWI2ajlUOUcwUE5IYlI0UjU1WjhnN2RFdms3X1JrZXFQbEpFdjFqeFkxNG9VMjdFRVVEckhrdlBUVFdfSTNvX2tTWGxkNEJfYjdxZlFfRjlDdjkwMFVNSS1aS2RUR0hFcWpiUGFSaFE5SVlGNmpOQ2ltSE5n?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 04:31"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "연준은 월스트리트의 경고에도 불구하고 금리 인상을 강행할 가능성이 높다",
-    "sub_title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9a82947e-6602-49a3-88a4-2354e4f8d739&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/06 04:31"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Nvidia의 미국 정부 지분은 3000억 달러 이상의 비용이 들 것입니다.",
-    "sub_title": "A US government stake in Nvidia would cost more than $300B",
-    "link": "https://finance.yahoo.com/markets/article/a-us-government-stake-in-nvidia-would-cost-more-than-300-billion-chart-of-the-day-162754505.html",
-    "impact": "📰 일반",
-    "time": "12/06 04:31"
   }
 ]
