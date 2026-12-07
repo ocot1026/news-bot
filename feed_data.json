@@ -1,6 +1,146 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "경향신문",
+    "title": "[속보] LG엔솔 “사이버공격 받아 시스템 차단”···전세계 생산라인 올스톱",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01S3BZRk5xMkZCUGREZ2NTelphYUVMeXBvcjUzTmFncE1qT0Y0eFVWWEpJMi0tenB4YUthZExXUzVjV0c3ZndpOUhiRHowWWNvTkE4WkVUNnd4Z9IBX0FVX3lxTE9BT0FyMHhVLUtsTmJHMmlVYzR5dFFCRUdhbnRwQkJOX1pRRXc3SE0zZW92cTBMdGotcjJjUk5JT0pnbUlrd1JwSUdGR1BtTkcxZWhVTXpCSEp6cmxEV240?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/07 23:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "테슬라·스페이스 X 합병 논의 중단(상보)",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wYkptOF9vRGg5M3JXWloyeGhycExsNUxEeGZJYVItRkhXOFdJWTJMMkZwMFMwdEFNLVQwVEhsY24tWkxKVkpNRV9PbmJpU1d3cWktWE52b2VCdGJvbm5VUHc0ZVZXZlR3dkJGUFBmU3Y?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/07 23:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "조선일보",
+    "title": "70명 채팅방에 나 빼고 모두 ‘바람잡이’… 노후자금 6억 다 털렸다",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXMtMFpxMEN6bUpIVEwzOXNvblczX1pCU09JSFVkM3Z5RlB0VXRvSnB2a0VmZmlwX09tTVZrdWpubjZIMkNkbG11emV4cWVtVHRHT3ZUOXdQZFg5MzNmVi1wSk9yVnVnMEptQ3VRNzlCWk9LV0tZY2xpeTRfN1VXMVBtRTFPdFdxc1JoQzBB?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 23:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "1년 만에 국민소득 5만弗 넘지만…체감경기는 '싸늘'",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoVnpFVmtoZW5TM3N6NXd3T2d5QVljRE5KdFpidjczdlAwX0pvVUtTUHBKUncxUlRBNzgzbmFoMDAyU19HRFdVWXZzR2ZaOFR5cnpLZ1RCQTlGdw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 23:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "매일경제",
+    "title": "“1년 새 종부세 10배? 지방집 팔아야 하나”…고지서 받은 납세자 ‘깜짝’",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5INDh1N1ZsNTQ4UEFzaC11LWxlUVhoMU5MbXdkeWcxSEpDaEJTVGgxYkV5RjJUTzJMaFFHdWxueUFWR3lsb0owaDVnMV9CdVlURXJFVA?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 23:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBC광주방송",
+    "title": "삼성·SK 공장 배치 발표 임박…투자 지원 본격화",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GVUsxX1NudUZadWhwRHZiZFFXYkQwVDR5anF1RFY1WWp4dURRclhlMFFCcDdLaE05b0theVRIbllWWlBNQXRKYlRaN0hrVm10S1dmclc0dXQ4MEZKb3NqNQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 23:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "MBC 뉴스",
+    "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9udk9pRDZlbnlPamdYZFczOWNOVW1aS2UwZi15enBTV3BXaFBkUGdUelZFTFpJQnZTWTNyTHRjY3pyZmtRY2piQ2Qxb3MxSU1wRVF2MDRLQS0xWXNmbnRvbEswZnBrR2N4T1JOMUxzV1BObnpG0gF0QVVfeXFMUDVQbnZkMXVNZTlZR3NUUkM3QjkxWDhXRlItQWhhd1FuZDZZWlRPbmFEUWpmUHdXRFRQMlczOXRoTnBKVmt1Tk5KeXRmM0RwQi1MeXNyZ05uTFJIWnhlQWVZTl9ia1dxbWdBZjZfSk11YmsxRUo?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 23:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내종목",
+    "press": "연합뉴스",
+    "title": "동전주 상폐 첫 절차 임박…48곳 관리종목 우려 공시",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80MlBmSGl5MktZRWFYZl9oeVNxX21qdlVWNE5NMzNXcFQxYktrT05zcDVyVUptMkpBV2JlTG1QZXRueHY0Zjl0UkZ1NmZEVEJGQ3Z0SGM2b0pVeFHSAWBBVV95cUxQQXdsMDFxdmUwZWJHU3NhN3ZETW5wYTl1b0tkS2xtMWowaDJySUtKTnM4YkhLZ3VtaGhac2Qxalh2eVNtSG52WVNOb3Yyc09COWcwU0QzWHJxZmxxUTVvenM?oc=5",
+    "impact": "📰 일반",
+    "time": "12/07 23:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내종목",
+    "press": "한국경제",
+    "title": "[속보] '검은 화요일' 코스피 이어 코스닥 '서킷브레이커' 발동",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tTW9SQVpFZklUQVF2TUM2UDZmVENZTzJsWEZJYUQwOWNBM3gydUtua3JkWnZ1NTVVa002SDNIQk9aUjA4dzA0QV9pR2hINU9JTGlrZzlWX0xaQQ?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/07 23:58"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "S&P 500 and Nasdaq open lower, Dow wavers as Tesla, Nvidia shares decline",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cbb25ed7-bf6a-40a5-a71d-c3801b61e41f&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/07 23:58"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+    "impact": "📰 일반",
+    "time": "12/07 23:58"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Tesla’s stock slides as SpaceX merger talks are called off",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=688aed83-aa92-4d13-85d2-6d7999f8d33b&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/07 23:58"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "서울경제",
+    "title": "갑자기 오른 엔화 가치에…“일본 기업 실적에 부담”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1bFk5NmdvaXFqZmNDWUNsaFdpaDE1WG16SHdBNU1BUUM5YXkwenlpd0h1WmMzTHdQTXRMX2xyRkxUQk5hdTdDblE3T1JzdG9Ka0E?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/07 23:58"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "뉴스핌",
+    "title": "[일본 증시] 닛케이 1.34% 하락...엔비디아 실적 앞두고 반도체주 약세",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXQTgzbTU1T2pUQXNpbTBjbkZTRUZncHZzcEp3cGNodmlGMm9YZncybTZDR2MzLXllS19jTHNiTWFIRXh6NENmRmFBLVJVcmFteGFhd3c3QW1wUG93?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/07 23:58"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 테슬라·스페이스X",
     "press": "MBC 뉴스",
     "title": "테슬라·스페이스X, 합병 무산‥\"기업가치 평가 합의 안돼\"",
@@ -2858,145 +2998,5 @@
     "link": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
     "impact": "📰 일반",
     "time": "12/06 19:48"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "NFL 게임을 보러 2,000달러를 투자하면 가족 예산이 대폭 늘어날 수 있습니다.",
-    "sub_title": "A $2,000 Trip to an NFL Game Can Blitz a Family’s Budget",
-    "link": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html",
-    "impact": "📰 일반",
-    "time": "12/06 19:48"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "베이비리스트, 맘플루언서 시대 경쟁 위해 매장·미디어까지 확대",
-    "sub_title": "Babylist Expands to Stores and Media to Compete in the Momfluencer Era",
-    "link": "https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html",
-    "impact": "📰 일반",
-    "time": "12/06 19:48"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "머니투데이",
-    "title": "오픈AI·젠슨 황에 막힌 6거래일 랠리…美 FOMC 후 회복할까",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zM2lFdTdlaS1McVY2dEVvNnFlM2lpcEcxOGxoaXRCQUIwaWF3Q2RsazRfUlZyaVFnZlE4dWRsYlRpeVVxNHU3YWZRaTlMYlBDVFNGVy1BWS1CMVNRRWp6Rm9qMlh5LTJ60gFuQVVfeXFMTTQ2OU1ITW5vU1c3Zm4tV3lTb00wbkd2amJLTThnME1YdzJSNFpOSEhTZWJMOXZVTmYxY2VYYzNLeE9jaENCX2JvZ0hkc1RTNFZJVk5hMW56MkpFdy1VMTJ3dE5kc1JVRGV2Unc3d1E?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 18:48"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한겨레",
-    "title": "서울 아파트 ‘갱신요구권 행사’ 전세 3만4천건 내년 만기에 세입자 고민",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wbW14cFMzRFNhbGZjYjZzQTJkYlR3aUFGcGtRa1pQTUxQWUZfQ3EwXy1Ub1VlM1JNRDdwdDhtZG5ybGdBazVWMUxQWldhSEpCdWRLaG9lTlFIM0dFVkx1cDFFaVhrWUU1?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 18:48"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국일보",
-    "title": "\"저임금 내몰린 20대, 월평균 실질임금 2050 중 유일하게 줄었다\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sRzRtczR4S3FSTkpTNXJXR1lBQjdKUXRXVVdtVmxlX3F5NTI2emhYbzBpNWVVQUlUUTJsbWY0dV9FMzM1SnF3ZnN0X1lCSDBXWHEyRzN5ejVaRzJHM0pmanVDMFJOb004dWVDTE5B0gFzQVVfeXFMTzk4QmVNN1dzWURNZXhiTnRUUG5xVjVEUTVtZkV1Yk9ESVd1TF9ZTU5qaW5kU2pSR2ZGY0ZpUVlOWVJfQlYwU2tyYmZsbkRJZUVmRmx2SHpnUUlRc0xPcG9uVVNUUWxkazNtOVRKVkdkY0NTNA?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 18:48"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "동아일보",
-    "title": "1분만 늦어도 1000원 쿠폰 준다…쿠팡이츠 ‘도착보장’ 전국 확대",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwa1RqYjhfSkNpc3J5T1k0cjhvTUFHRDJ5NmdfXzNRZDhPVE1qcmNvYUFaaTJCM1A5QVFudkJVNXVCVHY0NThzaFluVlJYeWlaaG40M2tudHdrbkltRHpDYlkyVlpva1BkMmZHeGpDbXFVNzBta0HSAWZBVV95cUxNTEhsckdqRGtvVlJsekQ5T29td09nQzg5WDVpSmh0N1N3T2RvRmROV0dBdjZsb1p0X1VEc0Uyc2tQWmJxXzJQOXptNnRqaVdOMVpkUnlVSV8tZmY3eUsyNkIzUjlKOEE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 18:48"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "美 올해 마지막 금리 결정…中 수출·물가에 쏠린 눈",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yT1o4bUhIeVUzbmdsR0pNN3hkc2VWVDJkVk52aE9uYlVyVmJFYVE5TGZYcGExZHZmR21pM1lJMnBXLVFFUkNYRFZaWGFGa3JaZ2NxQ3k2YmJrUQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 18:48"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "머니투데이",
-    "title": "李대통령 \"이건 좀 이상하다\"…주가누르기방지법 '세액상한' 빠진 이유는",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HbzZyaElTVTR0M0k0RDdYSUlEdlRvc1RWblRCTEN0U2diMkI0Y09HWnlNOXJzRktDcmJBMUI1T2JLMEQwQlQ2LXZjTFdaUHlZblh2UnlwRUpQaF9JZlBDWVlTTlBZVVAyRnFXQdIBckFVX3lxTE9OQ0gxdGp3MlBMLUJMeG1IQWo3Sm9yZExBV0xtM3Y5dFhaQVp2eUF5VWszWUJKZ3dCQi1UbWwwcEJZQ0VUd3dwMFRnbklnRmdNZUwtOVExcnBtTjN0dy1qbU5KSE5qTF9Bd2ptbDN5TXU1dw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 18:48"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "미주중앙일보",
-    "title": "\"AI 상담원 답답했죠?\"…美캘리포니아, 인간 상담원 연결 의무화",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PNHVEX2tDWHp3M1UtOER1emo0ZjEwMjJfYThvYktxN0FlYnc3VDhqZW1GLUFNckNBOUl2M0lEc09qbkM1UFl6UjhFZzRiUDJDbC1jWVh4ZVJYR1JRZXVNODhn?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 18:48"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "매일경제 마켓",
-    "title": "엔화 700원대 시대 오나…美日공조에도 19년만에 최저",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12TVNxRlpZZFVlcVFRTFMwaFZZM2tXcUFWc1puaVhhcnpxWWU1Z3EzaW5GVmtHQWdsaEZrYThuYjhzRUotUEM5SW9ldE9fQURuVkE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/06 18:48"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/06 18:48"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 유캐스트",
-    "press": "Chosunbiz",
-    "title": "[특징주] 유캐스트, 코스닥 입성 첫날 15% 급락",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWZYR0IwejV6QUdSSWVQVWUzVVZhRWF2QTBVaU1lbUo0WXFUNlBKM3ZNdDFnSjNIckM4X2xBRzNnZFpxOWxWZHVQcktHSFRtQVNqcC1UTDBzLTZIVVR3MnNuZEZEUXdueEJhbmw3VGdwcjV2U1pXaHhXSFA1VW9QYjFfZTVSdmJn0gGcAUFVX3lxTE43QjBzdzZ0alc3UWx2Si1TZm83S0wyUVp4NEdtemNGVEhydk5iM1BlMlhuLVZCaGJXQ3A0dmpZcjBUcEJBamxqaVVWcHVINWNGYUVoNi1UYjREc2Uxa1FralE3cWJhbjRVellKRWdzQ3JrS1BPS3lYbC1mRExoZXRYd2xlWDY4SUtlWEdqT25OWTVtbmVmS1p1MzZ6NA?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/06 17:51"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "중국 시민은 공산당에 모든 것을 말해야 합니까?",
-    "sub_title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
-    "link": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
-    "impact": "📰 일반",
-    "time": "12/06 17:51"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "두바이 교도소에서 18년 만에 영국 남성 2명 석방",
-    "sub_title": "Two British men freed after 18 years in Dubai prison",
-    "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/06 17:51"
   }
 ]
