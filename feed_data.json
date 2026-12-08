@@ -1,6 +1,96 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 LG엔솔",
+    "press": "한겨레",
+    "title": "LG엔솔, 사흘 만에 13곳 재가동…해킹 피해 가르는 ‘공장 회복력’",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1md2Y5SVVFQlU4RURfS3k2WFdMY194OW1tWjF5WUJRN3VWWU5oUUp4R3luOS1Kc295MTROUW1DRndaREpJamRLYm5JZzlaMmg0OXhZY0ZtNVJMbkd5U3lKMjlhSUJzckpUd3c?oc=5",
+    "impact": "📰 일반",
+    "time": "12/09 03:16"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "NHN페이코 606만 명 개인정보 유출…“NHN클라우드 해킹 여파”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1heG1IYVB1aGgzVHdxR0tERy1qVnl4NElqQ0FaVW4xd3hCOThvM3h1Y3FVWDdvUXVsWGQtZWxmWnJXcnMzRnpOWEs0S1dtZ1h6dHNzRXh5V1NoNDg?oc=5",
+    "impact": "📰 일반",
+    "time": "12/09 03:16"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "젠슨황과 트럼프의 '대마불사' 게임…미중갈등에 끼인 韓 반도체 [워싱턴나우+]",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BM29wMFhZTjhZb2NRLW9TY1ozOGVMVHNhMkVRWGh1cUZXd0djN0tPRkNVWVgxcXQ5RGY0QURvRlZJVEtVWUw5RHh3YW1Wbm0xVEFVcnBaYk9VUQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/09 03:16"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 JP모건",
+    "press": "연합인포맥스",
+    "title": "JP모건, 내년 코스피 전망 12,500에서 7,200으로 대폭 낮춰",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XdzNhVHR4MDhFaTlWaFRZX1ZTZ21ZdjdqQzZsQVpfbkU3NFZUSXRnM1dLU2tZTUN5em11NEJtdkxJWHZwNUhzRjIwTDZBaHktcVg4MlVxeUR0a1lDelh3VkRZVDQxM3E4MkRoSHpWZjM?oc=5",
+    "impact": "📰 일반",
+    "time": "12/09 03:16"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Chevron CEO sees 'decades' of opportunity ahead for American shale",
+    "sub_title": "",
+    "link": "https://foxbusiness.com/economy/chevron-ceo-sees-decades-opportunity-ahead-us-shale",
+    "impact": "📰 일반",
+    "time": "12/09 03:16"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "DOJ charges Chinese executive working on Megaspeed’s behalf of diverting Nvidia chips, with two others also accused",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700",
+    "impact": "📰 일반",
+    "time": "12/09 03:16"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "DOJ charges Chinese executive working for Megaspeed of diverting Nvidia chips",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ce351f8e-7e56-4992-bb05-7d599d597ae2&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/09 03:16"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Forecast Errors Throw European Power Markets Into Turmoil",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/forecast-errors-throw-european-power-markets-into-turmoil",
+    "impact": "📰 일반",
+    "time": "12/09 03:16"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/canadian-dollar-set-for-longest-quarterly-loss-streak-since-1992",
+    "impact": "📰 일반",
+    "time": "12/09 03:16"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "국제신문",
     "title": "정부, “가덕도신공항~태화강 광역철도 최대한 빠르게 완공”",
@@ -2908,95 +2998,5 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-07/robusta-falls-for-third-day-on-vietnam-brazil-supply-outlook",
     "impact": "📰 일반",
     "time": "12/08 01:08"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "HBSC의 Kettner는 '특이한' 매도 이후 랠리 경로를 봅니다.",
-    "sub_title": "HBSC’s Kettner Sees Path to Rally After ‘Idiosyncratic’ Selloff",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/hbsc-s-kettner-sees-path-to-rally-after-idiosyncratic-selloff",
-    "impact": "📰 일반",
-    "time": "12/08 01:08"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "국채는 기술주에 대한 압력 속에서 일자리를 유지하고 이익을 보고합니다",
-    "sub_title": "Treasuries Hold Jobs-Report Gains Amid Pressure on Tech Shares",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/treasuries-hold-jobs-report-gains-amid-pressure-on-tech-shares",
-    "impact": "📰 일반",
-    "time": "12/08 01:08"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "미국의 봉쇄 압력 강화로 이란 관련 가스 유조선 공격",
-    "sub_title": "Iran-Linked Gas Tankers Struck as US Steps Up Blockade Pressure",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/iran-linked-gas-tankers-struck-as-us-steps-up-blockade-pressure",
-    "impact": "📰 일반",
-    "time": "12/08 01:08"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "경향신문",
-    "title": "[속보] LG엔솔 “사이버공격 받아 시스템 차단”···전세계 생산라인 올스톱",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01S3BZRk5xMkZCUGREZ2NTelphYUVMeXBvcjUzTmFncE1qT0Y0eFVWWEpJMi0tenB4YUthZExXUzVjV0c3ZndpOUhiRHowWWNvTkE4WkVUNnd4Z9IBX0FVX3lxTE9BT0FyMHhVLUtsTmJHMmlVYzR5dFFCRUdhbnRwQkJOX1pRRXc3SE0zZW92cTBMdGotcjJjUk5JT0pnbUlrd1JwSUdGR1BtTkcxZWhVTXpCSEp6cmxEV240?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/07 23:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "테슬라·스페이스 X 합병 논의 중단(상보)",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wYkptOF9vRGg5M3JXWloyeGhycExsNUxEeGZJYVItRkhXOFdJWTJMMkZwMFMwdEFNLVQwVEhsY24tWkxKVkpNRV9PbmJpU1d3cWktWE52b2VCdGJvbm5VUHc0ZVZXZlR3dkJGUFBmU3Y?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/07 23:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "조선일보",
-    "title": "70명 채팅방에 나 빼고 모두 ‘바람잡이’… 노후자금 6억 다 털렸다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXMtMFpxMEN6bUpIVEwzOXNvblczX1pCU09JSFVkM3Z5RlB0VXRvSnB2a0VmZmlwX09tTVZrdWpubjZIMkNkbG11emV4cWVtVHRHT3ZUOXdQZFg5MzNmVi1wSk9yVnVnMEptQ3VRNzlCWk9LV0tZY2xpeTRfN1VXMVBtRTFPdFdxc1JoQzBB?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 23:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "1년 만에 국민소득 5만弗 넘지만…체감경기는 '싸늘'",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoVnpFVmtoZW5TM3N6NXd3T2d5QVljRE5KdFpidjczdlAwX0pvVUtTUHBKUncxUlRBNzgzbmFoMDAyU19HRFdVWXZzR2ZaOFR5cnpLZ1RCQTlGdw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 23:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "매일경제",
-    "title": "“1년 새 종부세 10배? 지방집 팔아야 하나”…고지서 받은 납세자 ‘깜짝’",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5INDh1N1ZsNTQ4UEFzaC11LWxlUVhoMU5MbXdkeWcxSEpDaEJTVGgxYkV5RjJUTzJMaFFHdWxueUFWR3lsb0owaDVnMV9CdVlURXJFVA?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 23:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBC광주방송",
-    "title": "삼성·SK 공장 배치 발표 임박…투자 지원 본격화",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GVUsxX1NudUZadWhwRHZiZFFXYkQwVDR5anF1RFY1WWp4dURRclhlMFFCcDdLaE05b0theVRIbllWWlBNQXRKYlRaN0hrVm10S1dmclc0dXQ4MEZKb3NqNQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 23:58"
   }
 ]
