@@ -1,6 +1,136 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 경찰",
+    "press": "KBS 뉴스",
+    "title": "경찰, ‘NHN페이코 개인정보 유출’ 수사 착수",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fV2tmSDh5N2hVUGZ2R2hiR0lFQTBCTGZ4eXlKejh1QmwyUC1sX21mR3I5MDhiOW8wRHR4bXplWEkzbkRLdVZYUjFac1hqSUhzb3R2WVpUTk5Nb28?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 21:21"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "머니투데이",
+    "title": "코스피 5328.41 마감…비반도체 밀고 삼전닉스 '뒷심'",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sazFHZm0yV2lXVmNMUFBOTElJVzhvOXoxZ0UyMEV3dldPNFJ6RHpGNWt4NUt1bUJvVnZEZ0lmeGphSk1oUW5mblEwbFRlMlRzVjJzR1FOdUU3ZkJ1d2JIMGJ0aW5pNUMx0gFuQVVfeXFMT0hoQ0JybWN0QUlKcUVhSEJaNUkwLUxsTEZGck5hdEEwU0JkN2tUVlNQSWV3bFZhY3JRVXMyTWF6TFVIQnpHcWU4c2lXNVpmZ2Z3V2xQQ3c2S3lKZkx1RlhvSDZvLTJpaW5PaEtac0E?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 21:21"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "JTBC",
+    "title": "\"중국, 유럽 우회해 엔비디아 AI 칩 밀수…홍콩 거쳐 본토 유입\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ORUFBVlBVRi1Gbmo1ZDRCWkZhSkpHWm1maG9zRHIwZVo1ck5DbE0zOWRKR3Zrd2ktaWlJNzdEWm9vZUllMmVkOWdHYzRncGxrRmpqQQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 21:21"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "정책브리핑",
+    "title": "국내 유니콘 88% 투자 모태펀드…연기금 벤처투자 참여 늘린다",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd0NMR1RzcWZIdG85c2ZoUzQwQWJuU05fY1RkZXhDclFtWW52LUtpa1BnZ2xYYXFINnQxanR3Wk9nOUV0bnRyMVd3U3U4VGVyWWVOMjVtNFRfRmJkaGMtN1h3eGhXV3ROVnlUUXM5VkgyY1liNF9YZG5JUzY5MkVnc1RwLWZ2QTA2VkE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 21:21"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "코스피, 장 초반 하락 딛고 2%대 상승…5300선 회복",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xUVUwZ1pKbkhZRlhPZlpTWGNQX0xQdWl6a3dLTUFYTG5PU25YVzVmbTFnWXNMZGVHVk56TEViaWFWSldMMmwxZVFXRDNKU0RlX2JQOGtZaUF6Zw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 21:21"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "KDI \"AI 인프라 중심 경기 확장 국면이지만…소비 개선세 약화\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHTi01V01iWWtnTThCRDd6NGZPTFJ0aHdiOEVyb3BBRmZoY3hYRW0wRDA0YmlhS25TQjlfd0taT2FhbzdaOEpySmhZRE1SM21Pa2NMRGthZlBublhGcXNyRUNubkdvcTN5SnMwSmk3bmo?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 21:21"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 밸류업",
+    "press": "마켓인",
+    "title": "밸류업 공시기업 800곳 넘어…전체 시총 82.5% 차지",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOTVNoVExVM1dUYkloVXlwZEROLUlkeXFucTRfZ1hUUHRQRDBKd2FlOHlGZTJDMjNhOHU3YlJVQWY3RGpKZ0ZrWC1sMDNITHByQzV3bFRsWnUxQ3hXRnYxdGxISkQ1NXlKUV8ya09NMkt6dlk?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 21:21"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내",
+    "press": "스페셜타임스",
+    "title": "국내 주가지수 급락 속 유가증권·코스닥 시장 매도 사이드카 동반 발동",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1eUJzV0ZMN2xpR0tJTTQzNUwxd3Z4S1Z2bUlaU3ZVYXgyNzBHM2ZCVGh3RHRUeFdCYkQwMG1xd21WSTk2U0d0YURRakdYdkRpcHAyQXpob0cyWnVGd0lVN1V4TFNWQXQ2T0tMQjFLV0pwY1E?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/08 21:21"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "'Knock louder!' - Parcel delivery firms face stricter rules",
+    "sub_title": "",
+    "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/08 21:21"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Gold Can Glitter Again, but Be Careful What You Wish For",
+    "sub_title": "",
+    "link": "https://www.wsj.com/finance/stocks/gold-can-glitter-again-but-be-careful-what-you-wish-for-ff01a45b?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/08 21:21"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "India releases bulk whisky held in trade tariff row",
+    "sub_title": "",
+    "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/08 21:21"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Japan Seeks to Build Up Corporate Bond Market to Spur Investment",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/japan-seeks-to-build-up-corporate-bond-market-to-spur-investment",
+    "impact": "📰 일반",
+    "time": "12/08 21:21"
+  },
+  {
+    "category": "EU",
+    "tag": "🇪🇺 유럽증시",
+    "press": "YTN",
+    "title": "빅테크 버리고 '이곳'으로? 조용히 싹쓸이하며 투자자들 '대이동' [지금이뉴스]",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Od1J5MDQ2bXJ3ZWI4RFlYWlRXeFFFQ0NxenNFNFRLQ1pWbWRPV1Y5UWZUb2U4WFhDdFRfelJTaVdGT2R0RklWRkRzMktFcDlnUjlGemhua1ZrSTdqeUE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 21:21"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "MBC 뉴스",
     "title": "'하락 출발' 코스피, 비반도체 강세에 2% 반등 마감‥코스닥 3% 상승",
@@ -2866,136 +2996,6 @@
     "title": "삼전닉스 개미들 겨우 한숨 돌렸는데…다가오는 '운명의 날'",
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YaHR4OVJkc2pQNkNrNWp0UjktSjJqd1NRSlZUSHJzX1FLdGlKMUNfdkFpQ2hXSTBjWUkwNDhSNHBRNWQ4SEF3b1N6SHV2NURqa2JjZ0pDSWR2Zw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 18:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "매일경제",
-    "title": "“송파 넘어 과천까지 악소리 날라”…내년 강남 전세시장 전망 보니",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aZmduS0NpYzlJWVBkb3dSak9oYTl3dG0tTlNxaHJ1V3Z5YWoyQU9kZFBMTWxoRWk2Qjg5UGx6c0EwQlJORWZlRnd5YW9jOUR6ajZsTkFCSEY?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 18:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "지디넷코리아",
-    "title": "\"불닭볶음처럼\"…조현민 사장이 꼽은 K브랜드 생존법",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJQkNJN1k3SFRzM2NLYVp5a1JXd21aZ0p0d1BtV0VuQWJ1bUlVNTNyazRTOU1tdnFVVnByNjdidmVyM3VvVy1XdEFXdnJvLUI2QVcycmxB?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 18:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "하나證 \"증안펀드 커져도 은행 CET1 2bp↓…우려 과도\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yUGczSVVGRXBCM2dOQ2J2cVpyblcybkNUTGdxMUFFMFp0RVhmZG1BX01SVzhJMDVfTWkxbDNsYjdSZEpJTFVTYlhQM2VwaFQ5OFA3Vi1WMERoWlV2c3VpeVpTUWVQOUhCZ09QQzByVWk?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 18:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "CU 연세우유 생크림빵서 식중독균 검출…판매 중단",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3bDI1dUJTRTA5NnUwM1RJampvNWlDaXhsLVI0cl8wUEFFd1pHYVpPR1FxYlRJcm9FUXBzSmpXdU55MXNzaWMzbDY1S1JkbUZVY0YzTzhPTFZVMmM?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 18:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "주식으로 돈 벌어 '샤넬백' 사려고 했더니…지갑 닫은 개미들",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzdVBhS0pxSThCd3VDMGFSUG5hY1NsR184ZmZGZjdnVWNWYUNrdlFfTmZVeWFibnBNLXVyRDVqNnVDSFJPRTVub2l3LXdhRUNlemMzaUQtU05Xdw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 18:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "코스피, 0.3% 하락 5,200대 마감‥LG엔솔 등 2차전지 약세",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oV3kzM3pkZWQyanhxOHZLNnNaWTVDX0dOMVVaTm5MTkxxdEQwRkZwUzRSRm16bEN0VklXZmprdkZYaXZkQ2xoZjdZalRJT0J1dE9ncG80S2pWWF85RGhfNFZoMVl2TXkyMGJ0dW1CczRWTnp50gF0QVVfeXFMUENkUDZSVTRKZUJNbjN2M1JmOGpKZmpCeERfTnZTOW44Z2dWUGZDV1Bja3UtbkFSYlptNWtJRjJuNkk2X1ktZnFnTHR0R1I3REVtTmU5UFFhdGxlamR0TkdyVkwxLVpUWnB1UDZubUtfSnU3UHU?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 18:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내종목",
-    "press": "더페어",
-    "title": "[증시 오늘(7일) 주요 특징주] 반도체 흔들리자 자금은 ‘보안·양자암호’로 이동했다…코스피·코스닥, 장중 혼조속 업종별 차별화 뚜렷",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jeUxhOFJhdXlka1EzTHhsekxsYzVuQ2pSQkVMODJLeFRJeWRvWFFIdmY2NnhIM01XbmE2Z1BVR3ZpSzdzbU9Ja3hYYUNvRW95ZGVtUTJqRGtOaHRYdDhZZkVvSWdSTVZxTXpKNmEwRE7SAXRBVV95cUxNZWZwOTBYOXVUWW1teG01dElqaVdldHpzLTllLXNKbkJyaVQtNDlhMWUyVXYtUzZVN1FvbTBsaVNONWl2TVRNcHVjeVBOYmNUTzFyUHVpZGFsOFo4UjZXcG1tam1XZmlhTzJqVDJzV3hnRk1Kbg?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/07 18:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내종목",
-    "press": "뉴스드림",
-    "title": "\"반도체가 다 했다\"… 코스피 상장사 3분기 누적 영업익 638조 돌파",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wNW5XeGxoLVIwNWdtZDZwQU5xdkdzUjlVY1J3UXdIZ2RoZ1dWVjV3ZlhnRFZQbzNLOWxQUk9YTWtCSFVkWlNIYXdKeFJoSlFUT2w0bU5rLUtxTWJROFhxMTlEaFNrNm5GR0E?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 18:58"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Euro zone investor morale falls in December, Sentix survey shows",
-    "sub_title": "",
-    "link": "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/",
-    "impact": "📰 일반",
-    "time": "12/07 18:58"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Tax rises force distilleries to change how they work",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/07 18:58"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "US Diesel Falls Below $5.50 for the First Time Since August",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/us-diesel-falls-below-5-50-for-the-first-time-since-august",
-    "impact": "📰 일반",
-    "time": "12/07 18:58"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Vestas Shares Plunge After Another Wind Turbine Blade Breaks",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/vestas-shares-plunge-after-another-wind-turbine-blade-breaks",
-    "impact": "🔥 주요속보",
-    "time": "12/07 18:58"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "AI Threats to Markets Are Becoming Real, Indian Regulator Says",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/ai-threats-to-markets-are-becoming-real-indian-regulator-says",
     "impact": "📰 일반",
     "time": "12/07 18:58"
   }
