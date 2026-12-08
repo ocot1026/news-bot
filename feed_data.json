@@ -1,6 +1,96 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 국내종목",
+    "press": "연합뉴스",
+    "title": "[특징주] AI 투심 위축 지속…코스닥 반도체소부장 급락(종합)",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBUi1mbVpscXVzaTJHTllNekxDTHNIb2VIRjZ2YWRTQXZuRENhaENzLUJaTjZlc1R4T1VqMWJrc2NWbUZicWhTWlc4WHFZcmE5ajA3RmM1UjBUMHfSAWBBVV95cUxNTzBMV1Z0dHNmSmdUMXFidWxBMzdmcUh0YnUtYU5kSm5BcDIzbm9iZjRUZTRDd1ZFYjM1a1RyamIzeUw0S3pUN3JPaVE1SnlKVnlaNFNtbl9jdWpqTm9paEQ?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/08 16:16"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+    "impact": "📰 일반",
+    "time": "12/08 16:16"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "India's InCred sees secured business loans overtaking student lending as US visa curbs bite",
+    "sub_title": "",
+    "link": "https://www.reuters.com/world/india/indias-incred-sees-secured-business-loans-overtaking-student-lending-us-visa-2026-12-08/",
+    "impact": "📰 일반",
+    "time": "12/08 16:16"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Japan Bonds Rally as Demand for Long-Dated Debt Improves",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/japan-bonds-jgb-rally-demand-for-long-dated-debt-improves",
+    "impact": "📰 일반",
+    "time": "12/08 16:16"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Wall Street’s Longer Trading Hours Show Early Promise in Asia",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-longer-trading-hours-show-early-promise-in-asia",
+    "impact": "📰 일반",
+    "time": "12/08 16:16"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Retail giant Woolworths' websites down in Australia after new suspected cyberattack",
+    "sub_title": "",
+    "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/08 16:16"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "FUNDVIEW India equities could return 16%-18% over next three to five years, Carnelian says",
+    "sub_title": "",
+    "link": "https://www.reuters.com/markets/asia/fundview-india-equities-could-return-16-18-over-next-three-five-years-carnelian-2026-12-08/",
+    "impact": "📰 일반",
+    "time": "12/08 16:16"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Hong Kong Adds Liquidity Tool to Aid Yuan’s Offshore Appeal",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/hong-kong-adds-new-liquidity-tool-to-aid-yuan-s-offshore-appeal",
+    "impact": "📰 일반",
+    "time": "12/08 16:16"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Cholamandalam Is Said to Plan $540 Million Share Sale Next Week",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/cholamandalam-is-said-to-plan-540-million-share-sale-next-week",
+    "impact": "📰 일반",
+    "time": "12/08 16:16"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "한국경제",
     "title": "테슬라·스페이스X 합병 무산에 주가 급락…기업가치 이견 못 좁혀",
@@ -2908,95 +2998,5 @@
     "link": "https://foxbusiness.com/economy/canned-vegetable-medley-recalled-nationwide-over-undeclared-wheat-allergen",
     "impact": "📰 일반",
     "time": "12/07 12:49"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Wall Street's new 23-hour-a-day trading kicks off in Asia",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/07 12:49"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Indian shares set to open higher after policy day gains; Fed in focus",
-    "sub_title": "",
-    "link": "https://www.reuters.com/world/india/indian-shares-set-open-higher-after-policy-day-gains-fed-focus-2026-12-07/",
-    "impact": "📰 일반",
-    "time": "12/07 12:49"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
-    "impact": "📰 일반",
-    "time": "12/07 12:49"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "LG에너지솔루션 \"외부 사이버 공격으로 글로벌 생산활동 중단\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIU1ZySTUzU1BGWk14ZGxCc0JjSS1Qa1lNekVJN0tkOXBLZG9wbGxuRXJzNUpOUTFhQlpId3ZGYUZSZWZDVXZycTNFd3pLN3QwTVFKblU4RHc1cms5eDh2NkVLR2NTRldWWmNMUk5HT0VOUElW0gF0QVVfeXFMTlVVTXVZcGt6am5iekxwTUpseHpnVHh2QzZFQkt0bGFONEt1UHBONVBWNDZsZk5jWEtxeWxCOG5DSXJiMHpwWm9wd0ZKem1pbUdoY1ljMHNVYmxpemtsa2ZqWnVaNUR0QWQzQVdTV3hua2FveWU?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 11:45"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스",
-    "title": "NHN클라우드 광주 데이터센터 해킹…\"개인정보 유출은 미확인\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fY3d1bUdHLUd1Qm5mMmprSm5NbmszM0JWR0lIMHlQTUI4TGhxRmRsZXo1a0tYaGo2YVRnbG1HMnhSM0ZwNHQ0OVItMkhua1dXNmhJeFdoZFprTm_SAWBBVV95cUxOSml2Yjl2N0s4NnVGZmdWblludm93VjVKelVlUTVhbGw1SkxtbVl4RmpvMDNpOWVHMUVJeFpRWXNrNG1RVmNYQkpjMEcyRkZncjdqVDlQdFRqeXhucEJ1T2U?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 11:45"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "머니투데이",
-    "title": "\"강남3구·한강벨트 주춤\"… 11월 서울 아파트 상승거래 비중 50% 하회",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HWXNFRzVtZDE1X2ZFYXBXR05IZXJTRWVNTWp2OERqbUE2b3ZfdlFyZ3V6dlFmeGRJelNLbW1fazhZeFAxQjdUTGowN3dNSGRXRTVFUk9EV0JiU3R4OUtTRUttN2dhRTZfR1HSAW9BVV95cUxOM0EyeE1kRzdDLVlfTERxZkR4enZpWHBfYkl3b2toQVNEWHl5VlYtSTN2SENjZ3lINlZMT21xdzRwLXR1WHhuTmtKdVpWMC1raDdwRjU3dGFpYmhGNTQzU2xkN1NWemI0LTdEQzBWMGM?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 11:45"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "조선일보",
-    "title": "美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3VuWl92aU02M1VCSjdtUlJMNGtkRi14Sm9SMjM0NjEzdnltRmpZT2lsa3hXeG9Mb2lhbzM2VGFiZk5reHNVeW9KU3B5SEs5R0R4bC1QSHhkY19FVGNWOUJ0WEZoWFhmaVY0b2I3b0xyeTlyenpiU1dKV205bWtINXRpZGNzSlZrSURJNUg2ZDhJdDB4U2I5bVJscXBiUQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 11:45"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "매일경제",
-    "title": "대통령은 집 팔고, 무주택자는 집 사고…서울 매수 ‘생애최초’ 비중 역대 최대",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96Z0h2eElHal8zRnNUZXFjSlNtQTFwWExTYm56aXlsdGs0UE5hWmNPenN6bXU5T3g0MXJ2MzY4YVhlQ05SYUlzQU9jX0ZEblNVZndCRGIxVDM?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 11:45"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "Chosunbiz",
-    "title": "[경제 포커스] 반도체 수출 투톱 ‘성장률 전망’ 대만 13.2% vs 한국 3.9%",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHdKdnlpcUd1ZEV2VnpwbUVoRklWYUVmWlIyTEZGQWZXRXZFdkpiRGZ3UnFrMU53OGhXVG9nNTlVYVVBRDRUUTFKQ0Jjb3RJblZGRzZGSEpMcnowV3g0b1p0ajMxQXdDMVZOWE5ZNGJwRmhuZ1A5X195UVhTUkpscl8yLXlEQdIBmgFBVV95cUxOTUxfclU5aTcwYmdPNXhCSS1ycmNOc2tMcmFkZFI2cUNxNjU1OVFzbkxFekFDalJXRkhtSzhCOGl2Vkt3TjNScGxubmpIY3RfY1hEZV9vZkhldXlSdUVlclh1cHUtRDFvakFRN2tyRHZfdHZHUFZNTUFVVS1HdXBqenlUY1pSMUVHVHVaSXF1TnRtNHlIdm5JZVdn?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 11:45"
   }
 ]
