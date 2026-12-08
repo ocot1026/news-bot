@@ -1,6 +1,126 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 EU",
+    "press": "KBS 뉴스",
+    "title": "EU, 아마존·MS 클라우드 서비스 규제 강화…‘게이트키퍼’ 지정",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JbTBzOGI2djJMR2FpTk13R1A3WWdhdzJOSF90aTUtRlV6N3BUTkdPS2FBR3NVRlpJZmJNZDFhbWwtTHJqa05oOFMtLVA0ZzRubzZ2blR3dkw0TVk?oc=5",
+    "impact": "📰 일반",
+    "time": "12/09 05:33"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한겨레",
+    "title": "2초 만에 한국어 통역…삼성·구글·젠틀몬스터 ‘AI 안경’ 써보니",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GTEMzdjNxT2dmSGV2aWxHcVFkaHR3X3FuLUl6bHRoNWNKLXlVY2JUV1FKMC00NmpVcFJJeFE3cVlRUWxpcWtONmVLVVVkbVVQRU0tS2pUWWFfaW5OQmZjUw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/09 05:33"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "보안뉴스",
+    "title": "공장 멈춘 LG엔솔... “멀티클라우드 등 ‘집중화’ 위험 재고해야\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsZVFqaklYaFFLM2ZUdFNnMmNsa1k5U0dIaERwSnZLeHJ3V2FybDkzLVg3OVBTTnhBN0p1MGpOaC13Sjl0U0lHbWJTeDI0S2hzRFAxeDAtVVVsV1RscEpvLWJuRG94ZC1qdjVv?oc=5",
+    "impact": "📰 일반",
+    "time": "12/09 05:33"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "데일리대구경북뉴스",
+    "title": "추경호 대구시장, 최태원 회장. 대구 지역 경제 활성화 방안 논의",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrZE83azNxMGlXQkc5c1U0aWIxTkFZRUhTNUIxZ3RMQmc1NDlQV2FUdmstOVZiaUFqdkVEeU1Qckl6a2UyTFBqaTlVRC1sLXRldXpkQmlvZFVTQXBUWUhwZm4yRVJOZw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/09 05:33"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "[KBS 특집] 수출 1조 달러 ‘MADE IN KOREA’",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BWnRWY0JFVnFISEZ2aGNmYUd2cl9uU1Z6aGtJZTc3UHJBQlNWbXFnZUt3eDUxMklxQ20wek9TU2llclFLNExNRjhXRVR0QUZNMjRBYmFMYTVKVE5oYU44ekFBSkNLUQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/09 05:33"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 엠비디",
+    "press": "전자신문",
+    "title": "[ET특징주] 엠비디, 코스닥 상장 첫날 주가 27% 급락",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jZUlwN0lRWGJHYU5BRHBSVGFpdHAwZTlUUklPNDUwNjNFLVRtN1ZvTDRRMVBkelAyRGxmU3lCcmxsdy1fYXFYYTlROUZwQQ?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/09 05:33"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내종목",
+    "press": "연합뉴스",
+    "title": "코스피 이어 코스닥도 매도 사이드카…삼전닉스 6%대 급락(종합)",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00QmtHSnNab3ZCbl9oZW55Ri1WM2ppM2dFai1OUFJzbmo3aHI1V3JaVFRkeVFTSjYxdHJ1VE1pRlZ5SnU0ZUZPNmlQVHhJVWJjRFptWlNtWFNtc1HSAWBBVV95cUxPeEJuVGx1WThPUmpKWml4ejdxenJCSTFkOXNIcDhJTjJETmtSVjllTURVelM5QkNCVjJqN1hOWWpKY1k5OHRQUC1hX0Fmd2RmN2R6eFlnUGRibjdtdHdtT3g?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/09 05:33"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Dow up 300 points in final hour, S&P 500 and Nasdaq climbing as Fed meets",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=dc237a9d-61dd-4907-8282-72a453299f08&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/09 05:33"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Sustainable Shopping Tips",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html",
+    "impact": "📰 일반",
+    "time": "12/09 05:33"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Dems are strategically smart but realize they're not ready for primetime yet: Jackie DeAngelis",
+    "sub_title": "",
+    "link": "https://www.foxbusiness.com/video/6409431891112",
+    "impact": "📰 일반",
+    "time": "12/09 05:33"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Investors are conflating AI shakeout, to dot-com bubble, 2008 financial crisis, Jason Katz says",
+    "sub_title": "",
+    "link": "https://www.foxbusiness.com/video/6409393952112",
+    "impact": "📰 일반",
+    "time": "12/09 05:33"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "US Lowers Forecasts for 2027 Gasoline Prices as Oil Crunch Eases",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-lowers-forecasts-for-2027-gasoline-prices-as-oil-crunch-eases",
+    "impact": "📰 일반",
+    "time": "12/09 05:33"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "KBS 뉴스",
     "title": "‘아시아 최대’ 지상방산 전시회 K-DEX 개막…45개국·581개사 참가",
@@ -2878,125 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbGhKX0Y4ZVA1ZEE1VmR4eURLU2tRMkhqaHdFNEFRNWdCOUhncy1Ra2lneFhGU2Q0NGtyUVI0RkFFUk84bFVDcndzdF83VU1jTUNRbjhoeThmcHkxYS1WWE43QWVsc2VOS19jSnRHWkMtSTg4eThETmk4ZzFNaDBNbWJ5ZkpzSU9BUGV4MkowbHo5SUY4aHNXVlk5OV94NUZIS0Z0b2ZMbmdTZkVwWThhM3ZfVEF2c1VFNXcwbXNvN1NmNEtvSUo5WVk5UFhhME1CUnVDSjdn?oc=5",
     "impact": "📰 일반",
     "time": "12/08 02:17"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=551589b1-1062-4250-a70c-5dff13a8eac5&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/08 02:17"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/08 02:17"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "President Trump says rates are ‘far too high’ as Fed weighs hiking them",
-    "sub_title": "",
-    "link": "https://www.foxbusiness.com/video/6409382475112",
-    "impact": "📰 일반",
-    "time": "12/08 02:17"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "We have no idea what the prices are to make healthcare affordable: OJ Oleka",
-    "sub_title": "",
-    "link": "https://www.foxbusiness.com/video/6409382334112",
-    "impact": "📰 일반",
-    "time": "12/08 02:17"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Inside Edmunds’ 2027 Top Rated testing and ranking process",
-    "sub_title": "",
-    "link": "https://www.foxbusiness.com/video/6409243867112",
-    "impact": "📰 일반",
-    "time": "12/08 02:17"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Healthcare price transparency backed by 97% of voters, OJ Oleka says",
-    "sub_title": "",
-    "link": "https://www.foxbusiness.com/video/6409380300112",
-    "impact": "📰 일반",
-    "time": "12/08 02:17"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Elizabeth Warren Is Back and Ready to Take on Trump and Corporate America",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
-    "impact": "📰 일반",
-    "time": "12/08 02:17"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "NYSE Plan to Kick Out Tiny Firms Meets Legal Challenge",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/nyse-plan-to-kick-out-tiny-firms-faster-meets-legal-challenge",
-    "impact": "📰 일반",
-    "time": "12/08 02:17"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Revlon Seeks Deal to Refinance $1.5 Billion Loan at Hefty Cost",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/revlon-seeks-deal-to-refinance-1-5-billion-loan-at-hefty-cost",
-    "impact": "📰 일반",
-    "time": "12/08 02:17"
-  },
-  {
-    "category": "CN",
-    "tag": "🇨🇳 중화권증시",
-    "press": "edaily.co.kr",
-    "title": "[美특징주]알리바바·바이두 등 중국 기업 주가↑…미국 주식 압도하며 강세",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjBzS01IY2x2TVo5WThaSFItOFk2Ny1KZVVMVGgtczZQSGp3QXBUSWR2d1MxNFFiajFhZU12SFRpTE43WjVsQVM3SGNFRVpYOHExeHNueXpSaFdZSjhzOHNQN0hEYUd3bDdKdmEtSVNHMWZyTG5CRWt5eHJoaDJVZw?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/08 02:17"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한겨레",
-    "title": "[속보] 테슬라·스페이스엑스 ‘사상 최대 합병’ 결렬…몸값 이견 못 좁혀",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93NEY1Rzc4aVlCNnM2R3RNXzJFeDhiYWdveWg5V25aZDMtcjZ3TllBbTEyT0stbmtpSUNPSHpQanpmOHRKNGxCY3lsR2RkVUNGRzdIekMwRklxRWJNUEwxNDJEN0MzVUlFMVBFR3lnSQ?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/08 01:08"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "데일리팜",
-    "title": "연매출 2300억 제약사도 상장 철회…제약바이오 IPO '스톱'",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xM2Fnank1VWRaX1Z2RVAzZjlFZmMxRFQwUzZ5WDBsSnFGR05YXzFURERuTG5WT3pyQ3ZNZWJPRHg1SGRiSTdFd01DNldmeHRH?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/08 01:08"
   }
 ]
