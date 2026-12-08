@@ -1,5 +1,85 @@
 [
   {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "European shares rise as lower oil supports sentiment; Thysenkrupp falls",
+    "sub_title": "",
+    "link": "https://www.reuters.com/markets/europe/european-shares-rise-lower-oil-supports-sentiment-thysenkrupp-falls-2026-12-08/",
+    "impact": "📰 일반",
+    "time": "12/08 17:45"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Pakistan to Raise $471 Million From First Overseas Rupee Bond",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/pakistan-to-raise-471-million-from-first-overseas-rupee-bond",
+    "impact": "📰 일반",
+    "time": "12/08 17:45"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Small Caps Set to End Years of Underperformance",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/small-caps-set-to-end-years-of-underperformance-taking-stock",
+    "impact": "📰 일반",
+    "time": "12/08 17:45"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Oil Supertankers Bound for Fujairah U-Turn After Recent Attacks",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/oil-supertankers-bound-for-fujairah-u-turn-after-recent-attacks",
+    "impact": "📰 일반",
+    "time": "12/08 17:45"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "India Orders Release of Seized Scotch Whisky Amid UK Trade Row",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/india-orders-release-of-seized-scotch-whisky-amid-uk-trade-row",
+    "impact": "📰 일반",
+    "time": "12/08 17:45"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "JPMorgan Cuts Korea’s Kospi Target by 42% as AI Trade Stutters",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters",
+    "impact": "📰 일반",
+    "time": "12/08 17:45"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "UK’s Grid Operator Warns of Tight Power Supplies for Second Day",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/uk-grid-national-energy-system-operator-neso-warns-tight-power-supplies-second-day",
+    "impact": "📰 일반",
+    "time": "12/08 17:45"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "뉴시스",
+    "title": "日증시 혼조 마감…닛케이지수 3거래일 만에 6만선 회복",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iQ1JSTFlrenp3YXh0VzJTQ09IS1dOcXJhdFg2NDRCSEtNdDk4QlpjN0FyQjdnbVlad1E4MVg4QkhvSDdrdUtoemI3M0xBTm83eVEtVTBiTldPNEtoQ1BmQtIBeEFVX3lxTE96SnlMTENUZGpRYVJFYklfMVJ0NTVwSWJ0VHlVelRNRzY5UmZUdnR5TVNEWWdWMy1sM3Qzd3c1dmJWeVNDZGUzODV5UTBJb2NCVHdpSlRxeWpSZHBxd2s1S1A5M0FCQjAwYUhYMk53STNCTmxvNVAwcA?oc=5",
+    "impact": "📰 일반",
+    "time": "12/08 17:45"
+  },
+  {
     "category": "KR",
     "tag": "🇰🇷 국내종목",
     "press": "연합뉴스",
@@ -2916,86 +2996,6 @@
     "title": "젠슨 황 \"앨리스황에 먼저 접근…베이징 등서 만나\"",
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMXM4RmpMYUNmOTg2cmpVbk5xU3JFMTlnSXcxMkVsREZDOWFTQUZmb0ptTmdsYXR2c3M4RUVjSnNvM0J2M0JJbF9uU3N3SFZyUmVCOFNaNlVZX2JnOURmNDRWSmZ1cHZTYmFkeTA2TFdDVzJEdTVBT1F3YXV1bmMxMQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 12:49"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "YTN",
-    "title": "미국 주식 '23시간' 개장...한국 투자자 영향은? [자막뉴스]",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUR0ZKRlRvYVNDVlB2dHY0OWZyb3lQSU9TMk02ZFAxZlgwZV9YSmNfZDR6YVNoT1Y3QzNVcWFqT1BsWXBoSmZGakRrUGVvN1pLeUpiLXJ3VGdldEVCaGc?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 12:49"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "수수료 수입 반토막에 비트코인 급락까지…두나무·빗썸 '이중고'",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45UTV0ME5mTjhiSzhqS25sVjF0enpIYnF4MjhjTWVxckdGMmdsLWhuZWdSS2hCdHJjc2VrTzMwY2kxMjk1d3pINjNTbjFfTFVLaWQ1c0JFdnVBVlp5VzlJMXMtaHFlWUYzMHhmdWZrcFo?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/07 12:49"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스TV",
-    "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1UFU1WF80NFkyb3JvU1hZcnlQd2RXV3F5Um03MjM0akhLc2ZJZ1Rwd0lCTWszLWsyWGZSX3hDOE1Ba25VT0tjd2pfbXRqNHRwa3pDTWd1M0pwNk5wNy1RcnpKUi1aVjA?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 12:49"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "조선일보",
-    "title": "코스피, 반등 지속 시험대…美 기준금리, 소비자물가 발표되는 ‘수퍼 목요일’이 관건",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjRUYTBhaENEMUVybzVmYkRkNDVxaURXTXJzQzRGLUhVTE1pY1ctb2xlSjlkX3RxUk5rd25hdnRFaTZ6V1hhWHg2SGhsT2FoQkpCN09JNVYzZmI3NmJ6ZHZWd1VZTFZMQmFGb05uYlNmVDZQVmhIU25uUk5Xa3dfNw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 12:49"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한겨레",
-    "title": "미 기술주 급락 악재 뚫고…코스피 1%대 상승 출발",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QZWp6MkZHMUdsRFE2cVRMSlg1VlFQV0EwaHJMa0lOeGkwQnA3bnpDQkFOOHBHMmR1dzBjVFpXbFhoZmN1ODVndWo1MGVXWm1NQS01VmZGaTV6WEthQWkyaFVSYnMxM1p6eUJTR1pKUklDdw?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/07 12:49"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국무역협회-KITA.NET",
-    "title": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 제외시 1.6%\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdnJRMkVMTEl6T0hndjB0TjJ0dkhHMGNyWTFEZUVMUnYwakNCMndqNTV0bzBwYU9MVXNLVkpra1cwZ1RFbEExejBxZ0ZSYVRSNDk4bmVBUFU3RFNiaGoyWFRCVUg2Mkl4emFQNkd2UVYzakJ0YjRrZlF6LUNhaVhUOUlFT1h4VmJvQmVKTWxtOWJ4dl9RSm1wZGNKNS0wYnRNTnB2dkRDSUs1UVQzSzRGbk45ZV9PYzNGRjhmV1dfeVZIUEJSbjlUd2Fnemo3VGNtdWdUSnln?oc=5",
-    "impact": "📰 일반",
-    "time": "12/07 12:49"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내",
-    "press": "스페셜타임스",
-    "title": "국내 주가지수 급락 속 유가증권·코스닥 시장 매도 사이드카 동반 발동",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1eUJzV0ZMN2xpR0tJTTQzNUwxd3Z4S1Z2bUlaU3ZVYXgyNzBHM2ZCVGh3RHRUeFdCYkQwMG1xd21WSTk2U0d0YURRakdYdkRpcHAyQXpob0cyWnVGd0lVN1V4TFNWQXQ2T0tMQjFLV0pwY1E?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/07 12:49"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Canned vegetable medley recalled nationwide over undeclared wheat allergen",
-    "sub_title": "",
-    "link": "https://foxbusiness.com/economy/canned-vegetable-medley-recalled-nationwide-over-undeclared-wheat-allergen",
     "impact": "📰 일반",
     "time": "12/07 12:49"
   }
