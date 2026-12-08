@@ -1,6 +1,116 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 앤트로픽",
+    "press": "연합인포맥스",
+    "title": "앤트로픽, 클로드 암호 해독 금지하는 보안 업데이트 단행",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWMXVqclRLWGRXVkV1ZkhkUHZJUFlOOTF3dU8zZDhuLWt6dGlMS1llYld6bU13RkN2N2NmSXBWUWJhOWFaZG91bFV6MlVMVFBzSHpfLWNZRnF6YnNWMV9DQUxyQ1A4b2NyQVQwNTBPa2U?oc=5",
+    "impact": "📰 일반",
+    "time": "12/09 06:36"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "동아일보",
+    "title": "베이글집 제친 패션 매장…북촌·서촌의 장바구니가 바뀌었다 [트렌디깅]",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yMW41MFpRSTNvNVhzaEc5RlFBdGZHaWRfUGdsRTVLWEt5Zmx6aE4tZ2N4aEhDU2NEZ3F2ZDVtMTZacTV5Q3JONUkyaHdWTFhpcXVGb083N2dVT0hVY0k1bm85UzhEOXBROHh5QnZXaVhGNXg4NVHSAWZBVV95cUxNakIyVlo4RnBjT3NqZlFmZ0s0bmtvcXE1b0Z6MjZsdjZha2hlUzYtXy1IWTZ4Zjd2VjBTWjlVQldtUFhabllwNER3N1FXWFNFSnR3MGpXaXQzc3l2bjRSbHZIaTRHcUE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/09 06:36"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Jeff Bezos의 Blue Origin에 대한 100억 달러 자금 조달 라운드 내부 및 이를 지원하는 유명 기업",
+    "sub_title": "Inside the $10B funding round for Jeff Bezos’ Blue Origin – and the big names backing it",
+    "link": "https://foxbusiness.com/markets/inside-10b-funding-round-jeff-bezos-blue-origin-and-big-names-backing",
+    "impact": "📰 일반",
+    "time": "12/09 06:36"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "미국에서는 401(k) 은퇴 계획에 개인 자산을 포함시키는 것을 허용합니다.",
+    "sub_title": "US allows private assets to be included in 401(k) retirement plans",
+    "link": "https://www.reuters.com/legal/government/us-allows-private-assets-be-included-401k-retirement-plans-2026-12-08/",
+    "impact": "📰 일반",
+    "time": "12/09 06:36"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Wells Fargo Investment Institute는 수익이 2027년 주식 시장 상승을 주도할 것으로 보고 있습니다.",
+    "sub_title": "Wells Fargo Investment Institute Sees Earnings Driving Stock Market Gains in 2027",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
+    "impact": "🔥 주요속보",
+    "time": "12/09 06:36"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "SpaceX 주식의 새로운 배치가 마감 후 시장에 출시될 예정입니다.",
+    "sub_title": "A fresh batch of SpaceX shares are about to hit the market after the close",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d6af28f7-0ccf-4a04-9bf0-005248cb53bb&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/09 06:36"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "부문이 광택을 잃으면서 호주 민간 신용 흐름이 65% 감소했습니다.",
+    "sub_title": "Australia Private Credit Flows Sink 65% as Sector Loses Luster",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/australia-private-credit-flows-sink-65-as-sector-loses-luster",
+    "impact": "📰 일반",
+    "time": "12/09 06:36"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "미국, 석유 거래자들을 초대해 중동 에너지 흐름 촉진 논의",
+    "sub_title": "US Invites Oil Traders to Talk Boosting Mideast Energy Flows",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-invites-oil-traders-to-discuss-boosting-mideast-energy-flows",
+    "impact": "📰 일반",
+    "time": "12/09 06:36"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "호주, 스태그플레이션 유사 세력에 휩싸여 RBA 정책 테스트",
+    "sub_title": "Australia in Grip of Stagflation-Like Forces, Testing RBA Policy",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/australia-in-grip-of-stagflation-like-forces-testing-rba-policy",
+    "impact": "📰 일반",
+    "time": "12/09 06:36"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Mamdani의 NYC 세금 계획으로 Muni의 시 부자 수익률이 11%로 향상되었습니다.",
+    "sub_title": "Mamdani’s NYC Tax Plan Pushes Muni Yields to 11% for City’s Rich",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/mamdani-s-nyc-tax-plan-pushes-muni-yields-to-11-for-city-s-rich",
+    "impact": "📰 일반",
+    "time": "12/09 06:36"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Aquarian 창립자는 Brighthouse 입찰 실패로 인해 심판을 받게 됩니다.",
+    "sub_title": "Aquarian Founder Faces Reckoning From Failed Brighthouse Bid",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/aquarian-founder-faces-reckoning-from-failed-brighthouse-bid",
+    "impact": "📰 일반",
+    "time": "12/09 06:36"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 EU",
     "press": "KBS 뉴스",
     "title": "EU, 아마존·MS 클라우드 서비스 규제 강화…‘게이트키퍼’ 지정",
@@ -2888,115 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qNDFPNm0tUXFrWDlnTzNQNzJzZ1VxOVNJYXZoSU5BNWtSTkVvclA2eVhIQ3MwdVJCeERqSHJocHJiSE9wRnlDelZpb2pFcE9fUTlpa1hxSkE4aWN3MjV3cGJXbE01VGNES1E?oc=5",
     "impact": "📰 일반",
     "time": "12/08 03:25"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "‘증권사 직원 사칭’ 리딩방 기승…“가짜 앱 설치 조심하세요”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YWpIcFBhNFg3eDdYRVdzZ2tQSm5ub2RSUjhXdDR4elVGc2prVUlUenBkNFZtU0FlR3p5M2k4U1NPODRJb29JVVNULTBBSktOVHQ0Si15R2M1bzhHcFlrWVVjVWdBZw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 03:25"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-    "sub_title": "",
-    "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-    "impact": "📰 일반",
-    "time": "12/08 03:25"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Without Tesla, SpaceX Is on Its Own Dime",
-    "sub_title": "",
-    "link": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/08 03:25"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Winners and losers of the failed Tesla-SpaceX merger",
-    "sub_title": "",
-    "link": "https://finance.yahoo.com/technology/article/tesla-drops-10-as-spacex-merger-talks-collapse-winners-and-losers-160233369.html",
-    "impact": "📰 일반",
-    "time": "12/08 03:25"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "OPEC’s Crude Production Slipped on Saudi Setback, Survey Shows",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/opec-s-crude-production-slipped-on-saudi-setback-survey-shows",
-    "impact": "📰 일반",
-    "time": "12/08 03:25"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Founders of Uncle Nearest Whiskey Brand Charged With Fraud",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/founders-of-uncle-nearest-whiskey-brand-charged-with-fraud",
-    "impact": "📰 일반",
-    "time": "12/08 03:25"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Higher-Ethanol Gasoline Gets Renewed Chance in Farm Bill Push",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/higher-ethanol-gasoline-gets-renewed-chance-in-farm-bill-push",
-    "impact": "📰 일반",
-    "time": "12/08 03:25"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Vista Equity Slashes NYC Office Space by Half Amid AI Rollout",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/vista-equity-slashes-nyc-office-space-by-half-amid-ai-rollout",
-    "impact": "📰 일반",
-    "time": "12/08 03:25"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "머스크 원했는데 왜 깨졌나…테슬라-스페이스X 메가딜 좌초 결정타",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iczVVcmVTZ0FJRzFnM1ppTFFQakE0X0dfaTNZTHR3cDdhMFE2RFNVN1RWR1ZSLVFwUl9pR2JqT2NXVDZXWEpZcXppQV96a2J3WEJHZXJjMzlmY1NxeENiN2xLdTdNTHFncWYyb2F3dm4?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 02:17"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "‘증권사 직원 사칭’ 리딩방 기승…“가짜 앱 설치 조심하세요”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55NWJJUjVlZDNwOF9wenZPMGJYLS0tM0Y5TnY1aTJCNDBGVHlxRTJOOHp5Zkl3eld5SVJQRG1ZV1FNWDQ2WlZxNFpza2hLOHRvVG5tb1E4X3pCVVk?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 02:17"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국무역협회-KITA.NET",
-    "title": "트럼프 압박·증시 불안에도…\"연준 연속 금리인상\" 전망 제기",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbGhKX0Y4ZVA1ZEE1VmR4eURLU2tRMkhqaHdFNEFRNWdCOUhncy1Ra2lneFhGU2Q0NGtyUVI0RkFFUk84bFVDcndzdF83VU1jTUNRbjhoeThmcHkxYS1WWE43QWVsc2VOS19jSnRHWkMtSTg4eThETmk4ZzFNaDBNbWJ5ZkpzSU9BUGV4MkowbHo5SUY4aHNXVlk5OV94NUZIS0Z0b2ZMbmdTZkVwWThhM3ZfVEF2c1VFNXcwbXNvN1NmNEtvSUo5WVk5UFhhME1CUnVDSjdn?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 02:17"
   }
 ]
