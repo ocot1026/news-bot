@@ -1,6 +1,106 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "‘아시아 최대’ 지상방산 전시회 K-DEX 개막…45개국·581개사 참가",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TeEZrZXVlTHZQWUpsQVJlV1d4TUlId1hsTEh5U1RMR0tQd2ZZYlJOZWJ0NEhwb1E2akJlOXdtREhRRm5RWGM5QjNvZ3pqVzdpTTNRT2pwaVM4Unc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/09 04:35"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "최태원 회장 대구 방문…‘AI 인재 양성’ 협력 기대",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ULVRBUDByM1plVGJDdF94MXR0MzRhM3RLTTZQeVFUcjlQWUtUcXBpd0o0eWtSdHpHTXBuakF5UEV1V0laZXZjMW9qZkhMU0FEUDRYX240MDRpNWhlZUROLUplakRodw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/09 04:35"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1b6f343b-ebf7-4835-b22e-5eb80b425b7d&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/09 04:35"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
+    "sub_title": "",
+    "link": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html",
+    "impact": "📰 일반",
+    "time": "12/09 04:35"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Wall Street Joins Race to Save Crypto From Existential AI Threat",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-joins-race-to-save-crypto-from-existential-ai-threat",
+    "impact": "📰 일반",
+    "time": "12/09 04:35"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Wall Street Sees Record Muni Sales Above $600 Billion in 2027",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-sees-record-muni-sales-above-600-billion-in-2027",
+    "impact": "📰 일반",
+    "time": "12/09 04:35"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Fidelity’s Riddell Turns Bullish on Bonds Amid Risks to Growth",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/fidelity-s-riddell-turns-bullish-on-bonds-amid-risks-to-growth",
+    "impact": "📰 일반",
+    "time": "12/09 04:35"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "SEC Crackdown on Foreign Stock Manipulation Cites More Brokers",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/sec-crackdown-on-foreign-stock-manipulation-cites-more-brokers",
+    "impact": "📰 일반",
+    "time": "12/09 04:35"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Investors Exit Defense Stock Funds on Blue Wave ‘Sell Signal’",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/investors-exit-defense-stock-funds-on-blue-wave-sell-signal",
+    "impact": "📰 일반",
+    "time": "12/09 04:35"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Refiners Push Back on E15 as Legislation Hits Pivotal Moment",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/refiners-push-back-on-e15-as-legislation-hits-pivotal-moment",
+    "impact": "📰 일반",
+    "time": "12/09 04:35"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 LG엔솔",
     "press": "한겨레",
     "title": "LG엔솔, 사흘 만에 13곳 재가동…해킹 피해 가르는 ‘공장 회복력’",
@@ -2897,106 +2997,6 @@
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xM2Fnank1VWRaX1Z2RVAzZjlFZmMxRFQwUzZ5WDBsSnFGR05YXzFURERuTG5WT3pyQ3ZNZWJPRHg1SGRiSTdFd01DNldmeHRH?oc=5",
     "impact": "🔥 주요속보",
-    "time": "12/08 01:08"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "미 국채가, FOMC 경계·AI 회사채 팽창 주시하며 강보합",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUGd0YjhoQlFyS293RTZwWUNDMDNBTzFNanJhVFBRUGRxTUdkMVZpVVZfdU1vNExvRUlPM1lTbFcwTlVZTm1DUW5hSHRaaFR1T3Y4dDdqcWR1SUZ6ZVNtV0JKUHFJalNsVmUydGRubmg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 01:08"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 유캐스트",
-    "press": "Chosunbiz",
-    "title": "[특징주] 유캐스트, 코스닥 입성 첫날 15% 급락",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWZYR0IwejV6QUdSSWVQVWUzVVZhRWF2QTBVaU1lbUo0WXFUNlBKM3ZNdDFnSjNIckM4X2xBRzNnZFpxOWxWZHVQcktHSFRtQVNqcC1UTDBzLTZIVVR3MnNuZEZEUXdueEJhbmw3VGdwcjV2U1pXaHhXSFA1VW9QYjFfZTVSdmJn0gGcAUFVX3lxTE43QjBzdzZ0alc3UWx2Si1TZm83S0wyUVp4NEdtemNGVEhydk5iM1BlMlhuLVZCaGJXQ3A0dmpZcjBUcEJBamxqaVVWcHVINWNGYUVoNi1UYjREc2Uxa1FralE3cWJhbjRVellKRWdzQ3JrS1BPS3lYbC1mRExoZXRYd2xlWDY4SUtlWEdqT25OWTVtbmVmS1p1MzZ6NA?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/08 01:08"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내종목",
-    "press": "뉴스드림",
-    "title": "\"반도체가 다 했다\"… 코스피 상장사 3분기 누적 영업익 638조 돌파",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wNW5XeGxoLVIwNWdtZDZwQU5xdkdzUjlVY1J3UXdIZ2RoZ1dWVjV3ZlhnRFZQbzNLOWxQUk9YTWtCSFVkWlNIYXdKeFJoSlFUT2w0bU5rLUtxTWJROFhxMTlEaFNrNm5GR0E?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 01:08"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "지옥 속으로: 주식이 연옥에서 벗어날 수 있을까?",
-    "sub_title": "Into the inferno: Can stocks break out of purgatory?",
-    "link": "https://www.foxbusiness.com/video/6409289629112",
-    "impact": "📰 일반",
-    "time": "12/08 01:08"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "1조 8천억 달러 규모의 아파트 부채 문제로 인해 첫 번째 은행 피해자가 발생했습니다.",
-    "sub_title": "The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim",
-    "link": "https://www.wsj.com/finance/banking/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/08 01:08"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 Dow",
-    "press": "Finviz Market",
-    "title": "Dow, S&P 500 및 Nasdaq은 Nvidia의 매도세로 인해 하락세를 보이고 있으며 Tesla 주식은 기술에 부담을 주고 있습니다.",
-    "sub_title": "Dow, S&P 500, and Nasdaq trade lower as selloff in Nvidia, Tesla stocks weighs on tech",
-    "link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision",
-    "impact": "📰 일반",
-    "time": "12/08 01:08"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Blue Origin의 가치는 Nvidia, Amazon, OpenAI로부터 자금을 조달한 후 상승합니다.",
-    "sub_title": "Blue Origin's valuation climbs after funding from Nvidia, Amazon, OpenAI",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5c4df6c1-0c4e-467e-8759-9157b1bd30ed&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/08 01:08"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 A24",
-    "press": "Finviz Market",
-    "title": "'You Can See Everything' 제작 스튜디오 A24, 4억 달러 모금",
-    "sub_title": "A24, the Studio Behind ‘You Can See Everything,’ Raises $400 Million",
-    "link": "https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html",
-    "impact": "📰 일반",
-    "time": "12/08 01:08"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Janus는 2차 담보 모기지에 수십억 달러를 투자할 계획입니다.",
-    "sub_title": "Janus Plans Multi-Billion Dollar Push Into Second-Lien Mortgages",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/janus-plans-multi-billion-dollar-push-into-second-lien-mortgages",
-    "impact": "📰 일반",
-    "time": "12/08 01:08"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "로부스타, 베트남, 브라질 공급 전망 셋째 날 하락세",
-    "sub_title": "Robusta Falls for Third Day on Vietnam, Brazil Supply Outlook",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/robusta-falls-for-third-day-on-vietnam-brazil-supply-outlook",
-    "impact": "📰 일반",
     "time": "12/08 01:08"
   }
 ]
