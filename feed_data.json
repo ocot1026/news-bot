@@ -1,6 +1,166 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 워시",
+    "press": "JTBC",
+    "title": "워시, 트럼프 금리인하 압박 메일에 \"연준 누구도 심각하게 안 받아들여\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaVk5NdWI4NzY1MUdJVTdCU1p3M242OEtJZjVNbGEyeHVuWnNtSUx0RTF0Sk1tVkN3VHBZMDN5TDVsc0d6WjZ5RWNpSlc2WnBkR3ZERQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "기술주 반등에 주요지수 동반 상승…AI 소프트웨어·보안↑ [뉴욕증시 브리핑]",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96ZWFsQkdiYVNUVjJwSklydUhLeXlESlpURHVhWDlnNlRsVFp6UjYwRnlpTlBLS2ExTDd6WTlZM2ZKMkVCd1E0YlVqOVpqVThtQUNORzBLeGZDUQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한겨레",
+    "title": "[속보] 젠슨 황 연봉 1달러로 삭감…2500억원 주식 보상 권리도 몰수",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVU0JaMmZ3aXNtbUNFd2tUTkliMGZhaThLTXRlR1BUQk5JWlpnbjdDTEhHTXF1eHVtcFFiVC1kdGdvZmtmLUNyd3JzbnVEbnZwUU1jNElMM3hRUWNmb2VWVE56bjBCUEswQ1dYUEs0Yw?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "무신사 \"올리브영이 뷰티 브랜드 입점 방해\" 주장…내용증명 발송",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tbVRxZldoWGoxanhnUFBVLWdFU2N3TW90QTZMNEJoOHBiQWRiMkRTZTl1UnRxUW9xazBtMDJGaFJhVUl6SWlSWDRDZTVRMms1bTlNS3Z1VjZBQQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Mamdani는 정말 멋진 마이애미를 위한 '레시피'를 가지고 있습니다: 전 CBO 이사",
+    "sub_title": "Mamdani has the ‘recipe’ for a really nice Miami: Former CBO director",
+    "link": "https://www.foxbusiness.com/video/6409486638112",
+    "impact": "📰 일반",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Coinbase CFO는 암호화 공포를 무시하고 대부분의 비트코인이 안전하다고 말합니다.",
+    "sub_title": "Coinbase CFO plays down encryption scare, says most of its bitcoins are safe",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8742dd4f-16a1-4804-9543-8f0dcbc4cea5&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "이 '메가 백도어' Roth 전략을 통해 고소득자는 401(k)에 더 많은 돈을 보관할 수 있습니다.",
+    "sub_title": "This ‘mega backdoor’ Roth strategy lets high earners stash more in their 401(k)",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72014214-a2a0-466f-96db-ce3f909091e3&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "농무부, 두 정육업체에 대한 조사 시작",
+    "sub_title": "Agriculture Department Opens Investigation Into Two Meatpackers",
+    "link": "https://www.nytimes.com/2026/12/09/business/meatpackers-beef-investigation-usda.html",
+    "impact": "📰 일반",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "연준의 금리 인상 이후 미국 주식 선물 상승, Nvidia 이익: 시장 마무리",
+    "sub_title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+    "impact": "📰 일반",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Waymos는 마이애미 거리를 막고 진입로를 막고 이웃을 짜증나게 합니다.",
+    "sub_title": "Waymos Clog a Miami Street, Blocking Driveways and Annoying Neighbors",
+    "link": "https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html",
+    "impact": "📰 일반",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "34,000달러로 중국에서 괜찮은 일자리를 얻을 수 있습니까? 이 가족은 그렇게 생각했어요",
+    "sub_title": "Can $34,000 buy you a decent job in China? This family thought so",
+    "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "연준 금리 예측으로 주식이 롤러코스터를 탄 후 주가 선물 상승",
+    "sub_title": "Stock futures tick higher after Fed rate forecast sends equities on roller-coaster ride",
+    "link": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+    "impact": "📰 일반",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Jensen Huang의 Nvidia 급여는 이제 1달러에 불과하며 그의 동료 간부들은 큰 보너스를 받습니다.",
+    "sub_title": "Jensen Huang’s Nvidia pay is now just $1, while his fellow execs get big bonuses",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d39ca6a7-5367-4bff-85fe-d412aa9276de&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "엔비디아, 중국 스파이 스캔들로 인해 Jensen Huang의 급여를 1달러로 삭감하고 벌금을 부과할 수도 있다고 경고",
+    "sub_title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+    "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "이데일리",
+    "title": "日, 도쿄증시 거래시간 연장 검토…美 23시간 맞불",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSVM5djFOLU82SmxIRld5akRzb2pJT2dfemtSdkFmaUN0ODJVanBrYmRqU3hKbDEyWnp5dzcwRGV4TFdvSTdDMFRhNTZTSWJPT3pRMHVUNWY5MGgyMHR2VEcyLW1aUHF0SHYxOGZGN3ZQa0dvYUZUSk0zN1g3TEVGOQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 중화권증시",
+    "press": "로봇신문",
+    "title": "中 드론용 AI 반도체 기업 아토신, 홍콩 상장 첫날 115.7% 급등",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BclVFTF8yNVlCekpfamtVWkN3d2hoaWJlYnRIakZORlFIbk4tRF9ra2ZnTlN3Y0M3a0hfbUlydHo0amVjSjR3OWZxOWFJNGREejgxSzFiRDlxM29mYjFNa28zM1Z1bFhUVlZGZw?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/10 08:56"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "연합인포맥스",
     "title": "[뉴욕증시] 매파적 연준에 휘청…막판 반도체 매수세에 필리 3.3%↑",
@@ -2836,166 +2996,6 @@
     "title": "[뉴욕증시] 반도체 비껴간 기술주 매수세…3대 지수 동반 강세 마감",
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50cmh3NjNhSHRuN2hDbzl1SUt1T2gtcDgzVjhha1BFa3BXR3FrUHM3VTlpbXQ2dlBHdC14N3R4QW9WOGRrNkN1bmJFTV8wYU9Vc0JjcS1TWkx5RTRENUZNVExaak52T2hKOUcwUnpDTEE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "매일경제",
-    "title": "‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55bXRwZVloTnRndWxKWTQ1N0N6M0l6Y2RudjlQd090X2RjZG5KSjBqSV82NHJoZmVJR0JyZDh1WDJOWVZZd2RwTU5RUHZlaUdaWVE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "미국 안보국 “AI 기술발전 늦추지 않아…스파이 위협에 공동 대응”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfeUFKYWpkY08zc0tjRmFSLTlNanZqbXJyM05FS1NtdTdYMml5c3hQb01talBJa2pUZzBabWxjOS15X0NJTDZpWHF0bm0tZS1aVjNBWUMzRXFaa0E?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스TV",
-    "title": "\"앨리스 황 외 메가스피드 임원진들도 中정보기관 접촉\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTRmNkUVdNUkxoZElnWGJmdzdpM0FxUE5UdVRaQmZNQ0V3Z29tWDg4ZENvRWJlSkkzZ0hjYkFnY2ZNUXc0SHNncFc0Y3JSd2dONkNFVkh0bFExcWZ2d21ualhmMkhOdmc?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "조선일보",
-    "title": "LG엔솔 이르면 오늘 全공장 가동 재개… 해킹 사태로 1000억대 매출 차질 관측",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYXFGYVd2X2RKNkVXRlNPWW1yalZPWWpaUTNXLUlfR2N6YmQ3ZUxwWUktcC0zeW5tSE5uTkxaOXpLTXNzbUdFS3FyVnMwWGZ1WVM1Vm5sVy15WVpBTUxuQURPc3dVeEhIX2dvdWU2TG1GVXp0LWt5RlBESk5EbXpQYmVBZmExdDljaGMxaXQ1aw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Larry Kudlow: Red states will ‘jump for joy’ at this",
-    "sub_title": "",
-    "link": "https://www.foxbusiness.com/video/6409437059112",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Charles Payne says negative sentiment has taken 'complete control' of the market",
-    "sub_title": "",
-    "link": "https://www.foxbusiness.com/video/6409396742112",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Investors are anxious ahead of Fed’s interest-rate decision. Here's why.",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6b1977d3-5c00-4658-81e1-62913734aed0&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "TRADING DAY Tech rebound doesn't include Nvidia",
-    "sub_title": "",
-    "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-08/",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "AI concerns rattle investors ahead of Fed rate decision",
-    "sub_title": "",
-    "link": "https://www.foxbusiness.com/video/6409394347112",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Markets Waver As Fed Decision Looms",
-    "sub_title": "",
-    "link": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "SEC Pauses NYSE Bid to Kick Off Tiny Firms After Legal Fight",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Russell Wins Alternatives Mandate From Japan’s Tohoku University",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/russell-wins-alternatives-mandate-from-japan-s-tohoku-university",
-    "impact": "📰 일반",
-    "time": "12/09 07:40"
-  },
-  {
-    "category": "CN",
-    "tag": "🇨🇳 중화권증시",
-    "press": "글로벌이코노믹",
-    "title": "모건스탠리 “中 조세 강화, 홍콩 증시 투자심리 추가 역풍 우려”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd3J0TXdNRUNyLWY5WlhTUFlOWVZPX1NhQTk5NzA4UXIxVzQ2d2gyUnJXUEVYUG9sd3Rka05oNkpBQm4tVkpZbU4tUjlucExNZlhGMlJFenE3RnJuTTh3clRVM3NvSE9ENlpISklFUjVQSkVCbU1LcW1ZRWk4RnExYXRB?oc=5",
     "impact": "📰 일반",
     "time": "12/09 07:40"
   }
