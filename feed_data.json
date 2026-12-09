@@ -1,5 +1,125 @@
 [
   {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Amid Digital Wariness, Kodak Bets on Bringing Back Microfilm",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html",
+    "impact": "📰 일반",
+    "time": "12/10 01:21"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "The Fed's decision is just hours away. Here's what to know.",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e2656dcf-e596-41c0-b4d1-860f20fe82ae&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/10 01:21"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "UK Presses JCB on Report Diggers Shipped to Russia for War Use",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/uk-presses-jcb-on-report-diggers-shipped-to-russia-for-war-use",
+    "impact": "📰 일반",
+    "time": "12/10 01:21"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Stocks Climb in Toronto After ‘Dovish Hike’ From Bank of Canada",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/stocks-climb-in-toronto-after-dovish-hike-from-bank-of-canada",
+    "impact": "📰 일반",
+    "time": "12/10 01:21"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+    "sub_title": "",
+    "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/10 01:21"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "UBS Joins Morgan Stanley in Call for Review of FX Capital Rules",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/ubs-joins-morgan-stanley-in-call-for-review-of-fx-capital-rules",
+    "impact": "📰 일반",
+    "time": "12/10 01:21"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+    "sub_title": "",
+    "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/10 01:21"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Nvidia's Megaspeed problem is exactly what Wall Street dislikes most",
+    "sub_title": "",
+    "link": "https://finance.yahoo.com/technology/article/nvidia-now-has-espionage-thriller-levels-of-risk--which-is-exactly-what-wall-street-hates-most-110000227.html",
+    "impact": "📰 일반",
+    "time": "12/10 01:21"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Dow opens lower, S&P 500 and Nasdaq’s brief bounce at risk ahead of Fed decision",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3b14ed2-c200-41f7-81ac-468a181b2940&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/10 01:21"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Denmark’s Creative Bond Strategy Set to Save $490 Million a Year",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/denmark-s-creative-bond-strategy-set-to-save-490-million-a-year",
+    "impact": "📰 일반",
+    "time": "12/10 01:21"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Economic calendar: It’s the Fed’s big day. Stick around for regular updates.",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=221a79a2-e094-4546-9577-2e91f171a339&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/10 01:21"
+  },
+  {
+    "category": "EU",
+    "tag": "🇪🇺 증권가",
+    "press": "코스인코리아닷컴",
+    "title": "증권가, 2분기 K-뷰티 영업이익 51% 증가 전망…아마존 타고 유럽까지 영토 확장",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15cHBJdnhaRmMwelFFT2tsRXVfM0V1Ylp0X2FEdGtiZnVtZlczdk53YTFDTWNMOS1Ma0lrOW5hZG1VQkUtNzdVMkdUaXdkSGhiVEtUeHE2Mko5bGtoelA3dTVUQQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/10 01:21"
+  },
+  {
     "category": "KR",
     "tag": "🇰🇷 삼성전자",
     "press": "머니투데이",
@@ -2878,125 +2998,5 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-08/cogent-biosciences-falls-after-fda-asks-for-more-safety-controls",
     "impact": "🔥 주요속보",
     "time": "12/08 22:49"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Wall Street’s Fear of 2018-Style Meltdown Misses One Key Point",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-s-fear-of-2018-style-meltdown-misses-one-key-point",
-    "impact": "📰 일반",
-    "time": "12/08 22:49"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Morning Bid: Failure to launch",
-    "sub_title": "",
-    "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-08/",
-    "impact": "📰 일반",
-    "time": "12/08 22:49"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Junk Bond Investors Are Calling It a Year After Bruising Losses",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/junk-bond-investors-are-calling-it-a-year-after-bruising-losses",
-    "impact": "📰 일반",
-    "time": "12/08 22:49"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "India’s UPL Scraps Restructuring Deal, to Buy Investor’s Stakes",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/india-s-upl-scraps-restructuring-deal-to-buy-investor-s-stakes",
-    "impact": "📰 일반",
-    "time": "12/08 22:49"
-  },
-  {
-    "category": "EU",
-    "tag": "🇪🇺 유럽증시",
-    "press": "뉴스핌",
-    "title": "유럽증시, 주요 기업들 실적 발표 소화하며 혼조 마감… 월간 기준 1.2% 올라",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80LWhsZmpjb25SZ2hxUURiUHVzZ2NHblBrcFdCYTZxZU92dFdMWGlSVGJjdzFkRzBiZWNEN3BiOXNnMTlISi1nYWREZWt2X1l2RmpodEV4TVQxWFcw?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/08 22:49"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 경찰",
-    "press": "KBS 뉴스",
-    "title": "경찰, ‘NHN페이코 개인정보 유출’ 수사 착수",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fV2tmSDh5N2hVUGZ2R2hiR0lFQTBCTGZ4eXlKejh1QmwyUC1sX21mR3I5MDhiOW8wRHR4bXplWEkzbkRLdVZYUjFac1hqSUhzb3R2WVpUTk5Nb28?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 21:21"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "머니투데이",
-    "title": "코스피 5328.41 마감…비반도체 밀고 삼전닉스 '뒷심'",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sazFHZm0yV2lXVmNMUFBOTElJVzhvOXoxZ0UyMEV3dldPNFJ6RHpGNWt4NUt1bUJvVnZEZ0lmeGphSk1oUW5mblEwbFRlMlRzVjJzR1FOdUU3ZkJ1d2JIMGJ0aW5pNUMx0gFuQVVfeXFMT0hoQ0JybWN0QUlKcUVhSEJaNUkwLUxsTEZGck5hdEEwU0JkN2tUVlNQSWV3bFZhY3JRVXMyTWF6TFVIQnpHcWU4c2lXNVpmZ2Z3V2xQQ3c2S3lKZkx1RlhvSDZvLTJpaW5PaEtac0E?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 21:21"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "JTBC",
-    "title": "\"중국, 유럽 우회해 엔비디아 AI 칩 밀수…홍콩 거쳐 본토 유입\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ORUFBVlBVRi1Gbmo1ZDRCWkZhSkpHWm1maG9zRHIwZVo1ck5DbE0zOWRKR3Zrd2ktaWlJNzdEWm9vZUllMmVkOWdHYzRncGxrRmpqQQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 21:21"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "정책브리핑",
-    "title": "국내 유니콘 88% 투자 모태펀드…연기금 벤처투자 참여 늘린다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd0NMR1RzcWZIdG85c2ZoUzQwQWJuU05fY1RkZXhDclFtWW52LUtpa1BnZ2xYYXFINnQxanR3Wk9nOUV0bnRyMVd3U3U4VGVyWWVOMjVtNFRfRmJkaGMtN1h3eGhXV3ROVnlUUXM5VkgyY1liNF9YZG5JUzY5MkVnc1RwLWZ2QTA2VkE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 21:21"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "코스피, 장 초반 하락 딛고 2%대 상승…5300선 회복",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xUVUwZ1pKbkhZRlhPZlpTWGNQX0xQdWl6a3dLTUFYTG5PU25YVzVmbTFnWXNMZGVHVk56TEViaWFWSldMMmwxZVFXRDNKU0RlX2JQOGtZaUF6Zw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 21:21"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "KDI \"AI 인프라 중심 경기 확장 국면이지만…소비 개선세 약화\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHTi01V01iWWtnTThCRDd6NGZPTFJ0aHdiOEVyb3BBRmZoY3hYRW0wRDA0YmlhS25TQjlfd0taT2FhbzdaOEpySmhZRE1SM21Pa2NMRGthZlBublhGcXNyRUNubkdvcTN5SnMwSmk3bmo?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 21:21"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 밸류업",
-    "press": "마켓인",
-    "title": "밸류업 공시기업 800곳 넘어…전체 시총 82.5% 차지",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOTVNoVExVM1dUYkloVXlwZEROLUlkeXFucTRfZ1hUUHRQRDBKd2FlOHlGZTJDMjNhOHU3YlJVQWY3RGpKZ0ZrWC1sMDNITHByQzV3bFRsWnUxQ3hXRnYxdGxISkQ1NXlKUV8ya09NMkt6dlk?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 21:21"
   }
 ]
