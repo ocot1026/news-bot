@@ -1,5 +1,175 @@
 [
   {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "국방 기술 스타트업, 군용 부품 재설계를 위해 육군과 거래",
+    "sub_title": "Defense Tech Start-Up Strikes Deal With Army to Re-Engineer Military Parts",
+    "link": "https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html",
+    "impact": "📰 일반",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "신임 CEO 경고에 룰루레몬 주가 하락, 턴어라운드 장기화 우려",
+    "sub_title": "Lululemon shares tumble as new CEO's warning stokes worries about lengthy turnaround",
+    "link": "https://www.reuters.com/business/retail-consumer/lululemon-shares-tumble-new-ceos-warning-stokes-worries-about-lengthy-turnaround-2026-12-09/",
+    "impact": "🔥 주요속보",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "AI 채찍질 너머를 바라보는 투자자를 위한 세 가지 포트폴리오 플레이",
+    "sub_title": "Three portfolio plays for investors looking beyond the AI whiplash",
+    "link": "https://www.reuters.com/world/asia-pacific/three-portfolio-plays-investors-looking-beyond-ai-whiplash-2026-12-09/",
+    "impact": "📰 일반",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Nvidia의 지연된 10-Q가 오늘 마감됩니다. 여기에 위험이 있습니다.",
+    "sub_title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5b9b06c2-2f3a-4fb9-a956-4842a35bb9be&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Big Tech는 닷컴 시대 경고를 깜박입니다 : BofA",
+    "sub_title": "Big Tech is flashing a dot-com-era warning: BofA",
+    "link": "https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html",
+    "impact": "📰 일반",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "브라질의 Cosan, Rumo 지분 10%를 COFCO에 5억 9,800만 달러에 매각",
+    "sub_title": "Brazil’s Cosan to Sell 10% Rumo Stake to COFCO for $598 Million",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/brazil-s-cosan-to-sell-10-rumo-stake-to-cofco-for-598-million",
+    "impact": "📰 일반",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "아침 입찰: 나사를 조입니다.",
+    "sub_title": "Morning Bid: Screws tighten",
+    "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-09/",
+    "impact": "📰 일반",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "멜로즈의 인수 관심이 급증하면서 FTSE 100은 사상 최고치에 근접했습니다.",
+    "sub_title": "FTSE 100 nears record high as Melrose surges on takeover interest",
+    "link": "https://www.reuters.com/legal/transactional/ftse-100-nears-record-high-melrose-surges-takeover-interest-2026-12-09/",
+    "impact": "🔥 주요속보",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "이 성공적인 인덱스는 또 다른 실행이 예정되어 있습니다",
+    "sub_title": "This Successful Index Is Due for Another Run",
+    "link": "https://www.wsj.com/finance/stocks/this-successful-index-is-due-for-another-run-1bdecd87?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "L&G, 직원 300명 이상 해고할 것 확정",
+    "sub_title": "L&G confirms it will lose more than 300 staff",
+    "link": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "기업의 저항은 블록체인 기반 주식 거래에 대한 SEC의 비전을 테스트합니다.",
+    "sub_title": "Corporate resistance tests SEC's vision for blockchain-based stock trading",
+    "link": "https://www.reuters.com/legal/government/corporate-resistance-tests-secs-vision-blockchain-based-stock-trading-2026-12-09/",
+    "impact": "📰 일반",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "연준의 다음 움직임",
+    "sub_title": "The Fed's Next Move",
+    "link": "https://www.reuters.com/podcasts/reuters-morning-bid/feds-next-move-2026-12-09/",
+    "impact": "📰 일반",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "트럼프 미디어는 성장 추진에서 뉴스 매체, 소매 중개업, AI 에이전트를 목표로 삼고 있다고 CEO는 말합니다.",
+    "sub_title": "Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says",
+    "link": "https://www.reuters.com/business/media-telecom/trump-media-targets-news-outlets-retail-brokerages-ai-agents-growth-push-ceo-2026-12-09/",
+    "impact": "📰 일반",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "암호화에 대한 괴물 내부",
+    "sub_title": "Inside the Freakout Over Encryption",
+    "link": "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html",
+    "impact": "📰 일반",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "미국 주식 선물은 회복 후 소폭 하락했습니다. 초점을 맞춘 Fed",
+    "sub_title": "US stock futures edge down after recovery; Fed in focus",
+    "link": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/",
+    "impact": "📰 일반",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "가나 경제는 3분기에 전년 동기 대비 6.9% 성장했습니다.",
+    "sub_title": "Ghana’s Economy Expands 6.9% in Third Quarter from Year Ago",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/ghana-s-economy-expands-6-9-in-third-quarter-from-year-ago",
+    "impact": "📰 일반",
+    "time": "12/09 21:37"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "프랭클린의 존슨은 엔비디아 스캔들이 '여성에 대한 걱정'을 만든다고 말했습니다",
+    "sub_title": "Franklin’s Johnson Says Nvidia Scandal Creates ‘Worry for Women’",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/franklin-s-johnson-says-nvidia-shows-ceos-must-follow-hr-rules",
+    "impact": "📰 일반",
+    "time": "12/09 21:37"
+  },
+  {
     "category": "KR",
     "tag": "🇰🇷 삼성전자",
     "press": "연합뉴스",
@@ -2828,175 +2998,5 @@
     "link": "https://www.reuters.com/legal/government/five-us-state-leaders-want-delay-anthropics-index-entry-citing-spacex-volatility-2026-12-08/",
     "impact": "📰 일반",
     "time": "12/08 20:13"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Bitcoin’s $1.6 trillion rout left Strategy deep underwater: Chart of the Day",
-    "sub_title": "",
-    "link": "https://finance.yahoo.com/markets/crypto/article/strategy-is-more-than-20-billion-underwater-on-bitcoin-chart-of-the-day-110000013.html",
-    "impact": "📰 일반",
-    "time": "12/08 20:13"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Marcus Lemonis warns Kathy Hochul's tax plan will drive away $2M earners",
-    "sub_title": "",
-    "link": "https://www.foxbusiness.com/video/6409390236112",
-    "impact": "📰 일반",
-    "time": "12/08 20:13"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "FTSE 100 flat as banks, miners offset consumer staples ahead of Fed decision",
-    "sub_title": "",
-    "link": "https://www.reuters.com/world/uk/ftse-100-flat-banks-miners-offset-consumer-staples-ahead-fed-decision-2026-12-08/",
-    "impact": "📰 일반",
-    "time": "12/08 20:13"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Wall St futures edge up as AI firms recover; Fed in focus",
-    "sub_title": "",
-    "link": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
-    "impact": "📰 일반",
-    "time": "12/08 20:13"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "The Secret Money Behind Trump’s D.C. Makeover",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
-    "impact": "📰 일반",
-    "time": "12/08 20:13"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Will Warsh Backstop the Market?",
-    "sub_title": "",
-    "link": "https://www.wsj.com/finance/investing/will-warsh-backstop-the-market-5befacec?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/08 20:13"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Buffett’s Investments Traced the Rise and Fall of American Brands",
-    "sub_title": "",
-    "link": "https://www.wsj.com/finance/investing/buffetts-investments-traced-the-rise-and-fall-of-american-brands-7298713d?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/08 20:13"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Kid’s Meals Get an Adult Twist: Burgers, Fries and a Side of Merch",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html",
-    "impact": "📰 일반",
-    "time": "12/08 20:13"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Why China’s Electric Cars Are So Popular in Europe",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html",
-    "impact": "📰 일반",
-    "time": "12/08 20:13"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "RBI Said to Reduce Offshore Currency Defense After Rupee Rally",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/rbi-said-to-reduce-offshore-currency-defense-after-rupee-rally",
-    "impact": "📰 일반",
-    "time": "12/08 20:13"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한겨레",
-    "title": "NHN페이코 606만명 정보 유출…주소·계좌번호·연락처 포함",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XRjJyR21qRmtkRkVoM1B0ZllFRXNNWnB4ZC1vR2NSWGxuSXZXc18zNWJUSFRxUXllMEhweWhBX2QxTXdQb0ZXSEl0STEwMkVwbm5EMXFjNUlObUl3YlpXcDdWTFFsMXM?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 19:04"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국무역협회-KITA.NET",
-    "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVUYxOXVabno4Ukh3N0JoemxmcXdjZ2NrOE9xMVFTNDU0aVgzS195U3pGdDJRYVJOWDAzaU03OEdLUGozZWwxUDlsYloxd09iODJXdG02a3h3a1BaSmJQTXlELWxyMFdncEl3UGdKQlJ3aU1tQ3pNRFdpVzB5dzRmRUg5Qm1KNmtlU0l5ci1mVEJSdEtZbjJYbTItU0FDZlBKVURIb1lyaTZqU0pCQTlzMjNHZWVNZjJrbWlKLWJCeF9FWlZkc1NFQzFrS1RCQ3k2ZTRxSHNR?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 19:04"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "JTBC",
-    "title": "[속보] 이 대통령 ‘조작기소 특검’ 특검보 7명 임명안 재가",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RTENXd1ZJMFE2VnlFRDNqM3lYNkFDUnN0MW1UUnNWT2JMSG56RjNtbGV3ZGRKMXI0RTNQVVRuYVpOdDBPSWtBLWszRWxaUHhncHRldQ?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/08 19:04"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "조선일보",
-    "title": "2040년 광역철도 3000㎞로 확충... \"권역별 1시간내 이동 생활권 만든다\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRFRUX0R5cTlNOTltMk1tdGVYS3c3R3RzNzlXSFBWbmExeWJ4OXRPS2ZybkRoUWZUR2JZTTBTM0Q5Skx5QXcwRlRBOTVBLTZtY0ZGTVUzdXVKa29kT1ZKc3BNUHl5dVR2RGRDaTctNkl2Y0IzdjdMdkpIQlQ5NGpCOElPRjhKdndJeGMydmdIeG43TTVoZDUw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 19:04"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zd2pqU1p3YkZRQ01uN3BOWko1anNmSEFoRnJJWDZVbkNkcmtZTGVJSm1HaHBlRUlqaVY4dTRoR2hfTUpFUkpYMW1JZ0xveF9kY0ZpRUJFVHpOZGhUQ0JBWGUzV29LaURHbzBGbVZ4c0o?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 19:04"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국무역협회-KITA.NET",
-    "title": "정부, 대미투자 1호에 76억달러 추가 송금 검토…총 100억달러",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaGx3VTdNbWFaRUJUblBHMkZCQnBhOW5URThZUmJuSmhSaG1uVExGZHh6UEhRaVJJd3lZNk5iSHBZc3p1ZjUzOTJBR20tQmF1RGV1VjZkWjJOd0IwdW5KYS05c1VfaUpBd3ZZbjY5SG4tR3lWNEZ0MWh6dnA5cHVFd2hOaDB3YzFUM0FsZVRkRjhmT1Q3X0RqZ1hFcjc0S1JVT3J5ZncwZUFJNjZYSkVVaGdvNHZnM3pERy0tdU1Ea0JLY2ltUVJNN212T2pxUTJ6N3Z2Sktn?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 19:04"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국무역협회-KITA.NET",
-    "title": "수출 100% 늘었는데 소비는 뒷걸음…KDI \"부문별 경기 격차 지속\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSERVUW54eWs4NkJRakg4UDRJZldieDRhWGNqV0xzUVUzakZNNnQ5OWMzUjl5WTB0NkFPb2hlVmVYc1ZPN3pSRmJzeHRoUGYwQUU1ZUxiRG0tTERtZkhfdHFyY0pGTm9TMTRRQlRxbWlNODBjelVLLU9KQlVNUmFlUEVyRTFOTFo3TUJVVkI1RUk4VGhPc3VLWTFoUWNad0IzaFVLOHE3VGVfNGtiMDU1b3FsUVQ1dWIwcXdKZjJ2OUduN3B6SE1lckhzQ2FlbTFCZGNqTjdn?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 19:04"
   }
 ]
