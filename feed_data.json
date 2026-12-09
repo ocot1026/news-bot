@@ -2,6 +2,186 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "MBC 뉴스",
+    "title": "[속보] 미국 연준, 기준금리 4.00~4.25%로 0.25%p 인상‥내년 두 차례 추가 인상 시사",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWDdwcGpHQ0lMWmhyWnc0S0VPQVctZkJVendrMk02Qkk5RFBUUjJuZXNnZFZrQW5FZzRBbkphbUpHYkZrTnNuSnVrLTFPd3dveXQxMUF6WmVReFdPbnVHa014clJoMkRveWNSS2ltM0prVnpu0gF0QVVfeXFMUHl1TEZVWUxuTWRkMFl3ajVaTWpXUDdrVlVpR0wtaGdtY0hNbC10MUVDakxFUXlZaGYwdFRVV2lUbmhwanBMakRkQURHeExCUlEyWmljUDJndFpUVkhJUElMZnRoSHJVWjlIamhoU3BBRW9ZMUw?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "미 국무 “엔비디아 반도체 중국 밀반출, 철저히 조사”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82NUpDZmsyMWxFczl4UzEzdWRsQVlkZG1FYkJNX3VfamRIek1wNFVTWGtvcEozSnpzU3lXdFduY3hJUHRfaGIzcVRNQXd2Q0FwalBESUNFUXh2eGc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 마이크론",
+    "press": "머니투데이",
+    "title": "마이크론, 오늘 밤부터 자사주 매입 가능…\"2년간 주가 80%↑\" 전망도",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlNFM1SHpfaUdsVldhTTU5MWdsQXJER25zWVZlNHNIQXpkOW5nVVhLUC0xQzJCTjAzSXBkMTgteUJmUUpMM3dWWV8xbmg2SEpqekNVRTNfNDI0WFJtZXNJQmJjNEYtWnl20gFuQVVfeXFMUGN3ZnliZmtqN1BkM1FUeEN2Z0l0NDJEWXl2dUgxUTBHNGY3SXVMMHgtc05XQXhrNFIxZjU3SEM1dWdrODZucE5mS1E1aUhNUW1udUtXeTY1NjdOeWVsQlNBWU52VGltZTZPMjJwRnc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "\"책 내용 요약해서 갤럭시Z로 보내줘\"…'삼성 AI 안경' 써보니",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CRFU4OWFtR1BTMVNvMmNVNG9ZaGlSOFY2a1NkYUVSYVpBU29MZ2wwckliUmtvZ0NxTWFORGhVLS05a2VvRzgxUHpHRVRoeElsUzBTZV9wWHZsQQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "트럼프의 점보 인하에도 연준은 금리를 인상했다.",
+    "sub_title": "Fed hikes rates despite Trump's push for jumbo cut",
+    "link": "https://finance.yahoo.com/economy/policy/article/fed-raises-interest-rates-by-quarter-percentage-point-projects-at-least-two-more-hikes-next-year-190824162.html",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "VHS 시대 법률은 인터넷 개인 정보 보호를 보호할 수 있음, 대법원 판결",
+    "sub_title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
+    "link": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "마지막 시간에 주식이 최저치로 떨어졌고, 연준이 금리를 인상한 후 국채 수익률이 하락했습니다.",
+    "sub_title": "Stocks off lows in final hour, Treasury yields fall after Fed hikes rates — live",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c20c4e45-393b-4170-8e87-1d13535cfd9d&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "연준은 만장일치로 금리를 4분의 1포인트 인상하며 트럼프를 무시했다.",
+    "sub_title": "Federal Reserve raises rates a quarter point in unanimous vote, defying Trump",
+    "link": "https://www.foxbusiness.com/video/6409479649112",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "실시간 시청: 연준이 금리를 인상한 후 Warsh가 연설하고 앞으로 두 번의 인상을 더 계획합니다.",
+    "sub_title": "Watch live: Warsh speaks after Fed lifts rates, pencils two more hikes to come",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9a357e61-db1c-45bf-bf85-47e8e81ec3cd&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "시청: Kevin Warsh가 연준의 금리 인상 결정에 대해 설명합니다.",
+    "sub_title": "Watch: Kevin Warsh explains Fed’s decision to increase interest rates",
+    "link": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "연준, 인플레이션 우려 속에 기준금리 인상",
+    "sub_title": "Federal Reserve raises key interest rate amid inflation concerns",
+    "link": "https://foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "연준은 금리를 1/4포인트 인상하고 내년에 두 번 더 인상할 예정입니다.",
+    "sub_title": "Fed lifts interest rates by quarter point, sees two more hikes next year — live",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fc67df3b-70d9-4ae4-86e7-b3f134951193&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "트럼프는 금리 인하를 원한다. 그들이 더 높은 순위를 차지하게 된 이유는 다음과 같습니다.",
+    "sub_title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
+    "link": "https://www.nytimes.com/2026/12/09/business/economy/trump-wants-lower-interest-rates-heres-whats-driving-them-higher.html",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "BMO, 한국과 브라질에서 EM 통화 거래 확대 모색",
+    "sub_title": "BMO Seeks to Grow EM Currency Trading With Push in Brazil, Korea",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/bmo-seeks-to-grow-em-currency-trading-with-push-in-brazil-korea",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "러시아, 남부 도시 타간로그 공격으로 8명 사망했다고 발표",
+    "sub_title": "Russia Says Eight Dead in Attack on Southern City of Taganrog",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/russia-says-eight-dead-in-attack-on-southern-city-of-taganrog",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 중화권증시",
+    "press": "비즈니스포스트",
+    "title": "[이주의 ETF] 한화자산운용 ‘PLUS 심천차이넥스트’ 22%대 올라 수익률 1위, 중국증시 상품 상위권 휩쓸어",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkZGExajhBc25hdkVwX1BFY2ZVQUpUNzUwYmJMUzhrWEVDR0k2cG1FUUU5aU5KR0g2MWZhUGk3MC1yOVJqQ0taS1R0V0FVZm8tQ0lTTHZwN2NVZzdJQ2Nwc1p5dFFUVGhmeEE4WkI1N3FWNGM?oc=5",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 아시아증시",
+    "press": "이투데이",
+    "title": "아시아증시, 美ㆍ中 정상회담 기대감 속 일제히 상승",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9helRZcHpMWWQ1c0FLTzJxLTFpNno3RFQ5Y19mX05jcVMyRThFNWdob1dDMXBRTG1aekhzTTNvTzBXRVBzX1hDSmREdEEwTmltUlRpUw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "EU",
+    "tag": "🇪🇺 유럽증시",
+    "press": "인포스탁데일리",
+    "title": "[1113마감체크] 코스피 지수, 외국인 매도 속 하락…코스닥은 강보합 마감",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qM3RkeGcwYzF0OTVBdDE0MnAxS05vZ3hIR1JKbUctVmhXUW9keDJLMXRxMmRyNDFaNmsyMjJaRGZNY29Na29scUFVdmRGc0dTWkdXU05mcExwbGlsT0hTZjk5Z0g1OExqZGJKNTFUQmY4Ulotb1E?oc=5",
+    "impact": "📰 일반",
+    "time": "12/10 05:18"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "KBS 뉴스",
     "title": "미국 국방수권법안에 반도체 3법…삼성·SK 기존 중국공장 예외",
     "sub_title": "",
@@ -2818,185 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR21rMFU4SS1TNjlDYmx1cW1qVkRGcW1IcnQzSkVnU0EzYi16RHh6OFpDVEcyNHg5bHNUeFF6b01hX2tOLWQ2dlRESndXbnBucFk2OHlob3R3SHBGbGwyWk9kd25KZlNTbFMxYXhRNTQ4RlVGNDJyZG9hUy1zS1NucWIzTQ?oc=5",
     "impact": "🔥 주요속보",
     "time": "12/09 02:22"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "조선일보",
-    "title": "어, 자주포는 어디 갔지?... 드론·우주 무기가 뜬다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTzRhVGl6V04xcmFpWHZfZVRJOHNyM3R3Rm9uSEpSdllfS1VHMEhOaFpBWDNHV0lBMkNmZV83OHJoeno5OU5GQzJCcnAzSnlXRTZLT1M5UUVzSHBISFNEVmstRTFpQVd5VnZXS0ZZZHNtRC1SX0VJYVVkUnJXTUh1c0FEbmhpQ1dmbVVpdDRjRQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 02:22"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
-    "impact": "📰 일반",
-    "time": "12/09 02:22"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "World on borrowed time with AI safety, Microsoft warns",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/09 02:22"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/09 02:22"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "U.S. Accuses Megaspeed of Illegally Diverting Technology to China",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-    "impact": "📰 일반",
-    "time": "12/09 02:22"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Chevron CEO says new permitting law will make it easier to build infrastructure, upgrade power grid",
-    "sub_title": "",
-    "link": "https://www.foxbusiness.com/video/6409428690112",
-    "impact": "🔥 주요속보",
-    "time": "12/09 02:22"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Polygon’s UK Units Enter Insolvency After Split From Core Group",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/polygon-s-uk-units-enter-insolvency-after-split-from-core-group",
-    "impact": "📰 일반",
-    "time": "12/09 02:22"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "JPMorgan Shares Quickly Fall to Session Low, Leading Banks Down",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-shares-quickly-fall-to-session-low-leading-banks-lower",
-    "impact": "📰 일반",
-    "time": "12/09 02:22"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/sec-proposes-tweaks-for-brokers-to-custody-more-cryptoassets",
-    "impact": "📰 일반",
-    "time": "12/09 02:22"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Debt Ceiling Seen Jolting US Funding Markets in Coming Year",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/debt-ceiling-seen-jolting-us-funding-markets-in-coming-year",
-    "impact": "📰 일반",
-    "time": "12/09 02:22"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Insider Trader Pleads Guilty After €20 Million Haul on GE Deal",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/insider-trader-pleads-guilty-after-20-million-haul-on-ge-deal",
-    "impact": "📰 일반",
-    "time": "12/09 02:22"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 India",
-    "press": "Finviz Market",
-    "title": "India, US Seek to Wrap Up Trade Talks in Days, Diplomat Says",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/india-us-seek-to-wrap-up-trade-talks-in-days-diplomat-says",
-    "impact": "📰 일반",
-    "time": "12/09 02:22"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 닛케이",
-    "press": "연합인포맥스",
-    "title": "[도쿄증시-마감] 닛케이, 앤트로픽발 기술주 매도에 4월 이후 종가 최저치",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoTE5tSXVvMWstRGhWNnJ0UGRxZFQ5VTE0MURPSG5HTldVZWtTa3ViWVF3bXlDV3dBdGlaYUUwejBKZFJaUU0wYmRDSElHc1p0Wnc0QTU4RWV5Vk1NeUpkb0hydHl2T24wcmNvQXkwcGY?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 02:22"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "머니투데이",
-    "title": "수도권 출퇴근 시간 7분 줄인다… 김포 2호선·남양주 6호선 연장 추진",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNTk8zczhKMTFucDRaSzRDYmcyV2QwOU9HYU1aMHg3dFZEUTlRTXdqUmw5ekwxckNubkdIRFFvcGswSXBSSXF1eW5mTjA4YkEybC1DajFtMVRvcHhQSTFka1Ezb293QWdTQnfSAW9BVV95cUxOZFNuMWM1MGpkNFN3WnBJUjBWZURJV1VnLTZFVkQ4d0xDa3JFRHdtRzdZTU5ORkVKQ0pUdzg3a013R29DMDIzNEN0NE5NQllUVUd1YWdCSHhsUGhnZGQ3TEJGOS0yQ0laM3dWQVNjVjQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 01:03"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "머니투데이",
-    "title": "엔비디아 법률고문 \"멜라녹스 인수 승인 위해 중국과 비공개 합의\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0THBGQk1HeVdPUEp1aVQwQmtSbG4xZ0NmSXNEOW5wMHQ3OU1fSU1QVHJTa05hVWtXUGM5LWZWQVNnQWdjT0NOQmJFWDJfREdGNlFLTkNMQmZHMHNtY1JRLTRhcGVhcWJQ0gFuQVVfeXFMUDVTYzB6Nm80R3BMWDZKZ3BFTEd3SkZXVXhoWm9aenlNOUZLX3NFNDcwYUZmTWRaekZoU3hmMWtqbnpHcHpXQVlmc295cmRZTi1LZHJwSXUxaW1zbUNPQWZTQldDQ2E4VlFIY0tSbnc?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/09 01:03"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "YTN",
-    "title": "미 10월 무역적자 15%↑, 19개월 만에 최대...AI 부품 수입 급증",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NQnhhOTV4OUt6LWpka2JTeHhIRG1vaGhueDlqc2NadU5aMmNlZ015bkw1RjVLOWhGN2pacFNZbWRNYnltRVNPN2paQ3BORUhXQW1DVlhJQi1zWW04eENGcl9BVzF5U1JBMTNxMlJRT2VDT2lOUnc?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 01:03"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "'44만전자·270만닉스' 간다더니…새 보고서에 개미들 '술렁' [분석+]",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XdDdQQmU3V0VYV3RJYkt0TDJBd2E1TkxJc3ExSlFYZHEzVDluMTZLWnBtbHQ2NEV6SDItbXdGTjduT3RpVkh2REhaZjI3cGtJVjRuTVczVllnQQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 01:03"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 뉴욕증시",
-    "press": "연합인포맥스",
-    "title": "뉴욕증시, 저가매수세에 상승 출발",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TUmZpRUJaMElWLXZjOUxJanVmT0p6VXNPb0x4ZElfRFVxblpFYS1YeXU2My1ocTFXNGxMU0xpRGhxblFYU0RXUW9MVk5pSVJlRzFtb3BZY21DdGJJLWZ1NEpZQ3JoeW8xX25KSnd4VmY?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 01:03"
   }
 ]
