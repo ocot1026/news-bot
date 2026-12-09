@@ -1,5 +1,135 @@
 [
   {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "European shares open higher on strength in defence, banks; Fed in focus",
+    "sub_title": "",
+    "link": "https://www.reuters.com/markets/europe/european-shares-open-higher-strength-defence-banks-fed-focus-2026-12-09/",
+    "impact": "📰 일반",
+    "time": "12/09 18:01"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Volkswagen shares gain after group flags $3.8 billion job cut costs",
+    "sub_title": "",
+    "link": "https://www.reuters.com/markets/stocks/volkswagen-shares-gain-after-group-flags-38-billion-job-cut-costs-2026-12-09/",
+    "impact": "📰 일반",
+    "time": "12/09 18:01"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+    "sub_title": "",
+    "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/09 18:01"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Fed Hawkishness Is Peaking and Looks Priced In",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/fed-hawkishness-is-peaking-and-looks-priced-in-taking-stock",
+    "impact": "📰 일반",
+    "time": "12/09 18:01"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Indian sector diversity carries value in AI age, Macquarie says; sets Nifty target at 29,000",
+    "sub_title": "",
+    "link": "https://www.reuters.com/world/india/indian-sector-diversity-carries-value-ai-age-macquarie-says-sets-nifty-target-2026-12-09/",
+    "impact": "📰 일반",
+    "time": "12/09 18:01"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 Swiggy",
+    "press": "Finviz Market",
+    "title": "Swiggy, Eternal Shares Soar on Signs Quick-Commerce Fight Ebbing",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/swiggy-eternal-shares-quick-commerce-fight",
+    "impact": "🔥 주요속보",
+    "time": "12/09 18:01"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "ICICI Prudential, SBI Funds Said to Buy Into Adani Power Sale",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/icici-prudential-sbi-funds-said-to-buy-into-adani-power-sale-gqg-partners",
+    "impact": "📰 일반",
+    "time": "12/09 18:01"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Australia Pension ART Flags Recession Risk as Rate Hikes Bite",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/australia-retirement-trust-pension-art-recession-risk-rba-rate-hikes-inflation-andrew-fisher",
+    "impact": "📰 일반",
+    "time": "12/09 18:01"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Houthis Strike Saudi Prince Alwaleed’s Iconic Tower, Injuring 13",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13",
+    "impact": "📰 일반",
+    "time": "12/09 18:01"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Aussie-Kiwi Dollar Has Peaked on Rate Split, Strategists Say",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/aussie-kiwi-dollar-has-peaked-on-rate-split-strategists-say",
+    "impact": "📰 일반",
+    "time": "12/09 18:01"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "US Bonds Gain as Traders Eye AI Trade Risks Before Fed Decision",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/treasuries-gain-across-the-curve-as-traders-eye-ai-trade-risks",
+    "impact": "📰 일반",
+    "time": "12/09 18:01"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "뉴시스",
+    "title": "日증시 일제히 하락…반도체주 약세에 닛케이 1.1%↓",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzMlVTMERmdWYwcVQ3eXdDMHFVYzJVanJMclR1M19jZEhBdDQzS3cwTW8tc2cxN1lVaUZiQ0FZbk9EWFFvUWRXSEdja1FrNm5hbTA3OENYXzA5bE05VkQ5M1Iwb3VWZ1JyaXR5eXc3Q2JhSkl6UkZXaNIBeEFVX3lxTFBzMlVTMERmdWYwcVQ3eXdDMHFVYzJVanJMclR1M19jZEhBdDQzS3cwTW8tc2cxN1lVaUZiQ0FZbk9EWFFvUWRXSEdja1FrNm5hbTA3OENYXzA5bE05VkQ5M1Iwb3VWZ1JyaXR5eXc3Q2JhSkl6UkZXaA?oc=5",
+    "impact": "📰 일반",
+    "time": "12/09 18:01"
+  },
+  {
+    "category": "EU",
+    "tag": "🇪🇺 유럽증시",
+    "press": "뉴스핌",
+    "title": "[글로벌 특징주] 美 기술주 흔들리자 웃는 유럽 증시…'빅테크 부재'가 방패로",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHTXUxLXo0azhpMEFleEZ5QS1zTnFxeUpYM3FNZFY0YUJOUjZvcjFrakZqN0lNSVdmZlBLdzJFdUlacFNHY2RsbTN5SVlwR3lMMlFzVHN1Zjl4ZEdF?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/09 18:01"
+  },
+  {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "한겨레",
@@ -2867,136 +2997,6 @@
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yb1AxTWF5clNOZ1NONTJFSG5pVFZUVW9KMUpMUGZ6bGRGZFN6Nk1GMF9ZTTJ2dEU3ZTFvZXMzUG4ydEU2VGF5RlUyN2xFSVhQeE5fVFdoOWhOSUxtSHJxWjZ1NEwzTEpTNHRNSVBseERzelcy0gF0QVVfeXFMTkdVRlBkY2pNNVhCMlFvczh0ck5ZVFJUQm9Cd2JoZXpMZnhkMllPZTZVVFk4ZGhLSWtfYURTT3RyQmFZUENDdFFIa1BXOTA2MVFJQks4ZkVsMXRIOXRmZmNNNVJmRXlIV250VERfaEpudThfSHg?oc=5",
     "impact": "🔥 주요속보",
-    "time": "12/08 14:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KB Think",
-    "title": "재정 넘어 연기금까지…李대통령, 성장자본 공급망 새 판 짠다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1d1B5cW85V29OWFFjQU41NXJrel9RV0pzSEM1eklIdkNnaEZSbU5HOXVWTzM5MEJlZUx4OWxNWnpvdEVLZHlKMy1EaVFwSzZyTkNQT1dyeFpUeDU5LTk4Y2s5RWpEZUwwTUhVMmJDV1pvQQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 14:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "머니투데이",
-    "title": "\"메모리 가격 정점 임박\" 美반도체주 '뚝'…삼전닉스 평가는 달랐다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GbnpNR3Rpa2kyNU9qM2t6T3BYX3J1ekpuWk9LWGd2MmVDbUpnZ19uV0dzMks5Q0FsWEY0UGZ5LVNFNzZVcGI3Q0diazdhbTdEVTlYWUE1c0tOTFloWVB5X2NlakpGQUpf0gFuQVVfeXFMTl9hX1VhcjkxNDFPT3BQdHJ5MkxjcWVlT3ZIR3R0ak9WNlRiY0VKVU5LOUI3cUsxWnVyY3E4ZV9GWkNhZGRTcTZTYlp1YTlDVFRxN0tOU2pRWXd5OHB1OUhlSDJzamY0T3lMTU5kUkE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 14:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국무역협회-KITA.NET",
-    "title": "\"뿌리기업 39% 최근 3년간 영업익 감소…원재료비 최대 부담\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQjczbUthR0RWdnc3M0tyWWNIdTJtRldFNGtaRk9VNDFnNjhRZDJQV1gwcm5FTXN4VTFta29hTzRoVHcyUndUemZfaGN4YkFkb2t6TzNvNVA0OFA4a0NKRTI2aVZpVldPa1RNVW9SajJWNS16TzhVQzFOY1Y1M1V2ck9HVTNrQjBwYkpQRV96X1pYWTJ1S0FILTRVSUpHeHRBd0FJSFYzRFNVS2gtc0h1dVFKRUgwTENiMnZ0WXdnUGEzTDJyNXM0REFzaWxnb0JRY3lnSzVB?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 14:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 엔비디아",
-    "press": "매일경제",
-    "title": "엔비디아 급락에 삼전닉스도 ‘휘청’…코스피 장중 5100선 후퇴",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XZHJweEgxV2NHMVhvdjR0VVB5MlRIR3dfV2V4TlktRzREY2hDaTZuSjNMQTh6d29FcjlUTVpkVzE2M01rT3diQUo4bTRFMFFrV1E?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/08 14:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "조선일보",
-    "title": "반도체가 끌어내린 환율, 다섯 달 새 240원 하락… 수출 기업은 엔저까지 이중 부담",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWjBsMmNkNlRrNEJIRUc4TWhmdzZMdjljQ3RrejFVNzJMM19aRzJRSGpzMEs0Q1dNS3RobG9MNS1taVJlbjJIWFYxaUluVzAyRGhESUlncXdsbzhEd2QtWGc4NjJtbDlFSjlwNmNTeE13TzBLa0hLdU1KTlIybm4zLTVCbHBaOV8xWHBj?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 14:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "[단독] 드론·무인차·함정까지…K방산, 육해공 무인전쟁 '참전'",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JZW9PSnlVSDNOanBiM0pXMkZRU2k1YzE3YVkzc2t3WHZISE9obEx2X29Iei10WlJjRFpOR0lLeE8yN08zSEJWb0ZaY2lHMXZTWVA0cDR1R21wZw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 14:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 한수원",
-    "press": "데일리대구경북뉴스",
-    "title": "한수원, CEO 주관 겨울철 전력수급 대비 원전 안전 점검 시행",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBucDhjQ2p0ZktseVBfWnNRU1MxLUdFLUhvcUZJZU80ZGFrZC0zQ25MbURFOWs2WFBBcUNzOXdGTzNOazNVT0RaSlY0dk1FME1fcGs2X01zOTRqTldXbkxwNTVfVFFzQQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/08 14:57"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "오전 입찰: '트럼프 정점' 이후 연준",
-    "sub_title": "Morning Bid: The Fed after 'peak Trump'",
-    "link": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-08/",
-    "impact": "📰 일반",
-    "time": "12/08 14:57"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "파키스탄이 핵심 산업을 보호하겠다는 약속을 이행할 수 있을까요?",
-    "sub_title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
-    "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
-    "impact": "📰 일반",
-    "time": "12/08 14:57"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "일본 경제를 건설한 여성들은 이제 생계를 유지하기 위해 고군분투하고 있습니다.",
-    "sub_title": "The Women Who Built Japan’s Economy Now Struggle to Get By",
-    "link": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
-    "impact": "📰 일반",
-    "time": "12/08 14:57"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "AI 수요가 수출을 촉진함에 따라 중국의 무역 흑자가 1조 1600억 달러를 기록했습니다.",
-    "sub_title": "China's trade surplus hits record $1.16 trillion as AI demand powers exports",
-    "link": "https://www.reuters.com/world/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-2026-12-08/",
-    "impact": "📰 일반",
-    "time": "12/08 14:57"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "대만 레버리지 ETF, 소매 수요 급증, 변동 촉진",
-    "sub_title": "Taiwan Leveraged ETFs Surge on Retail Demand, Fueling Swings",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-leveraged-etfs-surge-on-retail-demand-fueling-swings",
-    "impact": "🔥 주요속보",
-    "time": "12/08 14:57"
-  },
-  {
-    "category": "EU",
-    "tag": "🇪🇺 유럽증시",
-    "press": "이투데이",
-    "title": "루이비통ㆍ에르메스마저⋯中소비 한파에 유럽 명품 위기",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ET0hCR2d5NDMwbUVCcnpOTjNlNndVQ1BldTdiUzJoWlFRMU5iNHhsMU1iQ3A1UlZBeUpwX2wtYUdCR1h1QUppLTZmTGRqYTlqa0ZadA?oc=5",
-    "impact": "📰 일반",
     "time": "12/08 14:57"
   }
 ]
