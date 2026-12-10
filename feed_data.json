@@ -2,6 +2,116 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "네이버페이 머니스토리",
+    "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MTkQzbWM3TDg4Y2dEVlBSeVc1LU1Ka0xXNF84RWN6UlU3Z2sxMlZac1BSamVnQkhxRGdZOVh5VVU5Tm9nMkdNT1VkRTMxMVJMUGwxZ1pzSTE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/11 06:06"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내종목",
+    "press": "연합뉴스",
+    "title": "코스피 이어 코스닥도 매도 사이드카…삼전닉스 6%대 급락(종합)",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00QmtHSnNab3ZCbl9oZW55Ri1WM2ppM2dFai1OUFJzbmo3aHI1V3JaVFRkeVFTSjYxdHJ1VE1pRlZ5SnU0ZUZPNmlQVHhJVWJjRFptWlNtWFNtc1HSAWBBVV95cUxPeEJuVGx1WThPUmpKWml4ejdxenJCSTFkOXNIcDhJTjJETmtSVjllTURVelM5QkNCVjJqN1hOWWpKY1k5OHRQUC1hX0Fmd2RmN2R6eFlnUGRibjdtdHdtT3g?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/11 06:06"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Dow closes nearly 1,600 points lower as U.S. stocks plummet after inflation data",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f1955bab-f0c3-4439-a705-92b29c3d9995&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/11 06:06"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Wall Street Fears Markets’ Rally Will Be Collateral Damage in Fed Inflation Fight",
+    "sub_title": "",
+    "link": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/11 06:06"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
+    "sub_title": "",
+    "link": "https://foxbusiness.com/economy/trump-chastises-fed-chair-after-interest-rate-hike-he-doesnt-want-take-board",
+    "impact": "📰 일반",
+    "time": "12/11 06:06"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+    "sub_title": "",
+    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/11 06:06"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Huang outlines new plan to stop Nvidia chip smuggling as he faces Congress again",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=99cbed6c-3a66-4302-b61b-06ab681e3990&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/11 06:06"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Dow down 1,400 in final hour as stocks plummet after CPI inflation data — live",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c7edcb2d-48a0-467a-ad56-14885966de36&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/11 06:06"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "AI Bust Would Hit Dollar Harder Than Dot-Com, Deutsche Bank Says",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/deutsche-bank-says-dollar-faces-faster-drop-on-ai-than-dot-com",
+    "impact": "📰 일반",
+    "time": "12/11 06:06"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 중화권증시",
+    "press": "연합뉴스",
+    "title": "금융허브 홍콩 '중국화'의 역설…상장러시 속 지속성장은 물음표",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yV0VVU3pWZTRtd1JhOGhsZUhBZG5CTi1fWlpaY3lPUjRnU1R4Smh2TUlUTmo4eXdBM1VRWlNIR0dMdmh5eWdITDJlU0dYUmJhT1RsbXN2ck1BVkHSAWBBVV95cUxQaVlOLThmR2YwXzRQdXk2WW5COWdEXzM3aktKQjRxZGRiaG0zT0FzMFdrdWRZSG9adnI3N3RlTEFXQlBqeHlwejg4YVN2R3Rsc0Z2VTVLVFYtV3kyU25NNEw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/11 06:06"
+  },
+  {
+    "category": "EU",
+    "tag": "🇪🇺 유럽증시",
+    "press": "이투데이",
+    "title": "유럽증시, 美·이란 종전 훈풍 이어지며 상승 마감…스톡스600 0.25%↑",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RNUpJZDhicjF3U24yRTB2bk5LZ3J5eWFLUTAwM3BBYTQxdnp6MGFoeFlxcEw0SVRUZGJFak5UVzNFQTVrWURhTDR5Ul9jRnJqRnJPVg?oc=5",
+    "impact": "📰 일반",
+    "time": "12/11 06:06"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "연합인포맥스",
     "title": "美 CPI 발표 후 페드워치서 내년 1월 25bp 인상 확률 80% 돌파",
     "sub_title": "",
@@ -2888,115 +2998,5 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-09/tax-loophole-at-center-of-us-etf-industry-to-cost-240-billion",
     "impact": "📰 일반",
     "time": "12/10 03:58"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "QRT, 전략 실패로 외부 주식 팁에 대한 지급 중단",
-    "sub_title": "QRT Stops Payouts on External Stock Tips as Strategy Disappoints",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/qrt-stops-payouts-on-external-stock-tips-as-strategy-disappoints",
-    "impact": "📰 일반",
-    "time": "12/10 03:58"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Apollo의 Rowan은 보험사 '전체 물결'의 붕괴를 봅니다.",
-    "sub_title": "Apollo’s Rowan Sees the Collapse of a ‘Whole Wave’ of Insurers",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/apollo-s-rowan-sees-the-collapse-of-a-whole-wave-of-insurers",
-    "impact": "📰 일반",
-    "time": "12/10 03:58"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "뉴시스",
-    "title": "日증시 일제히 하락…반도체주 약세에 닛케이 1.1%↓",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOOUI3MmRfc1ppal9uT1EwYkw2MURNTTJkNzhPcjlVVURNT1RTWTRpeFdrMmUtVm9iSzRpdWxMd3hGb0VYN3FtcVhwSWROajEzal9iSzl4OUVMaFlBTE9oVtIBeEFVX3lxTFBzMlVTMERmdWYwcVQ3eXdDMHFVYzJVanJMclR1M19jZEhBdDQzS3cwTW8tc2cxN1lVaUZiQ0FZbk9EWFFvUWRXSEdja1FrNm5hbTA3OENYXzA5bE05VkQ5M1Iwb3VWZ1JyaXR5eXc3Q2JhSkl6UkZXaA?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 03:58"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "연합뉴스",
-    "title": "日증시도 젠슨황 랠리 증발…닛케이지수 3.3% 급락",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81V2xKYXR3dXY1UXd2dThpcGNpZ0steGQ2azJoVGhfM0dvd2JUNy1scTktaUdBTHBRZUVnVklQVzJkd29XX3lEblVfQTA3c0M3a3VFTXA0QXp6QUHSAWBBVV95cUxNd1FBWTRyamdnZTI4M3AxaEZJaE12Q0JlRWlTc1VvM1Z4WE1DaWVJblVEbVIzbUNYWEplM2Z6ajdHSVpiTVFPbTdSSFNLLXRZdjNZT25jaE93M2RuUDhPeWU?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/10 03:58"
-  },
-  {
-    "category": "EU",
-    "tag": "🇪🇺 유럽증시",
-    "press": "KBS 뉴스",
-    "title": "“중동 전쟁·유럽 시위 영향”…유럽 명품업계 주가 급락",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPZUJkSzFsRnMtWmRDNVVySm9BQ0hjWlBVeFJKRFNkQjdmcHI2R2ROOVVYOGhpbzNNMVVsOGtSVVlnam1xX3RnUTBBdHd3NHZrTlo2UkxHRlZTMDg?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/10 03:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "LG엔솔 \"사이버공격으로 중단됐던 글로벌 생산시설 15곳 모두 재가동\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SWmtzOWkteHFldFk2QU5ZbEhuZTlTZVdlNklLX0czblUzbWJab01WWGl5RDdqV2JRS1R1YWJBTVYwcmRtWXFQeVVGV3l1WHVRbzQyYXJGVFhsbEpkYzJ1TXNPMEJxYUd0T1RSeFhVX3JGdE0z0gF0QVVfeXFMTXFJcjRPRDRGTl93T0lVZ2Z3QW9TbklPMGlBdjZGaXJyS21nTTljcUpqQ25wTk50UjNSQnVQS0hMMk5kdGZUU3F6cVJGQ2Qta0o0eVd1dFBYNTdDcVl4bjVucURicWVxdXRHRy0xelhQV1VMRTE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 02:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "머니투데이",
-    "title": "슈퍼위크는 오늘밤부터…FOMC·엔비디아 분기보고서가 가를 증시 향방",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13bHJKWjV3NEhLaDBuS1EzVldfUjVOb0xTdDBFNl9GbmIwRlJlT241cXdRUDlKWjVuQWtjYkZLLXZYbm1iTEt0bVZtblBfT1A1RUhsSkpRWlJhQ2hhZmpCV3dCSDZhOUM10gFuQVVfeXFMUHVVZ0lzTVA4Qm9FZWw4Q1NoY2JxcHhLTVlTbkJmNFRZNlhUYzhZRXdIeWpvelJPWlpLZmVOVGs3bGpBR245Z1M1MXhjTDc3SE9vUzdtM0p4WEVqUnAtY2Y2N1BZb3NKM0xqQV9jNFE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 02:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "'5200조' 공포 덮쳤다…\"한 곳만 무너져도 끝\" 섬뜩한 경고",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DUmlPb2puUHE3bVNHcUdRX0RMcno2RXJtaTBmWlU5VGtqbVhJVExQOFJzQk14MEtQU2NLQml2Z014cG9JSnF4b052OHoyN3UwSmZCMnJEN1NkUQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 02:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 삼성전자",
-    "press": "samsung.com",
-    "title": "삼성전자, AI데이터센터 냉각 선도기업 美 모덱서스 인수… AI 시대 미래 신성장 동력 확보 – 삼성전자 뉴스룸",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUUU3V0VIamJ5ZEVmUmUycklmbk5UN19aOFZmYlpzVFFkaWU1MFctd0lrY2ZDaWNyRzUzTzFqd1hrbkVYbzlzUmV4V2p4cHd1M3RYeEpWd3VFcFBlSlJ2MFRlT3luMGxvY1RQMWVUMjlBT2lBNDdMNTlYeTE4Z0ozTkxWcmVHSnJRcjdVdUR3U3QwTzJ6N3R0VjFRM0c0dWNzbWpTZktYa3ZjOTRLUmhkTTNjYjVtTmE3NnBYc1VoZjRsMkRFdGh6WEJxZGxTWU9mWHhUTkhUbHBITVQ0SE55bk5lOVh5UVNXOFBuX25RTDBPbmNQbFZiVXNaT09lWUxqUmItYVRKZHp3WE5ocG80c2xoZnZmMmotekpSQkkyOWJhWnRmeFNBNUxBSjBxY2RHdG5QZXpDUHRUOVFsMkRpa1p5TnpJT3lD?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/10 02:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 뉴욕증시",
-    "press": "네이버 프리미엄콘텐츠",
-    "title": "뉴욕증시, FOMC 앞두고 기술주 반등에 상승 마감. 마이크로소프트 4% 급등과 점도표 점검 (12/8 미국장)",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUEszd0hpX1RIckg5OGJvQ3ZXUFFUVkF0eXRRazhadEpZYy1WMlprTUlUaUY1aVlGeDFXcnpnNm82R09rNGlQWkJmSi1YMk5kLWdXSm9iRUpvczdURXY4eTJTQTBpZzljbm9BaTg2VkVaOGF6N0lBNnZKVW14UFlMbkhhYw?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/10 02:57"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "미 국채가, 트럼프 금리 인하 압박 속 강세…FOMC 대기",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZdTQwZFZFSm5fcVp2T1oxN3JyWXdfdjdEUlpVZ1NDZklKZmNhMHlaZXZrMGR5SUlnWkNzZEtsRUVFeUFjMDdVSFN6RkdfWEdPN0FvQ2tJandZdGZ3TmQyQnZ1dnBiSmRRZmdxYURsOFI?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 02:57"
   }
 ]
