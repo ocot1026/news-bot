@@ -1,5 +1,105 @@
 [
   {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Indian shares may open marginally lower after Fed rate hike",
+    "sub_title": "",
+    "link": "https://www.reuters.com/world/india/indian-shares-may-open-marginally-lower-after-fed-rate-hike-2026-12-10/",
+    "impact": "📰 일반",
+    "time": "12/10 12:24"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
+    "sub_title": "",
+    "link": "https://www.wsj.com/cio-journal/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/10 12:24"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Warsh’s Stock-Market Jab Prompts Wall Street to Reassess Fed Put",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/warsh-s-stock-market-jab-prompts-wall-street-to-reassess-fed-put",
+    "impact": "📰 일반",
+    "time": "12/10 12:24"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Fidelity Fund Hunts Bargains in China, Indonesia to Beat Peers",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/fidelity-fund-hunts-bargains-in-china-indonesia-to-beat-peers",
+    "impact": "📰 일반",
+    "time": "12/10 12:24"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Mark Walter’s Delaware Life Downgraded by Fitch Amid DOJ Probe",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/mark-walter-s-delaware-life-downgraded-by-fitch-amid-doj-probe",
+    "impact": "🔥 주요속보",
+    "time": "12/10 12:24"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Malaysia Bonds Become Fund Favorite on Low Volatility, Growth",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/malaysia-bonds-become-fund-favorite-on-low-volatility-growth",
+    "impact": "📰 일반",
+    "time": "12/10 12:24"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Hong Kong Follows Fed With Rate Hike, Testing Property Rebound",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
+    "impact": "📰 일반",
+    "time": "12/10 12:24"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "이투데이",
+    "title": "美 ‘23시간 거래’에 자극받은 일본⋯도쿄증시, 거래시간 연장 검토",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUck5URkppZmtOSmhjQU5tXzd0RmRSbFViVG1ia3l4XzdjSUxjT05iUUxoYWJ4a3UzQ0FoMThOcmkwdmNUWWo1dnk3REppOE5rWHd3Ng?oc=5",
+    "impact": "📰 일반",
+    "time": "12/10 12:24"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 LCC",
+    "press": "블로터",
+    "title": "LCC 실적 가른 일본 노선…통합 진에어 출범, 불붙는 3사 경쟁",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3NGRaSzJZQklQZ1MzdnNndUdtSFpzLXlFdEZaaVlCeWNJeDhXQjdfVENvaGVSY1Q4T29FbmRGYm5ZWmhxRnp1Zm9ESEhhRkxUaHAxZm5YT0dTWWRITlNCOTdSaW1FSktm0gFsQVVfeXFMT3NYTENqanZEWkZnZGxySXY2cTdJSkVJclUtSndjQ0V6X2Y4TXFFQlZoaktteGExR3VxX2hhNl9KU2JYdTVkcGNhY0thdDhldEQzbnBfNEpuSll2eGVsOFJTcHdYS1FKbEk0QVdQ?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/10 12:24"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "알파경제",
+    "title": "일본 상장사 순이익 전망 상향…AI·자원주가 견인",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11cmRyVFZRTEt1UjVXWk9DUDcza25PTkE1aU5hS0ctWUh1VktBT092QzVPLTRBT2dhTjNoXzhlM1hhUmJWM3ZUTUhMQjF4WE8wbG80c2NSYlBEUE1iazhxRTc1YUx4aXc4Ml96Q2x3?oc=5",
+    "impact": "📰 일반",
+    "time": "12/10 12:24"
+  },
+  {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "JTBC",
@@ -2898,105 +2998,5 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-09/wall-street-veteran-ida-liu-shakes-up-hsbc-s-bet-on-big-fortunes",
     "impact": "📰 일반",
     "time": "12/09 11:08"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Chinese Stocks Seek Fresh Catalyst From Key Economic Meeting",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/chinese-stocks-seek-fresh-catalyst-from-key-economic-meeting",
-    "impact": "📰 일반",
-    "time": "12/09 11:08"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "뉴시스",
-    "title": "도쿄증시 일제히 하락 출발…닛케이지수 6만선 붕괴",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83c1FlTXR4c21MNVpTbTZlRHNKa2RYS3V4QkFXN1E0V01YOXQ1Z0J3YTI4QmlUQzNWc1FuOU1uTjlzMUV5UlpBWHRVV3F3UmRhSFRBX0U0Wkc3Q1ptc0lRY9IBeEFVX3lxTFBvRFBacmJadVE2M0pWeFp2Ml9xdVdmQnJpSEd3WWlYd1RCT2VyMFdSZ01SOEM4TzNfekV2QW1lVGQzLVJlMkliYWJTUWFZamxIbVRZbkQxS2tTaktLRnQ3UVNHbFY1azFGam0zNUtLT1BzbnBRZVVnVg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 11:08"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 삼성전자",
-    "press": "연합인포맥스",
-    "title": "삼성전자, 19조원에 美모덱서스 지분 100% 인수…역대 최대 메가딜(종합)",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYOGtuUTFvNm1LRUp4dDNJS1hsVndqQ20xMUhRaUpNWG5tcnd6SzA3Rkc4TW9Rb3JTQ2N2RWNsSVBUYWZORlZNekc1NTRQc3d1Q0pwa09GaWtJSTd6dFE2UXhITEhtX0g0VWstUDJWT2Q?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/09 09:43"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "네이버페이 머니스토리",
-    "title": "한국 경제, 1대9 사회로 가고 있다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyTHlFNm8wbFlXWlFSREVYRk95ekhsNm5BSV9JWnFNM21wWUtTend0VWRyUERNakpIMVZXYkZZck9nd3dXUEh1X3d4emxIXzV1SVE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 09:43"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "MUFG \"연준, 만장일치 금리 인상 가능성…워시는 추가 인상 기대 낮출 것\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tQlZIalFnOGRaTG5lc3JLVGVlVHg4Um9Ickc0bG1CejdtT0lyU0kyYUdDOVAtLXoxR0loa2FsOFhpdVE0OE5WdnBDeVh4Vl91LWRPUlV5S29VMGM0VkVsOUVnVEpDMWFaQ0xWYmdxNy3SAXRBVV95cUxPTFhCV0ZzdHNYVmtMREhGb2dma1psQ3VteXFkSURhbjg3a042Tmw2UjlFaEhBNm9IcU1OVkJ1Sk50eW0zYk5ySWRfOEtVdGx4SE5sZ1pkYXdPUERhdUhvOUJVT0Y5YkpNWDRWSGlKS3JGcXp0bg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 09:43"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스TV",
-    "title": "“그거 나예요“…배달 기사도 몰라본 ’1700만 뷰’ 이삭 알바생",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wZEVqVE5XZnRUWGdVS0tYVVc4a1BpR1hNemt2bEVEOWVNSUFQN0lRT1piTEJBOE1oR3J4ZHFYMGlHZDNHTFJ4OGZZQ3NTLTBtZHBLTnRINjFlNFQ2ckxCUHluMDFIN00?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 09:43"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "주간조선",
-    "title": "\"대학 안 나와도 25세에 연봉 1억\"…AI 시대 귀하신 몸 된 사람들",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oYmpNaTNYTG9XaTd4SWRmcnd6dDRfQ19SbzVnSTJ0NWlXcTdJaXNHcFAxU1NYdWMxRlh5SG05ZGtMYzFuVGxKYjUxY01XVk5jc2lMdkczMEhDYWFrZ1pJTDd5d1NUUHgwVDY4?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 09:43"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "미 법무부, 엔비디아칩 중국 밀반출 과정 공개…중국 기업인 기소",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QM3lNVnh4dnZ5d2t1VE9aeDRiNEhldlVkazVQc1FWdjIyNVgydDNtdms4SXhyeWExNEZlN1JHaW9TYnVBV2tqU2c0eW1IelZ1eW45eEFSWVRoSlU?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 09:43"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "네이버페이 머니스토리",
-    "title": "606만명 정보 털린 페이코, 신분증 사본까지 새나갔다고?",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nY244aHA0cmZ5aU9fZmU0aTFfUlNjc3BwZW1MQnZKZ1JjVUNsYUZpOFN3aUhqUXZ4ZW5PZmJubWxKNnliZld2NTFvMm9BM1VPcHc?oc=5",
-    "impact": "📰 일반",
-    "time": "12/09 09:43"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Tesla-SpaceX merger plans called off",
-    "sub_title": "",
-    "link": "https://www.foxbusiness.com/video/6409401618112",
-    "impact": "📰 일반",
-    "time": "12/09 09:43"
   }
 ]
