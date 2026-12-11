@@ -1,6 +1,156 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 엔비디아",
+    "press": "JTBC",
+    "title": "엔비디아, AI 칩 ‘공급망 대수술’…밀반출 막으려 소유권 유지",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEQ0ZDZ3hoLTU0M3VNODZtZzhRS1B0a1F6aUJfMWtFbkpzU1BzbVJ5WGhHcnUwdHFWTzRtX0pVMG9VZGFmM1VhT0s3UWpIQ25WSHJFSw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/11 13:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "파이낸셜뉴스",
+    "title": "[단독] \"양자컴퓨터 해킹 막아라\"..금융권, 연내 '양자내성암호' 전환 논의 착수",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CcW5TOW9aN0VFakdjVVFJWENQaHpRNHNRNWJWaUQ3RWIyWllKN3FnWl93aFI0aHNBekY2c2NmYmtDcVp6WWpKVWdFa0RTUVIxa3RsV1hSZ2l0dw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/11 13:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "20대 일자리 3년째 감소…신규 채용 일자리 ↓",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RR1NnVDlTZ25mbEt3VDRTSTFNb0JEWHgxOGxkYTZrVkMtVHJ0aWxWcEM3M0M1Y2ZRdHNpbW9HVlBHWExrZVVjRWhTRVFXNW5MMTV4UC1sZDE2RGc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/11 13:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "美 코어CPI에도 증시 급락에 강세…10년 국채선물 49틱↑",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IMEcyRzlkQVNUSGFqNUZRbmtwMmlUbDhObWdQaUhEU1Nsek5LSFdWcEROYk5QOEpEYmE3VUMwVGFtSjRqMllPMWV0b2NudmgwNzFuVS1Dak01R3k0bmZ2MlNTYnZGM0lfVXhnOFlaQkrSAXRBVV95cUxONlhjSERPTkd6Q1N0N0s2ejBsXzBUNHlNQ29nRTJ1SExBWmRobjRFRGd4VkZpTWRDb09Hd2pxMFd5NHRXU3FENENiMUVidDh2V05zNndrLVBjZ1NZZl9UX2dfRDFkMGNQX1VXSXprMDhVc0dFZQ?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/11 13:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내종목",
+    "press": "연합뉴스",
+    "title": "[특징주] 코스피 하락에도 AI·로봇주 강세 지속…CES 기대감?",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LU2lBUV9JdHRXSEt6V3JUdWVPS0lKTEpXcUhUTnN0LUhZLWswcVVzNnFsWnl5YzVxWUJLMElIOGNpb3JxSGNrcndUdV94VkRRRE9SMkpVbWlXX0XSAWBBVV95cUxObmJ0OXVNNGtFNnkyVzNVQVR0dm1RRHpPZGVSYW5DR2Z6TlR1VUxsaXZyR3AzcmR6NTVkejJQSW5Kdi1BN0FOYTZxcUlINFM2U3dyWi1YRWM1TldZT2txTGk?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/11 13:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 엔키화이트햇",
+    "press": "전자신문",
+    "title": "[ET특징주] 엔키화이트햇, 코스닥 상장 첫날 214% 급등… 공모가 3배",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtMlVPdXVOVVJwLUpwVjY0elpvNGpkMVhaZndHcmNSbVdwbVV1TXoydzlnN0NkYlRjXzlqbDRrYU8xc0RiZ3BXNnFrYk4zZw?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/11 13:58"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Who is Time Person of The Year Dario Amodei?",
+    "sub_title": "",
+    "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/11 13:58"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Texas Buys $500 Million of Gold Bars With Rainy Day Fund",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/texas-buys-500-million-of-gold-bars-with-rainy-day-fund",
+    "impact": "📰 일반",
+    "time": "12/11 13:58"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Australia’s Bonds Extend Rally as Stock Slump Spurs Haven Demand",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/australia-s-bonds-extend-rally-as-stock-slump-spurs-haven-demand",
+    "impact": "📰 일반",
+    "time": "12/11 13:58"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says",
+    "impact": "📰 일반",
+    "time": "12/11 13:58"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "연합인포맥스",
+    "title": "프랭클린 템플턴 \"내년은 유럽·일본의 시장\" |",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RNXVJaXBRMldNTk5aUno1dUZVYUszcEd0UVk3cUVJVE5tdE81QWhxVF9RZlRsNVlUNmRtbmR3STFldTI4ZUswMndTSVZPeW54bmtUOXZZZ2Q1RzgxMVBXUEszbjhPYlZ1LTRHTnpWU1MzSm1W?oc=5",
+    "impact": "📰 일반",
+    "time": "12/11 13:58"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 중화권증시",
+    "press": "뉴스핌",
+    "title": "[중국 특징주] BYD 공매도 6개월래 최고…내수·해외 확장 '삐걱'",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wVHdSQXQ4X0xmNFlYMXBJaHNFdzFBMGxRRjA5N2J5VHc3ZE42dWhJWFhpQUtXM0VhbnhPU1AyWTk2TGVydjdCN0xXY090cXo1LXBPbENMQkZfT0Ra?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/11 13:58"
+  },
+  {
+    "category": "CN",
+    "tag": "🇨🇳 중화권증시",
+    "press": "뉴스핌",
+    "title": "[중국 특징주] 반도체 소재·부품기업 '강풍전자'. 홍콩증시 상장 추진",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VdXZqYWQ3VTMtNktkaFU3bV9SYnc5ZWtlZ2FDUHdybFpBcllvN3g3S3FQaXNrMTdDaUlRQno0cTlvTVJYREp3QXBqSkdDdkw5cGlrNUJrekNENEhV?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/11 13:58"
+  },
+  {
+    "category": "EU",
+    "tag": "🇪🇺 유럽증시",
+    "press": "연합뉴스",
+    "title": "중동전쟁에 유럽시위 유탄까지…유럽 명품업계 주가 급락",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02UC1aemh0cDgycDB2dm16ZVUyTUNWdDhjU01fMnRmWGhmZ004bWpzRU4yRlJRN0UwdGRsRG84TW1ETWZybk4yczNUbV80UXJ1NlJ6Mm9XaEoyN03SAWBBVV95cUxQWS1YTDJfUGFDRjNCdk14ckdEMnNIRDIyYWFoRjRKdlFWX2VoeGxFejZkQnJETURDTTVacGxOWXlZUFYwVzhyUnNLd2R4RnlrSXc0emZSUjRFZ00xQmJENUU?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/11 13:58"
+  },
+  {
+    "category": "EU",
+    "tag": "🇪🇺 유럽증시",
+    "press": "인포스탁데일리",
+    "title": "[1113마감체크] 코스피 지수, 외국인 매도 속 하락…코스닥은 강보합 마감",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qM3RkeGcwYzF0OTVBdDE0MnAxS05vZ3hIR1JKbUctVmhXUW9keDJLMXRxMmRyNDFaNmsyMjJaRGZNY29Na29scUFVdmRGc0dTWkdXU05mcExwbGlsT0hTZjk5Z0g1OExqZGJKNTFUQmY4Ulotb1E?oc=5",
+    "impact": "📰 일반",
+    "time": "12/11 13:58"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "KBS 뉴스",
     "title": "코스피 장초반 4%대 급락에 매도 사이드카 발동",
@@ -2847,156 +2997,6 @@
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGYkdHaTRDNzFqRHd3b3k4eEpEekZ2UU9JTDlLVlMweXBJeE5FX2ludmFaZVhUNXNVOFU1UV9iRFBHUy1BVXZiRlczOHpXRWZ1MGdQd2E2NjU?oc=5",
     "impact": "📰 일반",
-    "time": "12/10 10:30"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스TV",
-    "title": "엔비디아 \"젠슨 황 연봉 1달러로 삭감\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wdzhsZnpsQWh5a3hTcTdreDY1cmJfWjdhMXU5UnFwd0hLRGlCX0h4eS1jQWhVcksxd2hSd0I5SkExdWhLTUxUOXJJeG43QmVLUF9CLTNrazRfc3J5NTlQNThFcUVsUUE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 10:30"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 삼성전자",
-    "press": "전자신문",
-    "title": "삼성전자, 美 모덱서스 19조원에 인수… 'AI 냉각' 사업에 '통 큰 투자'",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41emRlaUdnMTl0LVVvRWJxUWhScXNmTjBYMHJLbi1fTy15UlNXN3F1aFR4ME9idnliTUQwVXllbHZXcVdKSC05cjlBRHRFdw?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/10 10:30"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 앤트로픽",
-    "press": "Investing.com 한국어",
-    "title": "[특파원] 앤트로픽, 클로드 ‘암호 해독’ 전면 금지…“현행 표준 안전하지만 보안 시계는 AI로 이동” By 알파경제 alphabiz",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SNWUwbzFkX1ZUYXFKUlFzZVlmeWMxbTFsYlhOQVNQZ3AxOVBEVmJpaFJWa0RONXBNbWRSMHJuMDF2R0NMQk5zZnZ5cVQwWXJ0S2laOWVwQ1VDWGtPc3QyMFNXOFFPcXgxZWdXSmhHY2M?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 10:30"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "비트코인 5만 달러 회복에 가상자산주 급등…구글 양자컴퓨팅 우려 완화 영향",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3RnZ6QUVWR2dVSVNYRU1YZHZzS1hhQ2dIZEdZbk5wak05Y1p5MW9KZ0VEZGE0bUZuOGFJSkY1SUExMmxLQmhlTnAtY0stQWxXODN4ODcxWG1RTjBWbWRKMkg5cFRJcHVpTVpKS1FtVFjSAXRBVV95cUxOc19pRGFHR1YyWVhOOXlYMWFiZV9CZDBNRHVsbjh6OFV6TFFQZUoxd01fNnozSXBrYnVlclRLaXduMW1JbUo0YUxuVDFtRGhWVHRwUUN5ZjhQVHU3ZDJJYnlpTzdOTWEwUGNBWHNpNnIyQVFQcg?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/10 10:30"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "산업통상부",
-    "title": "한국과 체코, 굳건한 신뢰를 기반으로 원전 및 첨단산업 파트너십 강화",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91YzBKMDlobGFwa0VJS0VqSzRUY3Rvd2JZTEpSTWNyOVBtMTFRRXp4YjdxQjZxNXltR2ZQTFFqTDJOLUNtNXpBVTVUS3d5UWhjRnhlai1LRkxtWDBYVGhSU2RuS2JxSlZQWnRHM2Jn?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 10:30"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q",
-    "sub_title": "",
-    "link": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
-    "impact": "📰 일반",
-    "time": "12/10 10:30"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7c863cfd-9bb0-41b2-b6a6-d359c641b765&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/10 10:30"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "US House passes ban on government officials buying stocks",
-    "sub_title": "",
-    "link": "https://www.reuters.com/legal/government/us-house-passes-ban-government-officials-buying-stocks-2026-12-10/",
-    "impact": "📰 일반",
-    "time": "12/10 10:30"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Bank of America CEO says heavy AI spending will fuel the economy for 'several more years'",
-    "sub_title": "",
-    "link": "https://foxbusiness.com/business-leaders/bank-america-ceo-says-heavy-ai-spending-will-fuel-economy-several-more-years",
-    "impact": "📰 일반",
-    "time": "12/10 10:30"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/10 10:30"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Japan Defense Stocks Set for 2027 Comeback on Takaichi Spending",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/japan-defense-stocks-set-for-2027-comeback-on-takaichi-spending",
-    "impact": "📰 일반",
-    "time": "12/10 10:30"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Pictet Wealth Bullish on Japan Bonds for First Time in a Decade",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/pictet-wealth-bullish-on-japan-bonds-for-first-time-in-a-decade",
-    "impact": "📰 일반",
-    "time": "12/10 10:30"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Asia Stocks Sentiment Upbeat After Fed Hikes Rates, Analysts Say",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/asia-stocks-sentiment-upbeat-after-fed-hikes-rates-analysts-say",
-    "impact": "📰 일반",
-    "time": "12/10 10:30"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "China’s Biggest Credit Selloff in Years Sparks Contagion Fears",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears",
-    "impact": "📰 일반",
-    "time": "12/10 10:30"
-  },
-  {
-    "category": "EU",
-    "tag": "🇪🇺 유럽증시",
-    "press": "뉴스핌",
-    "title": "유럽증시, 주요 기업들 실적 발표 소화하며 혼조 마감… 월간 기준 1.2% 올라",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80LWhsZmpjb25SZ2hxUURiUHVzZ2NHblBrcFdCYTZxZU92dFdMWGlSVGJjdzFkRzBiZWNEN3BiOXNnMTlISi1nYWREZWt2X1l2RmpodEV4TVQxWFcw?oc=5",
-    "impact": "🔥 주요속보",
     "time": "12/10 10:30"
   }
 ]
