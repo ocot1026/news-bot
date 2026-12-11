@@ -1,6 +1,116 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 엔키화이트햇",
+    "press": "연합뉴스",
+    "title": "[특징주] 엔키화이트햇, 코스닥 입성 첫날 240% 급등 마감(종합)",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DdXRDelJqRWlHNVJfRHFIclhOcjNJaGJvRWFIOExvYzVwRXYwVHowOXJGcjl3QU90NmJBRk9lZWh0MVptaHk1VG4waGk4WUhLZE1LZF9IcmVhclnSAWBBVV95cUxOWmZZMTg3VkkzYld5N3JZSjQxcTk3NHJlWUVEOWIxeUFvektfRVFGSGpoVjZxNkdiaEtScExRbnNSTjdCOFVVT1BXbVpIYUk5aDdHTHZZNDVWcjhJdl9jUWo?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/11 17:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "AI 우려 고조로 유럽 증시 3주 만에 최대 하락",
+    "sub_title": "European Stocks Fall Most in Three Weeks on Mounting AI Fears",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
+    "impact": "📰 일반",
+    "time": "12/11 17:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "인도와 영국은 스카치 위스키를 놓고 대립하고 있습니다. 여기 맛이 있습니다.",
+    "sub_title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+    "link": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+    "impact": "📰 일반",
+    "time": "12/11 17:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "영국 경제, 10월 성장이 없을 것으로 예상",
+    "sub_title": "UK economy sees no growth in October",
+    "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/11 17:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Novatek, 유럽의 러시아 LNG 금지 조치에 따라 중국과 대화 중",
+    "sub_title": "Novatek in Talks With China as Europe’s Russian LNG Ban Looms",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/novatek-in-talks-with-china-as-europe-s-russian-lng-ban-looms",
+    "impact": "📰 일반",
+    "time": "12/11 17:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "AI 기반 주식 매각으로 인해 일본 채권 랠리가 피난처 수요를 촉진함",
+    "sub_title": "Japan Bonds Rally as AI-Driven Stock Selloff Spurs Haven Demand",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/japan-bonds-rally-as-ai-driven-stock-selloff-spurs-haven-demand",
+    "impact": "📰 일반",
+    "time": "12/11 17:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "철광석, 중국 철강 수요 약세로 3주 최저치로 하락",
+    "sub_title": "Iron Ore Slumps to Three-Week Low on Weak China Steel Demand",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/iron-ore-slumps-to-three-week-low-on-weak-china-steel-demand",
+    "impact": "📰 일반",
+    "time": "12/11 17:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "브라질의 부채 비용이 3% 미만으로 감소, Fortescue는 Panda Bonds의 매력을 보여줍니다.",
+    "sub_title": "Sub-3% Debt Costs for Brazil, Fortescue Show Panda Bonds’ Appeal",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/sub-3-debt-costs-for-brazil-fortescue-show-panda-bonds-appeal",
+    "impact": "📰 일반",
+    "time": "12/11 17:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 Taiwan",
+    "press": "Finviz Market",
+    "title": "AI 불안이 심화되면서 대만과 한국 주식이 아시아 지역의 기술 대패를 주도",
+    "sub_title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen",
+    "impact": "📰 일반",
+    "time": "12/11 17:41"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "KB Think",
+    "title": "[도쿄증시-마감] 미국발 AI 투자 불안에 닛케이 4% 가까이 급락",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvdlM5Vk5yUWRTVm1BVmM0ZUozSGs5TFYxWVppOGhUY0JpOHh1WEtFSjBlbFFFZlIyR09MREg0aGY2QXJiMEdieTdfUE90WDZOWi1LSjBQRVdXQlJiYVNXTWJmenVTZ1RMd21XYjFoUFdUZw?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/11 17:41"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "뉴시스",
+    "title": "日증시 3대 지수 일제히 하락…AI 투자 불신에 매도세 확산",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kZWh2YlJRQ2gzVkl0MEtxTDZ3S18yVmw2b3dBNnRsaXdiTVJ0eDQ2SXo1cDluR0NuMWJiWjl5WnJreHpZOHBnN0llM2dubTVCS1V0TmxoeEsyMm92cngtQTNyTHVFMHQ2SzNZczhtcmZJQVZfX1pCTdIBeEFVX3lxTE9kZWh2YlJRQ2gzVkl0MEtxTDZ3S18yVmw2b3dBNnRsaXdiTVJ0eDQ2SXo1cDluR0NuMWJiWjl5WnJreHpZOHBnN0llM2dubTVCS1V0TmxoeEsyMm92cngtQTNyTHVFMHQ2SzNZczhtcmZJQVZfX1pCTQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/11 17:41"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "연합인포맥스",
     "title": "李대통령, 체코 부총리에 \"협력 관계 확대·심화\"…원전 넘어 첨단산업으로",
@@ -2886,116 +2996,6 @@
     "title": "경상흑자 급증에 기업저축 '쑥'…\"평가 때 기업부문 반영 높여야\"",
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rWU9NbExmalZRVmlzME9sSVJtOFVRYXUtMlBadTVDd1cwQTk0a2VDTlFaMHg2M2lib0VPVjg1dkt0MlNWME1KT295QWFFNVBsbDU1a1JBM3dRVXVjV0tQczc2X0VTbXZFWjlLSjRibkQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 14:18"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 LG엔솔",
-    "press": "머니투데이",
-    "title": "LG엔솔, '사이버 쇼크' 87시간만에 모두 생산재개…\"보안 강화\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4VExvcXFLUUVTWGxHVmFuN19lWjY2bnNaVGZMS1FBNm1iNC1nNkhhbi14UDd4cjl4TDJjcUtRZkppVU8zZXJaR3p2Ql9RcHNhSXlpNW1pcTFDX0pfNjFLdXZidWZyb3Q2VkZpONIBckFVX3lxTE5XcWRHMXV6VDNhRW8zRkE0eVE1SHZ0eEFyVkpobjl2U19qWkVjRnF0WGJtUGJPNG9PRFJrc1JJNkdqaGJnUWpTZk9tZXVWTHNTOWF1a09jbkdWWWdieU9lOWg1NnAxVmN2T2w3NmlMcU9FZw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 14:18"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "워런 의원 \"AI, 사람에게 피해 주면 해당 기업 경영진 징역형\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tMmhFdk1wdGJqSDIzTGVGU2JMZE5zcm1zanBsNkplOEZGczRGdnVlRW1yQll1Q3FzX19yNjR3czNDM1lsbmNxMFBDS0RnbDZsanNYSUlod1ZwT3ZfN0pfR3ZlUWdnVE5Pa0Y5YTVZYVk?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 14:18"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "국민성장펀드 내년 40조 원 이상 지원…증액분 7조 원은 민간 몫",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80aVBHZExWb214WW1kc1M4WjdWRW1zY1hLOEl0dThueWtWMjR4Yk9WTmJGZUk0cExmU1pkaDBrbW53ZDcxZDhpYXF6R3FSMDM4czFLX3B0cFc4VDQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 14:18"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "양자암호 공포 완화에 비트코인 5만 달러 복귀",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jdjdWYllQZlhWbnJZQWo1VVlrVS1uX3FrYW5rcm41OUYzUkZoSVRsMnIyd20xWVQ2OUdwUFhQaDNfQWJwTS0zT3pjVk5aeFNiOXV5dDRfYkNaYVVOSFM4LTBTT3c1RVFjajBhYnVSdVhtZXZB0gF0QVVfeXFMTnNXV2ZNOEJ5THpyODA4VTZHQWZRMDN5eTZGVVZ6WC1JcXlIeU5VVFA3TGF4Y3NmMzU1TUJtYkRES3RiNnpDaHlJUlRKUmNra3lSeTExLWNHSW4tMHQwVTh4Z2c0Z0hsQ3NEdXRCa003M0hLeVg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 14:18"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "산업은행 해킹에 17개 나라 IP 사용‥밤사이 2차 공격도",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxNUZqMlZCODZmRTdfZFNVZTlLcU9oRTlrYWViMnRBRDBJYVJHQUNfUHFqanRjOVo0a1ZYYVRTLU1tX01ibVVJZDA1VENYZ2hsVUZZbVVrTFRmN3kzYzhFQ1JlU0lBTlhlNHI1WnJ6ekFYX2xt0gF0QVVfeXFMTkhOdkNZUXJEaTNNLUtBOTZvVmZBSFlPcFR2ZkdDTU5rRXFIcG9McVo0c1VhYnZsRFlpVUJEcVlHMEN1cldCNlBnQXVzNTJhRGhpdWw5TnhaSThpaWpaY3hxSkxRcXFqNFFDRVlfclBIYU02Z2Y?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 14:18"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "데일리팜",
-    "title": "빚 1.1조 코오롱, 인보사에 또 1000억…커지는 재무 부담",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fWGRkeFpJLWQxRlRycVhLaDNUd2dIQnMybkM2dnJ4b25TSG1WY2xWQ094T1BKdzVpd19pRFpkcmJYYlRRWU5wVEVoXy00WDVxX2tZVFJ3?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 14:18"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "인도 BSE, 현금이 부족한 SpiceJet 주식 거래 중단",
-    "sub_title": "India's BSE suspends trading in shares of cash-strapped SpiceJet",
-    "link": "https://www.reuters.com/world/india/indias-bse-suspends-trading-shares-cash-strapped-spicejet-2026-12-10/",
-    "impact": "📰 일반",
-    "time": "12/10 14:18"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "연준의 긴축 압력 수요 전망으로 구리 하락",
-    "sub_title": "Copper Declines as Fed Tightening Pressures Demand Outlook",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/copper-declines-as-fed-tightening-pressures-demand-outlook",
-    "impact": "📰 일반",
-    "time": "12/10 14:18"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "BOJ는 개입 우려가 커지면서 엔화 약세를 부추길 위험이 있습니다.",
-    "sub_title": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/boj-risks-fueling-yen-weakness-as-intervention-worries-grow",
-    "impact": "📰 일반",
-    "time": "12/10 14:18"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "한 달에 3달러로 시작한 약사가 이제 인도의 억만장자가 되었습니다",
-    "sub_title": "Pharmacist Who Started On $3 a Month Is Now Billionaire in India",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/pharmacist-who-started-on-3-a-month-is-now-billionaire-in-india",
-    "impact": "📰 일반",
-    "time": "12/10 14:18"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "도쿄 주식 거래 확대로 인해 유동성이 약화될 수 있다고 전략가들은 말합니다.",
-    "sub_title": "Extended Tokyo Stock Trading May Thin Liquidity, Strategists Say",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/extended-tokyo-stock-trading-may-thin-liquidity-strategists-say",
     "impact": "📰 일반",
     "time": "12/10 14:18"
   }
