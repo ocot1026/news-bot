@@ -2,6 +2,176 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKbjkyT25EWENIMFJFRjY1cnJWU3NtRmNnMkl5NnF0LVFTbTNOTGhfUEdmMmxteHlCWG5PM1QtVS1ESll5ZzMwSTVXWmJ2UEMwRGFkVDR2WWRySHc?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 엔비디아",
+    "press": "연합인포맥스",
+    "title": "엔비디아, AI 반도체 판매 대신 임대 추진…네오클라우드 자금난 완화하나",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Bc0VYcTRtM1dPbEZYNVlVREVPNVVzaUFpTkg0LXFtOGM3NXpPYkdZRnlraVlPQjV4azRzdlFGaVVXQXpyU2lWdzFVbWF1Q2hobnpiRmdnYm5LemtLV1lHUzkwZEFJQzFoU3JVVjQzSTM?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "대한민국 정책브리핑",
+    "title": "이 대통령 \"두코바니 원전 차질 없이 이행…체코 신규 원전도 협력\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNjlIV3FaU1JhQ2xXSW43Tkg5b25HN0VuVW82al82dllNNW8tT196TXNXbExMendtQndwZFJEVFhvQ1hFV0RjcGFxTXRoWDNXS2lGa0pUamNfd1JOYWFfR1dnVTg1ZnN5YjFxNTN5d2sweGdBZlhlaElHUGJhMl9Rb1dDSVE0dHdqVUE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "트럼프 \"금리 정책 제정신 아냐\"…Fed 인상 결정 비난",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzVkpmdjVtZS0xSGVwbFlOazZKbGFyaUg4ZkMzWWdhRzRyOWtxS0J5bGxNeHRKY3M3VFpkX0lzRXJ4bUhyamdtNWNYaE44YTVkRXQyOHNFTDVTdw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "JTBC",
+    "title": "놀란 건 미국도 마찬가지…반토막 난 비트코인, 0원 되나 [이슈가 머니]",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EMnlhTkpJMEV3enlaTzQwOUh0YWtZNzV2X0Q4ODlGMFlvd0dBU2dsaGtvSlU1eS1GUUxwYlV1VFJudWF5UTRLRFdkRm1TNUlXbE9LNQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 반도체발",
+    "press": "연합뉴스",
+    "title": "반도체발 급락에 코스피·코스닥, 잇단 서킷브레이커(종합2보)",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxMlJiazViblVJV1RkQm1wVmRMN3F2YWp5Q21fTHBZTTlGN0VoNm1PUGN0dkxCRE5wSDFBMDVVUTRJMHNMTmFkREN4eFVoT3NWTGxWM0dIMVZ3cknSAWBBVV95cUxPV3dRMDMzWlhmRU5xWC1CUGR1c2V3VVhROS1lX2lrMVpJWl9JWUVURXJVeFZqaElHNm5naWVnQ2xHUGpadGR1dC1jcktOVm1iMzlTUXRVX1BHWmZoV1hwakQ?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 Dow",
+    "press": "Finviz Market",
+    "title": "다우, S&P 500, 나스닥은 긍정적인 분위기로 힘든 한 주를 마무리할 것으로 보입니다.",
+    "sub_title": "Dow, S&P 500 and Nasdaq look to end a rough week on a positive note",
+    "link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-stubborn-november-inflation-fed-rate-hikes-ai-funding",
+    "impact": "📰 일반",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 Dow",
+    "press": "Finviz Market",
+    "title": "Dow, S&P 500 및 Nasdaq은 큰 손실 이후 조심스러운 출발을 보입니다.",
+    "sub_title": "Dow, S&P 500 and Nasdaq see cautious start after heavy losses",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5b3762d9-9763-4bac-8388-1256a9e0defb&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "민주당, 트럼프가 베네수엘라 석유자금을 어떻게 사용했는지 KPMG에 질문",
+    "sub_title": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
+    "link": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
+    "impact": "📰 일반",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "유가는 몇 달 만에 최저 수준으로 하락",
+    "sub_title": "Oil Prices Drop to Lowest Level in Months",
+    "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
+    "impact": "📰 일반",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "자유 시장 그룹은 신용 카드 이자율 상한제가 보상을 종료하고 신용 접근을 제한할 것이라고 경고합니다.",
+    "sub_title": "Free market groups warn credit card interest rate cap would end rewards and cut credit access",
+    "link": "https://foxbusiness.com/politics/free-market-groups-warn-credit-card-interest-rate-cap-would-end-rewards-cut-credit-access",
+    "impact": "📰 일반",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "자선 단체에 기부하면 올해 추가 보너스가 있습니다: 세금 공제",
+    "sub_title": "Donating to Charity Has an Added Bonus This Year: A Tax Deduction",
+    "link": "https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduction.html",
+    "impact": "📰 일반",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "사기꾼은 보험 대리인을 이용해 5천만 달러 규모의 폰지 사기를 판매했습니다.",
+    "sub_title": "A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme",
+    "link": "https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "'긴급' 상황에 처한 볼보 자동차, 회의를 위해 직원 소환, GP 보고서, 회사 이메일 인용",
+    "sub_title": "Volvo Cars in 'critical' situation, summons staff for meeting, GP reports, citing company email",
+    "link": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
+    "impact": "📰 일반",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "나쁜 소식의 꾸준한 북소리로 인해 주가 하락 구매자는 도망칩니다.",
+    "sub_title": "Stock Dip Buyers Flee as Steady Drumbeat of Bad News Takes Toll",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/stock-dip-buyers-flee-as-steady-drumbeat-of-bad-news-takes-toll",
+    "impact": "📰 일반",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "11%의 높은 수익률을 보이는 남동부 수자원 채권 판매가 드물게 지연될 예정",
+    "sub_title": "South East Water Bond Sale With High 11% Yield Faces Rare Delay",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/south-east-water-bond-sale-with-high-11-yield-faces-rare-delay",
+    "impact": "📰 일반",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "에너지 주식 하락, 유가 하락으로 인한 항공 랠리",
+    "sub_title": "Energy Stocks Slide, Airlines Rally as Oil Prices Dip",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil",
+    "impact": "📰 일반",
+    "time": "12/12 00:17"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "한국경제",
     "title": "머스크 \"데이터센터 부채 위기 이미 왔다\"…AI 생태계 위축 경고",
     "sub_title": "",
@@ -2828,175 +2998,5 @@
     "link": "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75",
     "impact": "📰 일반",
     "time": "12/10 21:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "경제 달력: 오전 8시 30분(동부 표준시) CPI 데이터",
-    "sub_title": "Economic calendar: CPI data at 8:30 a.m. Eastern",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2b6e2131-66eb-432f-b339-1121e7e86bda&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/10 21:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "의회, 중국 스파이 위험에 대해 황을 조사",
-    "sub_title": "Congress to grill Huang on China spy risks",
-    "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-huang-pressed-congress-chinese-110000372.html",
-    "impact": "📰 일반",
-    "time": "12/10 21:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "연준이 석탄 덩어리를 전달하다",
-    "sub_title": "Fed delivers lump of coal",
-    "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-10/",
-    "impact": "📰 일반",
-    "time": "12/10 21:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "푸틴 대통령, 흑해 공격으로 억제된 곡물 수출 재개",
-    "sub_title": "Putin Moves to Revive Grain Exports Curbed by Black Sea Attacks",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/putin-moves-to-revive-grain-exports-curbed-by-black-sea-attacks",
-    "impact": "📰 일반",
-    "time": "12/10 21:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "잃어버린 주식을 회수할 계절이다",
-    "sub_title": "’Tis the Season to Scoop Up Losing Stocks",
-    "link": "https://www.wsj.com/finance/stocks/tis-the-season-to-scoop-up-losing-stocks-368e1d70?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/10 21:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "푸틴, 러시아의 연료 부족이 심각해지지 않을 것이라고 주장",
-    "sub_title": "Putin Insists Russian Fuel Shortages Won’t Become Critical",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/putin-insists-russian-fuel-shortages-won-t-become-critical",
-    "impact": "📰 일반",
-    "time": "12/10 21:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "금융, 에너지주 하락으로 FTSE 100 하락",
-    "sub_title": "FTSE 100 slips as financials, energy stocks drag",
-    "link": "https://www.reuters.com/world/uk/ftse-100-slips-financials-energy-stocks-drag-2026-12-10/",
-    "impact": "📰 일반",
-    "time": "12/10 21:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "글로벌 신용 시장은 2027년 기록적인 부채 공급에 대비하고 있습니다",
-    "sub_title": "Global Credit Markets Are Bracing for Record Debt Supply in 2027",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/global-credit-markets-are-bracing-for-record-debt-supply-in-2027",
-    "impact": "📰 일반",
-    "time": "12/10 21:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "120억 달러 규모의 화웨이 AI 서버 분사 IPO로 인해 아부다비 자금이 횡재할 것으로 예상",
-    "sub_title": "Abu Dhabi Fund Set for Windfall From IPO of Huawei’s $12 Billion AI Server Spinoff",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/abu-dhabi-fund-set-for-windfall-on-ipo-of-huawei-s-12-billion-ai-server-spinoff",
-    "impact": "🔥 주요속보",
-    "time": "12/10 21:50"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "여수 석화 재편안 각사 이사회 의결…1호 구조재편 본격화",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yaWF6aFUyLUp5TDhhQmlJLWN2akpJbXAyRENORTVoNk9iMTdMbWV2VjNINE1MelVVRG5jckJSY3AzenFZd0RLcUVBbUI2UElrUlpoTVVCU05zdjg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 20:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "[단독] \"패션만 하지, 왜 뷰티에 손 대냐\" 올영-무신사 2년 전 그날 '공방'",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02RURZZHpmOUphZ2J2aHdxa2VZRWZNQXJLNVNmR1dkelA5MERwd2tIcThnbEFadUFSdndrb0lwaTNhUGs3b0U1azUxRExINmg3MEhwc21iMXBqQQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 20:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "머니투데이",
-    "title": "'최장 상승' 끝낸 서울 집값, 2주 연속 하락…강남·한강벨트 낙폭 확대",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwM29PZ1VJNUlKNnJiYVY4NnloYlczZnBZb2xhMHlVX0l1d1pJM0pQMUthSkp4dUVmMVhTcFdHVVNTaHR3c0R2U0t5N0VEbjU3c2s3eDlGc1RFdlAxTU5HNDhTVGRFSS00WUHSAW9BVV95cUxNN3dIYkhLc2Jhb0dLV0hScjBHZjVNeWtjTHJIVWRPR1ZEc3NYaXJlZWpHcE9BaG9YRzNvYUtwaE5sWk81RmZoM0hfWHpVeTBVejNVQmRGR3M0RU5kRzd6alRxNHp0T2dVYlB6X3dCdm8?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 20:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "머니투데이",
-    "title": "삼성·SK하이닉스 700조 벌면 뭐하나…기업에 갇힌 돈",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fYy01aHVRWTFCYzVyWTRMNV9Db2NMTDBmWnV2T0t4UFV2NkE4a3lRd1VEVWNPZDllVVRpXzYtWXNkbFlqLXMwLXRWcW1fUXluVnhkZFFTSWgyLUZuZ00tWnN2ZWNZWVVhSHZB0gFwQVVfeXFMTllLVFg5cVN4XzRvMDh0Tm1qbjZ2Ym5YVTZxM3lMbndOa3hPZFZMVG5OWDM3eVgwTkxldWdBZjRJeTl4cTYxTVlEQnRoRU5NWWNrblMyQmVlZ3RqN3BQdEdoTVlZdjktdUc0Q1ROOWpVZA?oc=5",
-    "impact": "📰 일반",
-    "time": "12/10 20:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 자이언트스텝",
-    "press": "Chosunbiz",
-    "title": "[특징주] 자이언트스텝, 삼성전자 AI 안경 출시 효과에 28%대 급등",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSzhjQ04yWG9pUXNvXy1MOGM1bjhHTHJsNlpYS1FTcnU0V1U1NXVWUzlwUkFQd3Y4WEROM21FaWRLQnh1QmRhcnExRkQxekdtemJZTDV6WU1fTk5xVUQ2b3FVazY3Q2t3bnFWdlFqNG1qUnR0ZlRqQUZ3c0JxNVo1cXVkLUZzRWYt0gGcAUFVX3lxTFBUR0NUX1ZjRGlSN0tYYmk4QTZaOXJEaDRlYjBLdllTVHNUQnZ0cUpYUEk4R0pROVpxZWdBYm9qQnBJdEx0RHRJUnQ5ZlItbXU3VEZfakpVR1VGQVUxaEJvX19IXzE4cUMyczlVLTJRQTh1TGl4aGEyS1ZUQlE0R1l5dzR5NWJhbkRWQUJRNmdhTERNWXBiejFiVUFrUQ?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/10 20:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Nvidia가 지원하는 Nscale이 데이터 센터 건설을 중단함에 따라 Anthropic과 446억 달러 규모의 AI 계약이 위태로워졌습니다.",
-    "sub_title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-    "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1",
-    "impact": "📰 일반",
-    "time": "12/10 20:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "연준의 새로운 골칫거리: 붕괴를 촉발하지 않고 호황을 진정시키다",
-    "sub_title": "The Fed’s New Headache: Cooling a Boom Without Triggering a Bust",
-    "link": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/10 20:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "엔비디아의 경고, 매파적인 연준의 감정 약화로 월스트리트 선물 하락",
-    "sub_title": "Wall St futures drop as Nvidia warning, hawkish Fed sap sentiment",
-    "link": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/",
-    "impact": "📰 일반",
-    "time": "12/10 20:12"
   }
 ]
