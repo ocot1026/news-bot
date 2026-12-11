@@ -1,6 +1,136 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmVHU2a3RJcHU1Y1cyMnlwbGwxbDJGbFlaVXhjaHVtb1FQOHBZa2lOUEtVQ3E5dWN4NEctVzJpZWNHMEZnYi1adGdfaXRXRzZSNldsUG5xWEoxNTV3R09Ma2J5eTl6Zw?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/12 08:33"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "대한민국 청와대",
+    "title": "‘하블리첵’ 체코 제1부총리 접견",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Vbm1jYXpFYUp3ay1WcEFNaDd3LWpEUHdiQ3Y4NzdwUDJtMnJOQzlGU0VuVkZHeWtOemREWEQzRGI2a3JKak5YV0xZNW5TNDF0MklIOVB1dGs3eVBIckR0R1RIYw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 08:33"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합뉴스TV",
+    "title": "최태원 \"금리 오르나\" 질문에 신현송 \"집무실에 호미 뒀다\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUNHp2ODlTWDBfNWdFSFlkMUlWdXp1N28talBtZ0hIcXBPSmdfVjZBd2plNy1VOGlNSS10bG5oYVdRaE5KRGZPVjVyc0pZb09vRDZ0V2hBNDQzcHB0WFA2eVZGT2RHZ1E?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 08:33"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 뉴욕증시",
+    "press": "뉴스핌",
+    "title": "뉴욕증시, 유가 급락에 숨 돌려 혼조…나스닥 1.09%↑",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RQmg0dl9xbGFWaWVVVTJPeUdLS0FsbTQwQnJpVkhndFpZZnJPaHF6SWpoUHJEQjV6ODVIekticlEtc3F1eW9Rblo2QmVIVVJlWGFMcGN1Z01jdzk5?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/12 08:33"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "Chosunbiz",
+    "title": "삼성 기술 빼돌려 SK하이닉스에 시연… 유출 사실은 숨겼다",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ0pNRzVLck13V0wtVDZ6amNKRWtMUnZZRG5hai1yZHFsVmhYTVNyQ21iVlpvajNMcDFKODRQY0pWSk1pSnRvMnAtSHFZMHpLaU1xbGVvMW9tRmp2cW04OC1sT1JmdWRoRlZxR0ZWMFFVeXJqNWRsVkIzWElEdk9KVHlNRdIBlwFBVV95cUxOdUJqLXF3ZUI5cTVlZE9UWEhNNzhJcEJBMDFicWpMRS1HS2tjcmVGZl9TVFNuRFljNGlWSTJPeDE5MUFTZjhPQi10YWNXZ2dWckpyUmFFcmI3cVRCSndEeTVsY2pkTGVBN0JhMFBiVTNvY3Myb0hhRWFFMHpQUzBlclowQzFtaUZ2eFRmRk5fNHZLOFZqbkM4?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 08:33"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "피치 “AI 부채 급증, 금융 시장 전반 손실 확산 위험”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0T1hSR1hQcXZ0MHpNOWliaDFKYS1TUVpIZXozaWo0U0xHclpYYUUtNWNiUW1PNk83bWF6V013LVYwU2MtalZDWFd4eXQ0TzVBN2t2MGliNjFXRDA?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 08:33"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Is the money in my 401(k) safe? What to know about Principal Financial lockdown.",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=83670c7f-2a90-4523-983e-ce0a2b36efc0&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/12 08:33"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8239a841-5c96-4afc-ae45-5050bc6db869&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/12 08:33"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "November inflation numbers were a step in the right direction: Goldman Sachs chief economist",
+    "sub_title": "",
+    "link": "https://www.foxbusiness.com/video/6409530162112",
+    "impact": "📰 일반",
+    "time": "12/12 08:33"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Seoul Economic Daily",
+    "title": "Oil Plunges 6% on Netanyahu Exit; Nasdaq Gains 1% on Bargain Hunting",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2FmdlpHWGIzY0VfNmtxRHkxeENkdlc2ZEZ1V2hpSXJuZDdLOHVyMUNGTFVHUWxrczBzLXZoNFd3N21oRVpYLW9RRmVzM2xmaTluX1pWc01hY0FIejA3QWRZT1RoQ0JhZXRKZHVnQ09pYUpnUENHUDBCNDNJMjRzTTA3b2Q5X3pKWTZTMzltdXVpYWhlc3pva3l3?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/12 08:33"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "연합인포맥스",
+    "title": "[도쿄증시-마감] FOMC 소화하며 상승…닛케이 장중 한때 6만선 회복",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLNG5KdFhVcVp5NXlEZ05wWXZ4Z1ZmdVhYNkRZM3BXZFlXSjV3UTFMNC1pdllzSzdyWGV5NTNoWEFsdnd3RFRaXzRBTUFNSzNhTGREYjR0aEFRWk1tS01SelZDY3p1c093c3B1RzBCU1M?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 08:33"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "뉴시스",
+    "title": "日닛케이, 사상 첫 6만3000선 돌파…기업 실적 기대에 훈풍",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85Njl1NjFJM2xlWGhQNHFHRm93aFYyeGtjNXQ3SFJfSUJUejBfSXdCcGhYbUlQSFpyNXBUUEdQMUpKWkFUeGFkZm5wcUtWc2FqT2xvbjNCMkVaWll1WmhHUtIBeEFVX3lxTE9UZk9yR0FtVEJFa05iOW5JeEV0TTBRNlBqLXJpb25oRlF4Vi1yaGxJQWVlLVFBT0Rxb084enlFSUpSRzg3UVZBdnVjT2oyUTZVTGVNVzFQUDVOejRQNHFURjRzYV9yeEdQWkxGZS1WU0lQNmw3bGYtQg?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/12 08:33"
+  },
+  {
+    "category": "EU",
+    "tag": "🇪🇺 유럽증시",
+    "press": "이코노뉴스",
+    "title": "유럽증시, 유럽증시 실적호조 등 영향 대부분 올라⋯독일 0.41%, 영국 0.25% 상승-이탈리아 0.27% 하락마감",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ySWlWVlg4LS14dTZtMURLZlQ5MkVoaGZwOVVvZXhiUG1ISl8xMms4NlN1ZndaTUhvRVFGNFpNdXBMalF5RThFeDVaS3FEUGNSMzBmc1FSUkRQWVpBanp2alE1cEVlT24wY0lTckhRbw?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/12 08:33"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 유가",
     "press": "연합인포맥스",
     "title": "[뉴욕증시-1보] 유가 급락 속 반도체株 반발 매수…필리 4% 급등 마감",
@@ -2868,135 +2998,5 @@
     "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
     "impact": "📰 일반",
     "time": "12/11 06:06"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Huang outlines new plan to stop Nvidia chip smuggling as he faces Congress again",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=99cbed6c-3a66-4302-b61b-06ab681e3990&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/11 06:06"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Dow down 1,400 in final hour as stocks plummet after CPI inflation data — live",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c7edcb2d-48a0-467a-ad56-14885966de36&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/11 06:06"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "AI Bust Would Hit Dollar Harder Than Dot-Com, Deutsche Bank Says",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/deutsche-bank-says-dollar-faces-faster-drop-on-ai-than-dot-com",
-    "impact": "📰 일반",
-    "time": "12/11 06:06"
-  },
-  {
-    "category": "CN",
-    "tag": "🇨🇳 중화권증시",
-    "press": "연합뉴스",
-    "title": "금융허브 홍콩 '중국화'의 역설…상장러시 속 지속성장은 물음표",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yV0VVU3pWZTRtd1JhOGhsZUhBZG5CTi1fWlpaY3lPUjRnU1R4Smh2TUlUTmo4eXdBM1VRWlNIR0dMdmh5eWdITDJlU0dYUmJhT1RsbXN2ck1BVkHSAWBBVV95cUxQaVlOLThmR2YwXzRQdXk2WW5COWdEXzM3aktKQjRxZGRiaG0zT0FzMFdrdWRZSG9adnI3N3RlTEFXQlBqeHlwejg4YVN2R3Rsc0Z2VTVLVFYtV3kyU25NNEw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 06:06"
-  },
-  {
-    "category": "EU",
-    "tag": "🇪🇺 유럽증시",
-    "press": "이투데이",
-    "title": "유럽증시, 美·이란 종전 훈풍 이어지며 상승 마감…스톡스600 0.25%↑",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RNUpJZDhicjF3U24yRTB2bk5LZ3J5eWFLUTAwM3BBYTQxdnp6MGFoeFlxcEw0SVRUZGJFak5UVzNFQTVrWURhTDR5Ul9jRnJqRnJPVg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 06:06"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "美 CPI 발표 후 페드워치서 내년 1월 25bp 인상 확률 80% 돌파",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuTno3Xzl2RDh2ZDkyQlBmLVJreW5DNkk2UTZsOXp4T2doTVZUcXAwSy13cThyMG1kNzJDeXdsWXhveE9HV01rN2RFQVk0Z3lGQVhnTWZ1S2ItaTloMW1Mb2l2NS1IOUpab2JZdEhTdXU?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 04:50"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스",
-    "title": "[르포] 무인기 만들고 전투기 정비…대한항공 항공우주사업 핵심 가보니",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OelVfM051NkZqNTJZR2k3NlVNM3l3Z290WkRGZXJqMXhKUDNXTnk5WjQ5cUIyeC1pSFNBenhUdkVQM2pTSkE1RzlRdW5INzFiYXpZTGlBbjRwZ0nSAWBBVV95cUxQYjdONFhKQmlIYXZqaEtPS2xEN21kd3EwcnFONzFKS1dKWlk5dWF1cVFnVENkeWhFdGRiU2NfSEp2TFA3M0lpZzFjcEZQZTAzaUs0blJ1Z3ZqN2UyVVNFZ0k?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 04:50"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "젠슨 황, 하원 비공개 증언 출석해 \"보안 판단 미숙\" 사과",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNeWJUeG5pUHBIMEg5TEpJYVN6SkFaaDhHY3JmZElsVG1CNlBsbTNzTWRmejB3ZFRpSXA0am9RNkNpZjVoQW5JTUFZRXdTem9BeXRIMExwQ3ZXVnM2VGc3ZG5UbWVMV0k1T3dIdlVURDk?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 04:50"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "코스피, 예견된 미국 기준금리 인상에 '선방'‥1.7% 상승 5,300선서 마감",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YTkZVVXNMZzBvTktMTzRhbVhlbTJvWlFoVXZDNXZfclNfMlBiYXJ0dHJSaVhJTmZHTG9GY2tPODJxOFp2c29JMTZMeDh5cjZ1ekI4YXVJLTJKckRfOHBYak5kcVo2MmxBZXBOQzdyeGlNV0lU0gF0QVVfeXFMUHJOclhwTnJtS01RaEREZUlrdE42MTBXQ0E2VmRRLXZ3Y1BBNE1ySlpxdmVGM0ZwZW9EU2dfbTZibmNzc1NPdGVELUswY1dqc3hyZ0xiNTBqZ3l4MkZXT0hnTlVPQWhQVW1GcnprQmR6VVBKelo?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 04:50"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "JTBC",
-    "title": "\"헬멧 벗고, 화물칸 타\" 폭발…배달기사 집단행동 나섰다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wbGdRY3JSUFR1bFZ3cTBVbzRPVEE5V2Q0MmtqWXZFYy1iYXZZYlZvalF0dzgtOVFNZlpoREt5TC0tTXpacnZnNkF2R0NVLXpRM1VYSQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 04:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Anthropic의 Dario Amodei는 Time의 '올해의 인물'이자 이제 AI의 얼굴입니다.",
-    "sub_title": "Anthropic's Dario Amodei is Time’s ‘Person of the Year’ — and now the face of AI",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=942e6509-b7dc-4c11-979e-e745180ab55c&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/11 04:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "주정부 실업 수당 시스템이 사이버 공격을 당했습니다.",
-    "sub_title": "State Unemployment Benefits Systems Hit in Cyberattack",
-    "link": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
-    "impact": "📰 일반",
-    "time": "12/11 04:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "엔비디아 CEO, AI 칩 수출 판매 전면 개편 계획",
-    "sub_title": "Nvidia CEO lays out sweeping overhaul to AI chip export sales",
-    "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html",
-    "impact": "📰 일반",
-    "time": "12/11 04:50"
   }
 ]
