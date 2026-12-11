@@ -2,6 +2,106 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "빌 게이츠 \"AI 해킹 매주 터질 것…백악관의 젠슨 황 개입 이례적\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41UldCamNqTVhiVDNWNHk5c3VKRnJlUWwtRWdZWllfczM2RnpYRDF5MlRHTWctS1VibWpqTllmVVAxSWhpUEpPSU8ybkIyRXN5NmJJNVJ2cnlvbnpuaWhCN2oyMzR4ZzJmX0NENkpWalo?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 04:57"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "JTBC",
+    "title": "배달원은 거절하면 페널티, 경비원은 못 막으면 경위서…'천룡인 아파트'가 만든 생존싸움 / 풀버전",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xOXBYZk92UGNsRkt5RVcxclVkSGVKbW93S3FVVVhkM1ZvQ001d1JxMUlCWHlSNkx2OThtcnV1OXNGTnk0UFh5bDZqc3pGMmd5azc2Zw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 04:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "메릴랜드주, 실업 시스템에 대한 사이버 공격으로 비상사태 선포",
+    "sub_title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+    "link": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+    "impact": "📰 일반",
+    "time": "12/12 04:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Giant 401(k) 제공업체의 기술 중단으로 인해 9일 동안 고객 액세스가 차단되었습니다.",
+    "sub_title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
+    "link": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/12 04:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "상원이 주요 투표를 통과시켜 의회가 폐쇄를 방지할 수 있도록 했습니다.",
+    "sub_title": "Senate passes key vote, putting Congress on track to avert a shutdown",
+    "link": "https://finance.yahoo.com/economy/policy/article/washington-is-on-track-to-avert-a-midnight-shutdown-as-the-senate-overcomes-a-key-procedural-hurdle-180707051.html",
+    "impact": "📰 일반",
+    "time": "12/12 04:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "캐나다, 자동차 제조업체에 나방 공장에 돈을 지불하고 트럼프가 떠날 때까지 근로자 유지",
+    "sub_title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+    "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+    "impact": "📰 일반",
+    "time": "12/12 04:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "엔화는 개입 위험에 대한 전략가들의 깃발 근처에 맴돌고 있습니다.",
+    "sub_title": "Yen Hovers Near Levels Strategists Flag for Intervention Risks",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/yen-hovers-near-levels-strategists-flag-for-intervention-risks",
+    "impact": "📰 일반",
+    "time": "12/12 04:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "알고 트레이더(Algo Traders)는 거래가 얇아지면서 원유 시장의 약세 분위기를 증폭시킵니다.",
+    "sub_title": "Algo Traders Amplify Bearish Mood in Oil Market as Trading Thins",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/algo-traders-amplify-bearish-mood-in-oil-market-as-trading-thins",
+    "impact": "📰 일반",
+    "time": "12/12 04:57"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "미국, 중국 영향력에 대응하기 위해 라틴 아메리카 기술 기금 지원",
+    "sub_title": "US Backs Latin America Tech Fund to Counter Chinese Influence",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-backs-latin-america-tech-fund-to-counter-chinese-influence",
+    "impact": "📰 일반",
+    "time": "12/12 04:57"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "블록미디어",
+    "title": "일본 SBI, 엑스알피 비축 기업 투자서 57% 손실⋯에버노스 주가 급락",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CWVhrd3ZnZ1hTQ1U4a3RPbzF2X1JqdzNRVmFVMndKNUQwcnFLU1pybHRDc1lLRTg1LXRuOUltcmdmOXNsQkhhbUZGdDdnRjdpM1d2ZmVRRWE?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/12 04:57"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "한겨레",
     "title": "‘이해욱 갑질’ 제보 46건…“지하주차장 책상 놓고 근무” “개XX야”",
     "sub_title": "",
@@ -2896,106 +2996,6 @@
     "title": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16ZWRHS3dERGloTEdlMGdsUXRGa3RHendOa3Z2RW05SUxHc21rb1dHeXA3TThadmFNbDdEd2Y3R2pNczkzeHdDUlN0cXUtZjR5RDdXQ0U4MU01bUXSAWBBVV95cUxNa2RVcHB1bU9WMWtPUzQ5OVRSN2dqdnNlSmtvcGEyZ19nOWtaUkhzLWsya2RUWFBFcUFHRWw3Z3R3SDk2Z0RkWU1kcWpKbzBBQVFNd1ZTV0ZPRTBmdzRaZ1k?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 01:34"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 엠비디",
-    "press": "전자신문",
-    "title": "[ET특징주] 엠비디, 코스닥 상장 첫날 주가 27% 급락",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jZUlwN0lRWGJHYU5BRHBSVGFpdHAwZTlUUklPNDUwNjNFLVRtN1ZvTDRRMVBkelAyRGxmU3lCcmxsdy1fYXFYYTlROUZwQQ?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/11 01:34"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내",
-    "press": "스페셜타임스",
-    "title": "국내 주가지수 급락 속 유가증권·코스닥 시장 매도 사이드카 동반 발동",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1eUJzV0ZMN2xpR0tJTTQzNUwxd3Z4S1Z2bUlaU3ZVYXgyNzBHM2ZCVGh3RHRUeFdCYkQwMG1xd21WSTk2U0d0YURRakdYdkRpcHAyQXpob0cyWnVGd0lVN1V4TFNWQXQ2T0tMQjFLV0pwY1E?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/11 01:34"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "US inflation remains high, but lower gasoline prices offer some relief",
-    "sub_title": "",
-    "link": "https://www.reuters.com/business/lower-gasoline-prices-likely-provided-some-relief-us-inflation-november-2026-12-10/",
-    "impact": "📰 일반",
-    "time": "12/11 01:34"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Stocks slide amid persistent inflation, Huang's congressional hearing in focus",
-    "sub_title": "",
-    "link": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
-    "impact": "📰 일반",
-    "time": "12/11 01:34"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "November CPI report: Gas got cheaper but inflation trend still looks 'worrying'",
-    "sub_title": "",
-    "link": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-inflation-trend-still-looks-worrying-141115511.html",
-    "impact": "📰 일반",
-    "time": "12/11 01:34"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "See the Designs for JPMorgan’s Pyramid-Shaped London Skyscraper",
-    "sub_title": "",
-    "link": "https://www.wsj.com/finance/banking/see-the-designs-for-jpmorgans-pyramid-shaped-london-skyscraper-1ae8baf9?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/11 01:34"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Dutch Treasury Warns Hedge Funds Pose Financial Stability Risks",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/dutch-treasury-warns-hedge-funds-holding-more-government-bonds-risk-stability",
-    "impact": "📰 일반",
-    "time": "12/11 01:34"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "The Fed Is Set to Finalize Bank Capital Rules Over Rare Dissent",
-    "sub_title": "",
-    "link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/11 01:34"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Wall Street Split on Fed Restarting Reserve Management Purchases",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/wall-street-split-on-fed-restarting-reserve-management-purchases",
-    "impact": "📰 일반",
-    "time": "12/11 01:34"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Coinbase Moves to Shield Clients’ Bitcoin From Quantum Threat",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/coinbase-moves-to-shield-clients-bitcoin-from-quantum-threat",
     "impact": "📰 일반",
     "time": "12/11 01:34"
   }
