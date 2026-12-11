@@ -2,6 +2,86 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "Chosunbiz",
+    "title": "삼성 기술 빼돌려 SK하이닉스에 시연… 유출 사실은 숨겼다",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ0pNRzVLck13V0wtVDZ6amNKRWtMUnZZRG5hai1yZHFsVmhYTVNyQ21iVlpvajNMcDFKODRQY0pWSk1pSnRvMnAtSHFZMHpLaU1xbGVvMW9tRmp2cW04OC1sT1JmdWRoRlZxR0ZWMFFVeXJqNWRsVkIzWElEdk9KVHlNRdIBlwFBVV95cUxOdUJqLXF3ZUI5cTVlZE9UWEhNNzhJcEJBMDFicWpMRS1HS2tjcmVGZl9TVFNuRFljNGlWSTJPeDE5MUFTZjhPQi10YWNXZ2dWckpyUmFFcmI3cVRCSndEeTVsY2pkTGVBN0JhMFBiVTNvY3Myb0hhRWFFMHpQUzBlclowQzFtaUZ2eFRmRk5fNHZLOFZqbkM4?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 06:05"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "조선일보",
+    "title": "엔비디아·하이닉스 질주는 언제까지?… 데이터센터 병목의 진실",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUno5Q1NxMF9hTDRkb1N0ZklMVnNSVlhmWnJHRjcwTlI3aUtFakxtaGtLWVJ5Sk1wQlZFSFQxa0lNNUNiVWtTSmNpT3FGc2t0WHA1SzdLODBmZl9KNUxQelhCejJqV1hEUzNJSDduRE44TmFzMTBQR1NaRjVzbjF6aTFjRQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 06:05"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "중앙일보",
+    "title": "“입주민은 명품 아닌 듯”…청담 아파트 앞 배달기사들, 무슨일",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54RHM0OVNZd050bmlNTXEwU2dIQmU0bk9TZnVKWV9GWnp2N0MtS2tNZUdaU2M4UDdCbER1ZTV3TkRnN3Q1Q0FMN0FPazJzMm9Gb3VxWmtR?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 06:05"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Nasdaq ends sharply higher, Dow sheds 150 points as stocks cap off volatile week",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=69088353-7676-4c75-baa4-802d0eedbe06&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/12 06:05"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Nvidia’s Jensen Huang frustrates Congress again. Could Washington oust him?",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0f13bfc7-fe72-4225-8c28-ca68d4071f33&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/12 06:05"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Inside the Tumult at New York Public Radio",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
+    "impact": "📰 일반",
+    "time": "12/12 06:05"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Revlon Wraps Up $1.5 Billion Loan at One of Year’s Highest Rates",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/revlon-wraps-up-1-5-billion-loan-at-one-of-year-s-highest-rates",
+    "impact": "📰 일반",
+    "time": "12/12 06:05"
+  },
+  {
+    "category": "EU",
+    "tag": "🇪🇺 유럽증시",
+    "press": "토큰포스트",
+    "title": "유럽 증시, 스톡스600 하루 1.3% 하락",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EVUZsbGNIc1FENWJ2UmtBU2dqNWJ3d3BSX1c0RzBDSW9JeUtvRkJkZ2lfXzQ0QkdCSlIydlN4bHloZGowNTEtS3ZDVmJDTGVDeXZqUWFrWXRQOEnSAVtBVV95cUxPRFVGbGxjSHNRRDVidlJrQVNnajVid3dwUl9XNEcwQ0lvSXlLb0ZCZGdpX180NEJHQkpSMnZTeGx5aGRqMDUxLUt2Q1ZiQ0xlQ3l2alFha1l0UDhJ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 06:05"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "연합인포맥스",
     "title": "빌 게이츠 \"AI 해킹 매주 터질 것…백악관의 젠슨 황 개입 이례적\"",
     "sub_title": "",
@@ -2918,85 +2998,5 @@
     "link": "https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html",
     "impact": "📰 일반",
     "time": "12/11 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Dow drops 1,000 points, S&P 500 and Nasdaq skid: live updates",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5f955e1d-2f4c-4b31-9b82-94a15a8092a4&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/11 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Dollar Rises to 20-Month High as CPI Cements Rate-Hike Bets",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets",
-    "impact": "📰 일반",
-    "time": "12/11 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Wall Street’s Arms Race for Leveraged Funds Enters a New Era",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/wall-street-s-arms-race-for-leveraged-funds-enters-a-new-era",
-    "impact": "📰 일반",
-    "time": "12/11 03:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "대한항공 '세계 유일'로 만든 항공우주사업…매출 1조 목표 정조준",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10a3RheEhJZEUyaVlFYjJjRmN6RTVxQkdjQzU1YmdTcGJXeFp3dTYtMGJDaVlvSHBYZWoweE5VeFdDN1J4TnZQNFdrVG4wV0FMT3ItdldISW9LelRDQ2NtQmdwYzdXLUxLRGk2NkJJQW8?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 01:34"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 배터리협회",
-    "press": "머니투데이",
-    "title": "배터리협회, 연구비 부정사용 등 비위행위 적발…\"엄정 조치\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WcDBnT1JmY2RhQm9SbnJFZlNOYmhYYnd6eFBqbVNGeUJXSndrT0FkbThDZEJZOEtXLU1Sb21NTWJ5OTBFSVlKcU14aklkeE1iNnJSWHpwb1pqdEw3Y2FTMGRzSjlPc3lKX3poVtIBckFVX3lxTFBRRENfSVJMX0VNaFg1SF8zdkZzWDJnTzV0RmdZeG5jV25KMlZwUVVOZi1zajU2QWQxcGw1N01sWnRsenRPQWNxSWRPejVrNEtjdDNGcmtoMzZiNllXWHRBZzZJdXhlX1FldmdhaERDRDdjZw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 01:34"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "조선일보",
-    "title": "서울 아파트값 2주 연속 하락… 전셋값은 오름 폭 커져",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUthUWJtUFoxYi1ZNkxTSUtjR2pZUC10bGstYlNQejZWUkpaaVdkYUR4dFg2TUMzeVF2cllqR05oaG52RHBjcHRlNjYxSnFhTF9ENXRGVFc4MWR2dHVEUzdJVGVBTmFlWDdianVnZzFhSDIxeTZnMmtxbHFockkyUVhtTDFCOVVM?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 01:34"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 IBM",
-    "press": "연합인포맥스",
-    "title": "IBM, 양자·PQC 역량 부각…BoA \"2027년 매출 성장 1%p 추가 기여\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvMTJOMXpZTnJNZDdoc2lsWlozOVVFOU5DdWp0QVZKSEtoY1Q2VE5jQUlvOGQtN3ZUX1lsbS1maDJja3dFR0FSQ3c2NXNCOGVuRDJMZlV4RDhBVkp6QlRZRXB6N2pwejFPV1p4UmtMcUnSAXRBVV95cUxNWWNyajVGSk0za3JuYUEwNUdPM3ktSHRHM2tfY0hlTzFCY3FYc3p5ZlZCSjRaR29HTFVRUWdUSzVFV3BPWTFpZnhNeXdTZDVhYlAyWTEzUjh3VXhtR2prTzJDV3VIWkgxUGJacG9yTzZkdW1BdA?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 01:34"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스",
-    "title": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16ZWRHS3dERGloTEdlMGdsUXRGa3RHendOa3Z2RW05SUxHc21rb1dHeXA3TThadmFNbDdEd2Y3R2pNczkzeHdDUlN0cXUtZjR5RDdXQ0U4MU01bUXSAWBBVV95cUxNa2RVcHB1bU9WMWtPUzQ5OVRSN2dqdnNlSmtvcGEyZ19nOWtaUkhzLWsya2RUWFBFcUFHRWw3Z3R3SDk2Z0RkWU1kcWpKbzBBQVFNd1ZTV0ZPRTBmdzRaZ1k?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 01:34"
   }
 ]
