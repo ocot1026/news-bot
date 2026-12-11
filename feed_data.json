@@ -1,6 +1,136 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 유가",
+    "press": "연합인포맥스",
+    "title": "[뉴욕증시-1보] 유가 급락 속 반도체株 반발 매수…필리 4% 급등 마감",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vRW01cjl1RU84SDQ4d2lIc29hbG5UQ3V5RW15TUxPWW0yeTRJWGllV2hiOEZuaC1ueHMxVEZTQkpFaUJXcnlPcm5MZlFJYUE0SkFBcHRhZ0Z2dTFpWVdIUzYtQ0hfaHRFTmZlTnhQTW8?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/12 07:19"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "매일경제",
+    "title": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KUnNMalNYdFRGZHBIR2xubHNVeG41ZVBPby10cjdLaVNRZy1XR2pSSEVIWmFVX2VRSFRZLUZGaUFSRzJRRXZuNlAyUXhmTVMwVEE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 07:19"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "MBC 뉴스",
+    "title": "네타냐후 퇴진에 국제유가 6% 안팎 급락‥8월 초 이후 최저",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UWllkUkdKR1RJS1hjUHlrX2xFY2FjNGZqWHFzdXJjbU9DaDdHZUlKQk9DUXZTc3MzZFpVVHd2SjNNR0F3bEJWWDloNWdDQnlxSXEyQXdMWFVhcGxDX25wWGZ3aUxBMS14cktGRFVMRG1nRFcxMFHSAXZBVV95cUxONDNrYXhldERpOGZaQkJXeENHSW1VVXdEOG56cmJiZTh1eUxmczJwM0JuaExPUkljNGhxNkhfMjctbjM4d0xsWWFmSUZUd245dnVjSFpoZzMwYlJyQ3Fad1p5bHVaaktFR3JOT1JNcy1lX2RaLVNn?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/12 07:19"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "월스트리트 규제 당국은 GameStop 이후 공매도 공개 규칙에 대한 변경 사항을 발표했습니다.",
+    "sub_title": "Wall Street regulator rolls out changes to post-GameStop short-selling disclosure rules",
+    "link": "https://www.reuters.com/legal/government/wall-street-regulator-rolls-out-changes-post-gamestop-short-selling-disclosure-2026-12-11/",
+    "impact": "📰 일반",
+    "time": "12/12 07:19"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "투자자들이 안도감과 두려움 사이를 오가면서 10년 만기 국채 수익률이 빠르게 하락하고 있습니다.",
+    "sub_title": "10-year Treasury yield is falling fast as investors flip between relief and fear",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f16e096b-e957-4ea4-a4a6-71b5f109bacd&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/12 07:19"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Jensen Huang은 보안 허가가 있는지 확신할 수 없었습니다. 그게 어떻게 가능합니까?",
+    "sub_title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/12 07:19"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "리사 쿡의 변호사들은 백악관이 그녀를 기소할 기반을 마련하고 있다고 말했습니다.",
+    "sub_title": "Lisa Cook's lawyers say White House is laying groundwork to prosecute her",
+    "link": "https://finance.yahoo.com/economy/policy/article/lisa-cooks-lawyers-say-white-house-is-laying-groundwork-to-prosecute-her-172923640.html",
+    "impact": "📰 일반",
+    "time": "12/12 07:19"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Nvidia의 Jensen Huang이 의회를 다시 좌절시켰습니다. 워싱턴이 그를 축출할 수 있는 방법이 있나요?",
+    "sub_title": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
+    "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00",
+    "impact": "📰 일반",
+    "time": "12/12 07:19"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "주식은 큰 폭락 이후 안정됩니다",
+    "sub_title": "Stocks Stabilize After Big Drop",
+    "link": "https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/12 07:19"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "5월 23일 거래가 시작된 이후 밤새 가장 많이 거래된 S&P 500 주식 5개",
+    "sub_title": "The 5 most traded S&P 500 stocks during overnight hours since 23/5 trading began",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=aba39e6b-dc6f-4859-975d-34f37a4948fb&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/12 07:19"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "라이언에어(Ryanair), 데이터 침해로 50만 명의 승객에게 영향을 미쳤다고 보고",
+    "sub_title": "Ryanair reports data breach, affecting half a million passengers",
+    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/12 07:19"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Fed, 연말을 염두에두고 준비금 관리 구매 재개",
+    "sub_title": "Fed Restarts Reserve Management Buying With Eye on Year-End",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/fed-starts-reserve-management-buying-for-first-time-since-august",
+    "impact": "📰 일반",
+    "time": "12/12 07:19"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "나스닥은 급등세, 다우지수는 힘든 한 주를 더 높게 마감할 것을 목표로 하여 상승세를 포기했습니다.",
+    "sub_title": "Nasdaq up sharply, Dow gives up gains as stocks aim to end rough week higher",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=708f3cc9-a307-4573-a564-c287d7c3898f&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/12 07:19"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "Chosunbiz",
     "title": "삼성 기술 빼돌려 SK하이닉스에 시연… 유출 사실은 숨겼다",
@@ -2868,135 +2998,5 @@
     "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html",
     "impact": "📰 일반",
     "time": "12/11 04:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "인플레이션 우려와 AI로 인해 미국 주식이 하락했습니다. 풀백",
-    "sub_title": "U.S. Stocks Slide on Inflation Fears and A.I. Pullback",
-    "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
-    "impact": "📰 일반",
-    "time": "12/11 04:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "트럼프, 케빈 워시 연준의장 \"이사직 맡길 원하지 않는다\"",
-    "sub_title": "Trump says Fed Chair Kevin Warsh 'doesn't want to take on the board'",
-    "link": "https://www.foxbusiness.com/video/6409522351112",
-    "impact": "📰 일반",
-    "time": "12/11 04:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "다리오 아모데이(Dario Amodei)가 승자로 밝혀진 후 예측 시장은 '올해의 인물'로 떠오릅니다.",
-    "sub_title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-    "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-    "impact": "📰 일반",
-    "time": "12/11 04:50"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "베네수엘라의 2,380억 달러 부채 더미가 채권 상승을 위협하고 있습니다",
-    "sub_title": "Venezuela’s $238 Billion Debt Pile Looms Over Wild Bond Rally",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/venezuela-s-238-billion-debt-pile-looms-over-wild-bond-rally",
-    "impact": "📰 일반",
-    "time": "12/11 04:50"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "경향신문",
-    "title": "미군 전투기 수명 20년 늘리고 무인기 만들고···대한항공 부산 테크센터 가보니",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqZFdUdEt3QWdUb0M4enZrdTdQTWlnWVIxUUYzQ21EYzBTQXFWTWhwZF9sVnpJYmQ1VGRKdkMyN19naVAweF9iTjlleDBxZE5vOW44aGdWRnVUZw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 03:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "美 11월 CPI 전년비 3.7%, 예상치 부합…근원 CPI 2.9%로 컨센서스 동일(상보)",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CTWRZdnJmODNidnAzVUZ6aGt4Y1RlSlhfcFlRcEhmUVZzaXFCNDBXcEVQaU9zRHk0Wjg3OXpvdlduWFFYTFhtZ2NLWGpxQ1FSRmhiUTFJcldVS2lVa09Xb1laYnRUeVJ6WTE1RUdmdnM?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 03:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "NHKニュース",
-    "title": "미국 엔비디아 황 CEO의 연간 기본급 1달러로 감액 공표",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Bcm9UVERrTkd0R2dMZ19aZGp6RFpWS2xHNHNQNE4zdW1jMWNXS2RVN1BjU0o5OGY3a3c3LURZU2ZzNHlHLXVDbnBnNjk2QnQtMi1nQkFmTDZQLXpmVUZ1djVLMEdfSjQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 03:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "금융 당국, 고액 주담대 문턱 높인다‥위험 가중치 최대 4배 적용",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzN04zOTE0aUxza3RKdjMtd1k1ZDM0Q0J5YUh0cnBnV3BIWENUaDZhMExsM1hEZHNsMWoyRWYyalV5cVRRczVBSHdvbDRpMTRpSG1hZUJEUklzSzEyMTh6V2NqSkZtQ2hQRFNZalpOQ1BsN3Yt0gF0QVVfeXFMTUJEa25aUVBrd1lnRlhsV3FDZFNwRm1UQTYwQk1LWWo2c1BJX05paDljUXBVSDBiLVEzTUdOTXdnSkFHNkFpajJTOEF5V0h4ZXJXQWpVZ2hKeFRaRlJiYnpFcUxidUViRndPNkJjLUdiZTRZcUk?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 03:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 AMRO",
-    "press": "뉴데일리 경제",
-    "title": "AMRO, 내년 韓 성장률 2.7→4.0% 상향 … 반도체 의존 성장은 경고",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4ySm40dDlmWkNNak9KbHhpSDh3VjcwalJkWVlyUF9scms5a1hsXzJLSW9CczY0T3ZYTGpTQ1RCVnM2d0duNFJnN0U1V1BiNzM0RzFNNEkxQzBjYkVqY0V6TXJFWVJTYldMMmN3YmhXWGNjRXlvTkdIdm5nMNIBgAFBVV95cUxNVU1ZUGNBQ3hPU0ZTNV9ITjZldjg2YWpzV1BSaEZVX2R5TXBmUC1XWVhQNGZLOS1KUTNIS0tnZC1WQXl1YzJ0VjVEWk43b1U3SXVNQ1dOazBCQ1ZqM0hQbTVVZFg3SDVEeGFTNmNYUWJiLUUtemlGTTdJOVVDZ0V6Yg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-resesrve.html",
-    "impact": "📰 일반",
-    "time": "12/11 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Has Nvidia hit ‘peak negativity’? Wall Street is divided as 10-Q bares risks.",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c560b17b-1c52-414e-a719-7ebbe9d353fb&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/11 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Inflation Eased in November, but Price Increases Remain Widespread",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/10/business/economy/heres-the-latest.html",
-    "impact": "📰 일반",
-    "time": "12/11 03:12"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Hogan Lovells and Cahill Gordon Merge as Big Law Consolidates Further",
-    "sub_title": "",
-    "link": "https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html",
-    "impact": "📰 일반",
-    "time": "12/11 03:12"
   }
 ]
