@@ -1,6 +1,46 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "환율은 내렸는데 점심값은 왜 그대로일까",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85ZTg3NVA4cXJSVUE4ZkJ5THNCbkNkYkJWZzdDcTdSU2loRDVXRFJ5WEhWZTI2LWliTW11Ym1kb2l0MU9FQkYzUlg2Nmk5Sm1GR3Y5NmIxZTVyM3J6THVJMU43aWttM2M4eUZIMXJndGTSAXRBVV95cUxNdWxCVGYxN3pCTkx0MWpDX1MxYUxqcUwtVTlyUlU4elczNW5NWi0wTl9aOHlOR3RobnFDTEdXNENlTGZ2YU5XdHRYQnU3SmxrZGdGRzBnb19BWDNlNmo4UThOS051QVlld0p4Ni1oVlFMb2lYaw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 06:46"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합뉴스",
+    "title": "국토장관 \"서울 주택시장 아직 안정 아냐…공급속도 획기적으로\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nenFUd3JKdlRZVXh3cE5wa2FTQTRrQVpyY0FacE9QVEtmZmFESHM3LTB6WkJ4YzlFczNySDV4ZUJiWVFqRTBvMGsxZFp2a051UXd3LURGZ1RMREHSAWBBVV95cUxNT0FDTE1MeUJvN1Vxb2tySTQzYWlJcWZDOGR2aHNhSlFXc2JBVmNxX1p5UHpFU3FLckN0MUZGVDRMRW9EZ1FJc1FZQVZmUDZXZy1xMGM1SUQzNGxReDRGVlk?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 06:46"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합뉴스",
+    "title": "\"비트코인 3만달러 초반 하락도 가능\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fRzVEbVdobEFkaFZoLWs4LWFDSGNsMW9TSGc4UEc0SnRjYW5JeThYUERqb3dqNzk3QkVwWHJTSUItdjJnUmhQRG9yT3FhZWVQVzdxblNDYWVUYjTSAWBBVV95cUxQNTZ3X2hUYVpQYWoxdHZLbzkyY2g0MUpPMUk0bGN0WmNSOG1IY0M1YjF1eUhFeHFqdmhrMTR2OUEtbS15ZzRpV2dFSGxONnBjS2F5d1QzcW10YkFvRlQyZGk?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 06:46"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Seoul Economic Daily",
+    "title": "Wall Street Rushes to Issue Margin Calls as AI Stocks Plunge",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQblB3bU1IbEZoa2FhdEZ0SEFUQWdRMExpRFNjNWJ3SHUtcDNkS0F1WlE5d1Z1QjNzS2ZMcG0yaW9ocURTbVNqeElxeFpYQ2tPLXNHT2REQlY3NDZPM29fWDBhcmRlcFNtcEdBREhqRUcxdFpUUXFwazdwQ0lUMUNPRUtjamtrQ2RkVDhiN3RCNzhQWmtSdUtfV3F3cXhORmt5?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/13 06:46"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 롯데온",
     "press": "매일일보",
     "title": "롯데온, 개인정보 유출 고객에 재차 사과…개인통관고유번호도 유출 가능성",
@@ -2957,46 +2997,6 @@
     "sub_title": "Japan Bonds Rally as AI-Driven Stock Selloff Spurs Haven Demand",
     "link": "https://www.bloomberg.com/news/articles/2026-12-11/japan-bonds-rally-as-ai-driven-stock-selloff-spurs-haven-demand",
     "impact": "📰 일반",
-    "time": "12/11 17:41"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "철광석, 중국 철강 수요 약세로 3주 최저치로 하락",
-    "sub_title": "Iron Ore Slumps to Three-Week Low on Weak China Steel Demand",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/iron-ore-slumps-to-three-week-low-on-weak-china-steel-demand",
-    "impact": "📰 일반",
-    "time": "12/11 17:41"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "브라질의 부채 비용이 3% 미만으로 감소, Fortescue는 Panda Bonds의 매력을 보여줍니다.",
-    "sub_title": "Sub-3% Debt Costs for Brazil, Fortescue Show Panda Bonds’ Appeal",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/sub-3-debt-costs-for-brazil-fortescue-show-panda-bonds-appeal",
-    "impact": "📰 일반",
-    "time": "12/11 17:41"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 Taiwan",
-    "press": "Finviz Market",
-    "title": "AI 불안이 심화되면서 대만과 한국 주식이 아시아 지역의 기술 대패를 주도",
-    "sub_title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen",
-    "impact": "📰 일반",
-    "time": "12/11 17:41"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "KB Think",
-    "title": "[도쿄증시-마감] 미국발 AI 투자 불안에 닛케이 4% 가까이 급락",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvdlM5Vk5yUWRTVm1BVmM0ZUozSGs5TFYxWVppOGhUY0JpOHh1WEtFSjBlbFFFZlIyR09MREg0aGY2QXJiMEdieTdfUE90WDZOWi1LSjBQRVdXQlJiYVNXTWJmenVTZ1RMd21XYjFoUFdUZw?oc=5",
-    "impact": "🔥 주요속보",
     "time": "12/11 17:41"
   }
 ]
