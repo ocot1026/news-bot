@@ -2,6 +2,106 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "아이들 장난감까지 싹쓸이…어른들의 씁쓸한 '해피밀 쟁탈전' [권용훈의 트렌드워치]",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Oc3ZuUEh6cWpSSVYzLXVHSi1XODJSVEtteHdfVWhVQ0ZEdUw2Y2U0YmJodzdMU3hySWZYeEtLY3h4Vm5KQ1NQb2w2ZGc0SmxHb3ZTNkNlM0ZyZw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 19:41"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "한겨레",
+    "title": "이재용 딸 이원주, 구글 입사…데이터 사이언티스트로",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fN1hrcEVqMV90bzVOQUVnY2F1WVhPV0x5aFNkR0NOZWxqQWFyVHpvMlN0R2VyRjdzbF90VUxNYmVBdWQzeVhXblVjZ1FEZUxQeFE0VG9aLUZjb1RnX0ZhYk8yUmJEd0UxY2c?oc=5",
+    "impact": "📰 일반",
+    "time": "12/12 19:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "TIAA Added Random People to a Woman’s Retirement Account. Why?",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
+    "impact": "📰 일반",
+    "time": "12/12 19:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "The Electrical Grid That Couldn’t Stay Current",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+    "impact": "📰 일반",
+    "time": "12/12 19:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+    "impact": "📰 일반",
+    "time": "12/12 19:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Iran War Could Usher in a New Energy World Order",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+    "impact": "📰 일반",
+    "time": "12/12 19:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+    "impact": "📰 일반",
+    "time": "12/12 19:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 BlackRock",
+    "press": "Finviz Market",
+    "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-12/blackrock-pictet-see-european-stocks-trailing-in-ai-revival",
+    "impact": "📰 일반",
+    "time": "12/12 19:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Serbia Defense Factory Blasts Injure Many, Force Evacuations",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations",
+    "impact": "📰 일반",
+    "time": "12/12 19:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases",
+    "impact": "📰 일반",
+    "time": "12/12 19:41"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "MBC 뉴스",
     "title": "풀무원도 고객 개인정보 유출‥공동 현관 비밀번호까지 털려",
     "sub_title": "",
@@ -2897,106 +2997,6 @@
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYzBiY0Q5M2YtZk4zWThvOHRNQWFxNUlCTkFfcFowbkl4MUo3TnFLeXBpZWp2VUJaYWRMSVZkLTFhNGdMNzFVNzZoN3lyTmlJOHhfM0hKOW94OGRxM1AzUDhWY1V2Y0M4cG8tak1BNVZiOGd1WEtFSXg0aWFpaENFQg?oc=5",
     "impact": "🔥 주요속보",
-    "time": "12/11 10:21"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 엔키화이트햇",
-    "press": "컨슈머타임스",
-    "title": "[특징주] 엔키화이트햇, 코스닥 상장 첫날 '급등'",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90TFZSaXdiUGpaWl9Nckk4M0MwUlZOckRVaEgzWE5GZkdRVzVZYVZkc1JGYVBVQVhDejB0elZRMGlXdTZvbXpNdENDX3k2bEtNVE9od0I1a1dnR1pDMmEwVTJ6OHRBY0JocEE?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/11 10:21"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내종목",
-    "press": "의약뉴스",
-    "title": "유가증권시장 제약지수 4.66% 급등, 1만 6000선 근접",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBycEVHTl9JVUV3T0t5ZmlvTGRuS1VJNXdfZ0h5d2VaN3gxMjNOdDBPSGZ5cXZNUFdNNmFOSGdzR1dNekF2UlpaZENTZ2dnMWg2Nmw4NHVmQkxaTlRqMU4wZGwzYTdIT3hC?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/11 10:21"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 바이오니아",
-    "press": "CBC뉴스",
-    "title": "바이오니아 주가 21% 급등…코스피·코스닥 동반 급락 속 '역주행'",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtbUNHWllBQXhRNXRPYUVrZ0J1aTRVMXZka2VLTEozblZYaWZtMzBfRmpKaWt6UXZfYS1wV25VdElUTl8tbTQ5bHd6eFhfQW9ncVNUSEVsd2lhQnNXbUdadGlFWGlERm9I?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/11 10:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Is tax-loss harvesting worth it as markets dip? Here's when it makes sense.",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e9be6ee7-d18b-488c-a789-3d970bf58b6a&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/11 10:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Steve Forbes slams Federal Reserve over interest rate hikes and policy decisions",
-    "sub_title": "",
-    "link": "https://www.foxbusiness.com/video/6409533828112",
-    "impact": "📰 일반",
-    "time": "12/11 10:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Time magazine’s person of the year Dario Amodei is now the face of AI",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d12bf4d4-5f92-4919-98e8-9a53cdaab8f1&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/11 10:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
-    "sub_title": "",
-    "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=rss_markets_main",
-    "impact": "🔥 주요속보",
-    "time": "12/11 10:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Why packaging is becoming collectable",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/11 10:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Should you always go to work socials?",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/11 10:21"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
     "time": "12/11 10:21"
   }
 ]
