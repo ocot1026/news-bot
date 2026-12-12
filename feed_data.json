@@ -1,6 +1,76 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 엔비디아",
+    "press": "디일렉",
+    "title": "엔비디아, AI 서버 안 팔고 빌려준다",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84cDcxRGNqX2FQYURvTER6d2xnQmlkaElSV2ZyYnVFUWhTNUd5cVJNRmdOXy15UkNkcE44LS0wN21UUGlwbnZQQVRJaTdTdDZpYnUtOEp1RjRFcjZobEtTSmNCSWZnZw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 02:57"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "CoinDesk",
+    "title": "‘적자생존 시장’이 온다…원인은 미 연준",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXBFVWc1aWFyaWZkZG12bEpuS3RZb25xeVpVT3V2dE96TWNJZVZoNlRyNm5DRnhvcFZGb2lDYm5NZ1lBbjJUVl8ycDJhMEl5bllnY2NLNGRUY01ZSWRwajJNazVvLUVSbUpUb19nVk0tV092V3g4TnVZN3hMRkNvdjltalg0aFJKMDdiOUg2dk1iNTh1SlBiT2NZQTNTZw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 02:57"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "머니투데이",
+    "title": "'AI 공격'에 실업급여망 마비…美 메릴랜드주 '비상사태' 선포",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BcXpGRWxLNlg0aG16bENjWmh6azFEOVlVdFlvckhTemNYclNqUk9kdHM2VzZPb04zR010NmJXX0FrcldfSWpzcnItZ1U3aXEyWExubGszT01zR2R1ODlxTndpd0VhWF9H0gFuQVVfeXFMTl9zNko0MkJCWVljV01LdUlyekZTVUFUNEVRdktUUGJMNGJwcExDWFFmSS1zUEliOUs3ejNXekVWYk9NWGs0VjZ4U1pPQV9YcXRnT25iQzBjb1ZyUFg4ZjlzN0JMakFKYjZ3V1k0Z2c?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 02:57"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "서울신문",
+    "title": "빌게이츠 “공격” 경고 후 LG 공장 15곳 멈췄다…‘87시간 셧다운’의 교훈",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rWjRIRXptbUZGckZQZnE2S2dxQWNLaTNVR3NRZEJ6WHdyUUl2ZnFVMUNLOVdDbW9PaE9TUlM1c0tUdHRSRE5POXNBRlZKZ2JKNWNTdmRYMl9lOUM5RGd4ZTF2X1pkVnZBUWFCWVlDaVRsVWxMNW1n?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 02:57"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 빅테크",
+    "press": "더구루",
+    "title": "[글로벌 4대 테크 패권 논쟁, 팩트체크] 빅테크, '하루 3조 원' AI 투자…3가지 기준으로 따져본 '버블 논쟁'",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94WkNnUko5LU53blZ1eFlway1aSm9yWEYtTnFPM3BpOHVIY0d1VENlT3FNbnMzZFVDX2VvNDFWcDF6TU83RXFpVHdTcll2Q3kwblFGdk5CYzMzcjNpWnc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 02:57"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내종목",
+    "press": "한국경제",
+    "title": "점점 낮아지는 상장사 실적 눈높이…싸늘해진 증권가 전망",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pX2hrVWlGcW42OC16MmNsWFBMdjlKbWhrZFZGU2dabHBGendkN3NoWmFwcFc3TndNOW9wdXYyUWlvRW5XWEduSlpUUXhJT1BsN1RyaV85aWF6dw?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/13 02:57"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 밸류업",
+    "press": "이데일리",
+    "title": "밸류업 공시기업 800곳 넘어…전체 시총 82.5% 차지",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT29BU0JCQmVJSlA4UWllVnhWZUJmUDZOeUtPX1A2UmFqbllUNjZkT0tUSjg4MlBvR2Q5bGhNYUtBUWFYTWJISFpSby1USDZ1TkdRUnhJSVlXM2JGeV91YVN2alhlWXJCQmxURkV4enZxVERSZWpENHJ0UUtwQ0hKRA?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 02:57"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "경향신문",
     "title": "이 대통령 “‘모두의 AI’는 우리 모두의 아이, 함께 잘 키워가자”",
@@ -2928,75 +2998,5 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-11/yen-intervention-seen-as-less-effective-amid-dollar-strength",
     "impact": "📰 일반",
     "time": "12/11 15:38"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "China’s Bond Rally to Extend After Key Meeting, Analysts Say",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/china-s-bond-rally-set-to-extend-after-key-meeting-analysts-say",
-    "impact": "📰 일반",
-    "time": "12/11 15:38"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "글로벌이코노믹",
-    "title": "AI·로봇 거스른 日 기업, 사람 뽑아 주가 5배 터뜨렸다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSGFucUpGQm9HTlp1TmJoeWE0dUdBRklQQ3lCN1NSZG9LRllwcnBjVUVOcEhXbmpRV3VBazBJdlZQekhJZlJaMXVIcGw4XzFCZ3VvV3Uta2I1NXA0WS14TDZGSGRIYXNHVzBScG0zTzhwQ1FUT2VYbmp5YmtHXzQ1UDZ0aEtSTWEt?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 15:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 엔비디아",
-    "press": "JTBC",
-    "title": "엔비디아, AI 칩 ‘공급망 대수술’…밀반출 막으려 소유권 유지",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEQ0ZDZ3hoLTU0M3VNODZtZzhRS1B0a1F6aUJfMWtFbkpzU1BzbVJ5WGhHcnUwdHFWTzRtX0pVMG9VZGFmM1VhT0s3UWpIQ25WSHJFSw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 13:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "파이낸셜뉴스",
-    "title": "[단독] \"양자컴퓨터 해킹 막아라\"..금융권, 연내 '양자내성암호' 전환 논의 착수",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CcW5TOW9aN0VFakdjVVFJWENQaHpRNHNRNWJWaUQ3RWIyWllKN3FnWl93aFI0aHNBekY2c2NmYmtDcVp6WWpKVWdFa0RTUVIxa3RsV1hSZ2l0dw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 13:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "20대 일자리 3년째 감소…신규 채용 일자리 ↓",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RR1NnVDlTZ25mbEt3VDRTSTFNb0JEWHgxOGxkYTZrVkMtVHJ0aWxWcEM3M0M1Y2ZRdHNpbW9HVlBHWExrZVVjRWhTRVFXNW5MMTV4UC1sZDE2RGc?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 13:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "美 코어CPI에도 증시 급락에 강세…10년 국채선물 49틱↑",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IMEcyRzlkQVNUSGFqNUZRbmtwMmlUbDhObWdQaUhEU1Nsek5LSFdWcEROYk5QOEpEYmE3VUMwVGFtSjRqMllPMWV0b2NudmgwNzFuVS1Dak01R3k0bmZ2MlNTYnZGM0lfVXhnOFlaQkrSAXRBVV95cUxONlhjSERPTkd6Q1N0N0s2ejBsXzBUNHlNQ29nRTJ1SExBWmRobjRFRGd4VkZpTWRDb09Hd2pxMFd5NHRXU3FENENiMUVidDh2V05zNndrLVBjZ1NZZl9UX2dfRDFkMGNQX1VXSXprMDhVc0dFZQ?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/11 13:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내종목",
-    "press": "연합뉴스",
-    "title": "[특징주] 코스피 하락에도 AI·로봇주 강세 지속…CES 기대감?",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LU2lBUV9JdHRXSEt6V3JUdWVPS0lKTEpXcUhUTnN0LUhZLWswcVVzNnFsWnl5YzVxWUJLMElIOGNpb3JxSGNrcndUdV94VkRRRE9SMkpVbWlXX0XSAWBBVV95cUxObmJ0OXVNNGtFNnkyVzNVQVR0dm1RRHpPZGVSYW5DR2Z6TlR1VUxsaXZyR3AzcmR6NTVkejJQSW5Kdi1BN0FOYTZxcUlINFM2U3dyWi1YRWM1TldZT2txTGk?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/11 13:58"
   }
 ]
