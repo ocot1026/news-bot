@@ -1,5 +1,15 @@
 [
   {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "페루, 1년 유예 기간으로 비공식 광부 허가 종료",
+    "sub_title": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
+    "impact": "📰 일반",
+    "time": "12/13 07:57"
+  },
+  {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "연합인포맥스",
@@ -2986,16 +2996,6 @@
     "title": "Novatek, 유럽의 러시아 LNG 금지 조치에 따라 중국과 대화 중",
     "sub_title": "Novatek in Talks With China as Europe’s Russian LNG Ban Looms",
     "link": "https://www.bloomberg.com/news/articles/2026-12-11/novatek-in-talks-with-china-as-europe-s-russian-lng-ban-looms",
-    "impact": "📰 일반",
-    "time": "12/11 17:41"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "AI 기반 주식 매각으로 인해 일본 채권 랠리가 피난처 수요를 촉진함",
-    "sub_title": "Japan Bonds Rally as AI-Driven Stock Selloff Spurs Haven Demand",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/japan-bonds-rally-as-ai-driven-stock-selloff-spurs-haven-demand",
     "impact": "📰 일반",
     "time": "12/11 17:41"
   }
