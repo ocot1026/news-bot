@@ -1,6 +1,66 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "뉴스핌",
+    "title": "6개월 만에 인하된 석유 최고가격 적용",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OaWdxcEVLTlZMcEdmbkU0eUxQQUtRTVBxYzhHTEF1NjFKT0NmVmlKYi1kRWwtdHJTVDFBMWprdVVYVXptbnhSMWlPcFRDRkVfMmU4QXhfWmRrdw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 04:06"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "문화일보",
+    "title": "‘비트코인 전도사’도 “3만달러 각오해야”… 역대 최장 하락장",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DTjhaRHJPQi10eDMzTlFCWmwzYWtKYV9HVHBIRVNySC14ZzktR2w3V0VnNndQeWV6ZFBDOEp0RUhORTk0eWtOYlEyYS01Z0xQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 04:06"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "[뉴욕마켓워치] 유가 6% 급락에 인플레 우려 후퇴…주식 혼조·채권↑달러↓",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3QmlCTERJOWl0aDZNT3g1VUk4SVEtWG84TDBHX2J6S0ZPTWlBMXdYN19OeXNSSmJ0OW8yaUtndGRjMnlZUEFLY0c2OTQ1UzNLcko0eWQ4ZVo4YklQMHZRY2JIa3dnNjdtb0lTLVN1aWE?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/13 04:06"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Fed's rate hike just made your holiday shopping more expensive",
+    "sub_title": "",
+    "link": "https://finance.yahoo.com/personal-finance/credit-cards/article/feds-rate-hike-just-made-your-holiday-shopping-more-expensive-215353883.html",
+    "impact": "📰 일반",
+    "time": "12/13 04:06"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Half a million passengers' data potentially breached in cyberattack on budget airliners",
+    "sub_title": "",
+    "link": "https://foxbusiness.com/technology/half-million-passengers-data-potentially-breached-cyberattack-budget-airliners",
+    "impact": "📰 일반",
+    "time": "12/13 04:06"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+    "sub_title": "",
+    "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+    "impact": "📰 일반",
+    "time": "12/13 04:06"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 엔비디아",
     "press": "디일렉",
     "title": "엔비디아, AI 서버 안 팔고 빌려준다",
@@ -2936,66 +2996,6 @@
     "title": "\"심각한 개인 실수\" 고개 숙인 젠슨 황…엔비디아, AI칩 공급망 개편",
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54NXJTQURBclhrUXZJUkFyeVJwQnVwY3FQZ2NJWmdOSmtCZC1tSURlOGVWMkx2T2tYOUgwYWo5YkxLSGQ4dkY3NTdSMl9kVzlpNjNBYlF0eXY0TFJicWRfQkt4aXdkX2pz0gFuQVVfeXFMT19DdzNhVDVrNjdKWVdWV1FXMkxyZ0ZfNi1hRTRJT2xEblFscjdDaTlzRGpQdDBpVzFDMTFlRUxoWkxKdjByQ1h2c2NMYW03MUFmdEhseDc4QW1iY0lnWGF6RzRMSi1FQlQtN1RJMFE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 15:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 DL이앤씨노조",
-    "press": "MBC 뉴스",
-    "title": "DL이앤씨노조, 사내 갑질 제보 공개‥\"이건 빙산의 일각\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdXNpWlUyUUtNZ05Kb1NVMXpwUW9BdXN6N3BYUDQ3SWhEeUpmUUpOZ1VOSVNhWjYybHRfSkhpeFQwYXYtdGVmaWZHeGhSTHVfanJta2FhdzZhNFhRamYwRWtlRko0QWhnV1ZnLUJiZHo0QmI0NHdn0gF3QVVfeXFMTW9wU1FuWF8wS3BNdkVHcTRWUVE1MzZvUXVjdGMtbDZqNE52MGE0OVg5XzJEY2hGZU1qdkVpQ1A3NHNHZHNFWUpuVmpKSnVPOTJVTjBydEExdUpxX25zNGxlNlhNQTkyUENycTVZTndLblFWQW9tMXM?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 15:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 과기정통부",
-    "press": "연합인포맥스",
-    "title": "과기정통부, LG 계열사 3곳 사이버 침해사고 합동조사 착수",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3eGlCdjNrT3hXWm5DUVhydDg3ejJ6UC13VTNSRmVJX2dIZDhKcnhLWDU3cXhsN0N4NXZLcVR1RU5ieXBTM3U2d2F4U09ZN0hHbE9rSXpoSDFQbzhwcVV5bndCN2V2QWw2WnRUOGFFN28?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 15:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 엔키화이트햇",
-    "press": "뉴스웍스",
-    "title": "[특징주] 엔키화이트햇, 코스닥 상장 첫날 196%↑…'따블' 달성",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91dUhmaUNQZm1SdWtwU3UyMU9CcDd1U3N0Z0hncDVwMjBXM0tZSU93RGVVN1h4WWpZYl9nc0t0c3MycUx1cDRWMkF1enlzNnE0TWJWWW9Ob2pqOTVmejlqUlBTVXh6eloyWEI5bW5qONIBc0FVX3lxTE1lT0xVX2g1R0tNWXNvVFBsNG9XVGpNSGhhTWpSODhBeFA4a0JFMlphaFN5U2s3aC1ITUlBUWRLcGk0NC1xdkkyUTdzYnNmT08tTU5RdG1RN2hkMmhyRFBiM1g5YS1WRVpfUnVfTDJUWl9zX1E?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/11 15:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내종목",
-    "press": "Chosunbiz",
-    "title": "[특징주] 사이버보안 기업 엔키화이트햇, 상장 첫날 187% 급등",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWpoeDdjaUNNQlZkTUpDMFFJbzAtcFY4ZUJ3ZGZ0aks1YzZ4THNzWm55WlMwSUFvU291U0dvRkxlX3B6a3RiOTd4bmw0cjYxN18xelRjQVVXeC1nMGdUUHp1akt5cVNCS0NlT243T1pWVHhGMTlxWkp5RDdEdDh4VHZvS3VBMVhD0gGcAUFVX3lxTE5iZE9ydnJDZHdycFc4TjQ0djRwRk0wMkdYOGtYTFo3Q0NTMWhoNGZ2U1ByNmJNUmlRcjVoT3hQaW14Z29SV01QcExTcFN0am9vU2N2dE0yVHRGV0ZMTzhpcVM1RWl0UEJCRVVrXzVROXVjZmpqYTdQeVFFOEVKcWxrSVhKTGtXdFFfVHBsTC1YcWNXMHllR1NtaDV4Sw?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/11 15:38"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "What GWR renationalisation means for passengers",
-    "sub_title": "",
-    "link": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/11 15:38"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Yen Intervention Seen as Less Effective Amid Dollar Strength",
-    "sub_title": "",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/yen-intervention-seen-as-less-effective-amid-dollar-strength",
     "impact": "📰 일반",
     "time": "12/11 15:38"
   }
