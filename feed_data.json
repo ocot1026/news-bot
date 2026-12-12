@@ -2,6 +2,66 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "뉴스핌",
+    "title": "6개월 만에 인하된 석유 최고가격 적용",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DcFNCMVNFQ0gyYUk4djJzZHNsM0ZIdTVISE1iMC1GcmdGSTZYZFZPcnM0N3h5bmh2NnRFLVJjZnpzeWVyaG5seVk4bi1iNFRtUGVsejdNeHNtakdX?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 00:42"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "머니투데이",
+    "title": "코인개미 눈물 난다...\"비트코인, 3만달러대까지 밀릴수도\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yY25UYWE5NVFWclpSVGJudm90Vk9iNWp3aTZ2MG9CaWtwTGduRWI3ci0ycGFXMVVtNW1lMHljVkU4a04zdU9YQ1EzNkZiMEdVM215Rk0xYUhzcWc4eUViUmRKWmY0Mk1u0gFuQVVfeXFMTWZNNTdsSC1yQXFNd0pjZktMN1NaeEdHYlMwSnNZclRVbVh1WG84NWhpR3NseWp0UTJWbThPcTlHWHRwM195LWJvOHBidGJ0UUpUcGhDT05ReHhEMElRTzg2Y21zQWJaM2FOSkd4U3c?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 00:42"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "네타냐후 퇴진 이후 국제유가 6% 안팎 급락…8월 이후 최저",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uU212enpvLWpFbHNFSmZFNGNZQnR6bjJzYkdwdk5DcHNoY1g2S01VNnNRWHJBeU5lQjVDZHplaF9qUTR4cGFoSmNHWnEweW9EeEcwY2s0OWp3Qm8?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/13 00:42"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "미국 은행 주식 폭락, 시장과 경제에 위험한 신호",
+    "sub_title": "Plunging US Bank Stocks a Dangerous Sign for Market and Economy",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
+    "impact": "📰 일반",
+    "time": "12/13 00:42"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html",
+    "impact": "📰 일반",
+    "time": "12/13 00:42"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "정부 폐쇄는 피했지만 새해에는 새로운 예산 전쟁이 예상됩니다",
+    "sub_title": "Government shutdown averted, but new budget battles loom in new year",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7e224146-ccfd-4bc2-893b-6d13781cf9b9&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/13 00:42"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "매일경제",
     "title": "“6개월치 월급 날렸다면 병원 가라”…정신과 의사의 경고",
     "sub_title": "",
@@ -2938,65 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VdXZqYWQ3VTMtNktkaFU3bV9SYnc5ZWtlZ2FDUHdybFpBcllvN3g3S3FQaXNrMTdDaUlRQno0cTlvTVJYREp3QXBqSkdDdkw5cGlrNUJrekNENEhV?oc=5",
     "impact": "🔥 주요속보",
     "time": "12/11 13:58"
-  },
-  {
-    "category": "EU",
-    "tag": "🇪🇺 유럽증시",
-    "press": "연합뉴스",
-    "title": "중동전쟁에 유럽시위 유탄까지…유럽 명품업계 주가 급락",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02UC1aemh0cDgycDB2dm16ZVUyTUNWdDhjU01fMnRmWGhmZ004bWpzRU4yRlJRN0UwdGRsRG84TW1ETWZybk4yczNUbV80UXJ1NlJ6Mm9XaEoyN03SAWBBVV95cUxQWS1YTDJfUGFDRjNCdk14ckdEMnNIRDIyYWFoRjRKdlFWX2VoeGxFejZkQnJETURDTTVacGxOWXlZUFYwVzhyUnNLd2R4RnlrSXc0emZSUjRFZ00xQmJENUU?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/11 13:58"
-  },
-  {
-    "category": "EU",
-    "tag": "🇪🇺 유럽증시",
-    "press": "인포스탁데일리",
-    "title": "[1113마감체크] 코스피 지수, 외국인 매도 속 하락…코스닥은 강보합 마감",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qM3RkeGcwYzF0OTVBdDE0MnAxS05vZ3hIR1JKbUctVmhXUW9keDJLMXRxMmRyNDFaNmsyMjJaRGZNY29Na29scUFVdmRGc0dTWkdXU05mcExwbGlsT0hTZjk5Z0g1OExqZGJKNTFUQmY4Ulotb1E?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 13:58"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "코스피 장초반 4%대 급락에 매도 사이드카 발동",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02anZoYTZhSkpvVHFFQVBhRHV0d1JxZzdTWEozbHRMVFlwT21CS3FycGVKM3E3ZjZvR3A1OFM2MzZJS3pueEhEZFZFV2NfcjBwU01DNEx4TUNXdjA?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/11 12:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "주간조선",
-    "title": "서울 아파트값 낙폭 5배로 커졌다…버티던 분당·과천마저 하락",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UWWdvWUl6N2drcjFCeGNLc3EyTE5VUWlCVGxhRmRtS29YSV9PRm0xaWk4aURvZkRzMTIyQmg2NTJrSmxqV2NxS2FfdlB3MEpQUlhzaVlyLXVrOXZGNEVzUGNzMjQyYlRjUnlV?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 12:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한겨레",
-    "title": "코스피, 개장 7분 만에 매도 사이드카…‘미 AI 자금난’ 우려에 5100대",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aVUFsZXRRdVgxNXFqUWs2SlZ1WHliVzV3aDJYamhGeGVxaXZyNWVxYTgwVVlEWV9idkNoM3dlQ05HUGtrS1k1a1FXYTVzNE96Z3UyVkFZS290UDNSRmxYaTN1aUM4UDBEUTdUdWFyNEVfUQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 12:12"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "‘삼성전자 첨단기술 유출’ 혐의 로펌 전 대표변호사 구속기소",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5id3ZTaW9hUFQtTjlGUk5YVGdxdlJtMlY1Z085SHpXcWhrc182R2M3eXVoVTA2Qm9IUzQ4MllNQWVUcWpOMHowdjYtLWhIVnNUX3IyZ2ZIVXNTQ3M?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 12:12"
   }
 ]
