@@ -1,6 +1,76 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 롯데온",
+    "press": "매일일보",
+    "title": "롯데온, 개인정보 유출 고객에 재차 사과…개인통관고유번호도 유출 가능성",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rV0FlMk5sNV9xTV9PU0RaTHltM0dSUk9XYnlWOUJxd0hJY1dkdGR1dExtMTNsaG0zdkhxQlJZakd5ZmVwc3V4WkFtU1ROLTZfM2dWTjZOUFg3ZmM1R1p0Njc5UUE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 05:30"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "마켓인",
+    "title": "앨리스 황 퇴사 뒤에도 \"사장님\"…엔비디아칩 中유통 정황",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2ZXRkZGFkWndFc0NhTkp2T2RNNTZIbXlIdjhzdEhfTXdId3dkcUlKNlR0TUFfWG5ZRUdjV1NVVXhXYlBCd3JaQ09CVXlCeEdpRFVRdWF3dzdJZ0c3N1ZkUE9IYk1iSFpUM2k1RU1UcmNtZzA?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 05:30"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "동아일보",
+    "title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FbHVJc3EzYkNCV0ZPdl82RGpvc1gxYTRPaXM4S2lyTjJBYjdyMTdKbUlnYlg2Q21rT212TzRtc2piLVNOUllUSEU4ZDI4NkJfQkptTldFWkZtWHZRbkhFVHN0cG9CMXpxRDgydjlQaFZibGFCbXfSAWZBVV95cUxQcVFqOGwyZGdKVlB0WS0wb0dSd1dmc05EV1E1TTNzRWpvYW9KWV9SQ0FDZndUaWdkZnI0UjV4N29QZ2ZsR3dFemhRSFUya2tINy1CRHFzd1NZazluakg0M1cweVBPWEE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 05:30"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내종목",
+    "press": "뉴스드림",
+    "title": "\"반도체가 다 했다\"… 코스피 상장사 3분기 누적 영업익 638조 돌파",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wNW5XeGxoLVIwNWdtZDZwQU5xdkdzUjlVY1J3UXdIZ2RoZ1dWVjV3ZlhnRFZQbzNLOWxQUk9YTWtCSFVkWlNIYXdKeFJoSlFUT2w0bU5rLUtxTWJROFhxMTlEaFNrNm5GR0E?oc=5",
+    "impact": "📰 일반",
+    "time": "12/13 05:30"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "소프트웨어 대출은 대담한 부채 거래자에게 우위를 제공합니다",
+    "sub_title": "Software Loans Provide Edge for Bold Debt Traders",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
+    "impact": "📰 일반",
+    "time": "12/13 05:30"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "대마 판매에 대한 연방 금지령이 발효 중입니다: 알아야 할 사항은 다음과 같습니다.",
+    "sub_title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
+    "link": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
+    "impact": "📰 일반",
+    "time": "12/13 05:30"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "트럼프, 정부 폐쇄를 막기 위해 임시 지출 법안에 서명",
+    "sub_title": "Trump signs a stopgap spending bill, averting a government shutdown",
+    "link": "https://finance.yahoo.com/economy/policy/articles/trump-signs-temporary-spending-bill-180349601.html",
+    "impact": "📰 일반",
+    "time": "12/13 05:30"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "뉴스핌",
     "title": "6개월 만에 인하된 석유 최고가격 적용",
@@ -2928,75 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvdlM5Vk5yUWRTVm1BVmM0ZUozSGs5TFYxWVppOGhUY0JpOHh1WEtFSjBlbFFFZlIyR09MREg0aGY2QXJiMEdieTdfUE90WDZOWi1LSjBQRVdXQlJiYVNXTWJmenVTZ1RMd21XYjFoUFdUZw?oc=5",
     "impact": "🔥 주요속보",
     "time": "12/11 17:41"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "뉴시스",
-    "title": "日증시 3대 지수 일제히 하락…AI 투자 불신에 매도세 확산",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kZWh2YlJRQ2gzVkl0MEtxTDZ3S18yVmw2b3dBNnRsaXdiTVJ0eDQ2SXo1cDluR0NuMWJiWjl5WnJreHpZOHBnN0llM2dubTVCS1V0TmxoeEsyMm92cngtQTNyTHVFMHQ2SzNZczhtcmZJQVZfX1pCTdIBeEFVX3lxTE9kZWh2YlJRQ2gzVkl0MEtxTDZ3S18yVmw2b3dBNnRsaXdiTVJ0eDQ2SXo1cDluR0NuMWJiWjl5WnJreHpZOHBnN0llM2dubTVCS1V0TmxoeEsyMm92cngtQTNyTHVFMHQ2SzNZczhtcmZJQVZfX1pCTQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 17:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "李대통령, 체코 부총리에 \"협력 관계 확대·심화\"…원전 넘어 첨단산업으로",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wUi1IUjgxV21LT3RyWXRWS2xfM2lfbVdUcWhMY0FuTFJ3cWduUHU4SFNiVWJSd2YycDNiUjJSSE5KY2laTnhRWGhJZUNCMHQtOFB4OU85Q0sxeHhNbHRLQURFV2pMazhmWmlMTmtLWHQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 15:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "11월 환율 변동성 소폭 확대…외환거래 일평균 500억弗 밑으로",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JbDV1ZUtjRXRUaTFPMUIwZWdPb1VYeDA3emZFZXpfeEdqMlM3ZFpvREZyRkUzc0hjMkd1VVBhekU5N2hKQXk3MXhaMUt5RTh1MHJBVTM0dm9KcG55VlJsVkV2ZzQ2c0lDemV3S3BMR0E?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 15:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국무역협회-KITA.NET",
-    "title": "12월 초 수출 377억달러 '역대 최대'…반도체 244% 급증",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQnl6Q3EtZEFOdm8yZjcwZWVGMVJldnBGZ3p1Q1FPeWVWdXZfcUJKMllSa2FvRjRSMjk1Vm1HWHA1ZGM0NzVndFY0TmlpNVhDT3NNNkpIckN5UG5kQ21XM0didmtvR1ZlS1lpV0pOdWZhcUhUQ2R1SjZTaGNma1ItU2ZWY2plY1RqeFNNNDEyVUdDRmFUNXh2dDVIb0h4cndtNFJFbmt1WVZQZWxDVGJ2MzV6bkxmU1U4eTk2S2ttVmp4OHdQYmpNZzdkSWJXVTdZcTdYRXRn?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 15:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "경향신문",
-    "title": "“망설이다 돈 불릴 기회 놓쳤다” 올해 돈 때문에 가장 많이 운 연령대는 ‘30대’",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtS3d4ZjRsR3VXSXhLcGhSNXhUazN6SWVIclNSclNLbmlxR0RPUUtvQktoazFiY3BWRDNEMy1EVFdqYWJvU1psTFliV052Y3NqMTdpTDR0eDZkUQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 15:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 트럼프",
-    "press": "KBS 뉴스",
-    "title": "트럼프, ‘기준금리 인상’ 연준 의장에 “실망했다”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtdlVJd00tTnBGNlV4OE16WnY0N201RUdfU25vT1l0bVUzcm96dzEtVE0tNTRYS0Izc2dBWmVWZGNrZy11Zzk4ZGdBNmVvUno4TEpkZTVLR2JkWkE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 15:38"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "머니투데이",
-    "title": "\"심각한 개인 실수\" 고개 숙인 젠슨 황…엔비디아, AI칩 공급망 개편",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54NXJTQURBclhrUXZJUkFyeVJwQnVwY3FQZ2NJWmdOSmtCZC1tSURlOGVWMkx2T2tYOUgwYWo5YkxLSGQ4dkY3NTdSMl9kVzlpNjNBYlF0eXY0TFJicWRfQkt4aXdkX2pz0gFuQVVfeXFMT19DdzNhVDVrNjdKWVdWV1FXMkxyZ0ZfNi1hRTRJT2xEblFscjdDaTlzRGpQdDBpVzFDMTFlRUxoWkxKdjByQ1h2c2NMYW03MUFmdEhseDc4QW1iY0lnWGF6RzRMSi1FQlQtN1RJMFE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/11 15:38"
   }
 ]
