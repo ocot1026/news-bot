@@ -2,6 +2,76 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "한국경제",
+    "title": "\"장사법은 딴판인데\"…불황에도 손님 몰리더니 나란히 일냈다",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54bGdaVVpwWmZoSzJ1M3NsSUJQbjd4QWx1ZU9qOTZPOUNBWElxbDBRZDZZQV9mSThaYWlDaVV2c2x4Um9Fb0ZYa0pUTm1SWjZCYTh4ODV6Xzd3QQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/14 07:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "마켓인",
+    "title": "'반복 담합 기업 퇴출법' 시행 전 위반행위도 적용 가능",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11clk0a2FCN1N5TmxLbWRTUmRZeFRPd2tHcll6U21BaE9JZlp5U2hDd1FaaHp6ZUQ3QXoydnpjVGhOTGc2d1ZvVjQ5bUNEWDNWUUtFS2ptdlhyNno5T2FaSDVhZk9paGJkT25FSVAzZjZ0dWs?oc=5",
+    "impact": "📰 일반",
+    "time": "12/14 07:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "조선일보",
+    "title": "경기 불투명… 기업 66% \"내년 투자 계획 못 세워\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcnRUZVAxSmE0UDBBbUFhaC1rXzRIQVh1TW1CNi1GcHZMQ0VkcUN5Qk0zTl9MeXc3aEdCRVFxeXY5MEEyYWRiRi1MV2lTYjZ0eVA5eVE5d3E3eEY0eURPMndidnM1Y3pIUEctN1lTcHFYbEx3dWQ3WDB3c1czYUx3dV9iSjc4YXNNTEUyTUZwOA?oc=5",
+    "impact": "📰 일반",
+    "time": "12/14 07:58"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
+    "impact": "📰 일반",
+    "time": "12/14 07:58"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+    "impact": "📰 일반",
+    "time": "12/14 07:58"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "연합뉴스",
+    "title": "日증시, 젠슨황 복귀 소식에 급등…닛케이지수 3.9%↑(종합)",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wUUlnZndaSGxldk5RbTltdjZBMmNIMjlYaTFjbVVzOTh1dzY2Q0dMa1l2OFpHaV9aNDR6TkN4eldBWHB4ZlNyNm1ORXB3ZVFLX0R3d1gtSG5nMVnSAWBBVV95cUxPRWdiTkdjR1UwUjA0OXAyTlp2aGRyaE1XbFZkX2U3aXJVbkVHMzc1TFNqanl2cExhUk9FR202MV9UN1ByUXZZLTFELXMtWjZ0SEFtUlV2NXJTcmYyQzVSMmo?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/14 07:58"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "자본시장뉴스",
+    "title": "[주간환율전망] 유럽·일본 동시 인상…마이크론 실적이 고비",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wRVN0NlJ2N2JtblctNXNJa041eXhNTzM1SFg5VzJ4bUlSQnVpaVBod1dhc0JJTThvSmcyQzRQeXlPS21TdDJVRTJMY0tZcjc0bmxTbHZRSXk5cjR3VU9VTGpzZm5FN00t?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/14 07:58"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "마켓인",
     "title": "1년 새 반토막 난 ‘5억 전세’…서울서 어디 구하나",
     "sub_title": "",
@@ -2928,75 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oWjRyeWdhUTJSUTFzZFN6SkxScXN1aU44X05BQ3VheHZYeldKendCUUp5MTRRQnB3WnBHeXd4QXlla1lwMGVscG45VHQzOV9wUjFRQVU1UDlNRjFRQ3lxcXFUUTdJb1Bi?oc=5",
     "impact": "📰 일반",
     "time": "12/12 09:42"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "매일경제",
-    "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4TVhQZ285N2NDZkNkMDFVcnVwVkhUeHJTTU8zck9WUTRFODlrOW9taE90TnBmbmRLTlItTW9WWFB5MjN4djJaY3NjWnA0MTdlMkE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/12 09:42"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 유가",
-    "press": "연합인포맥스",
-    "title": "[뉴욕채권] 유가 급락에 5일째 플랫…'10년-2년' 금리차 10bp 초반대로",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1seWxhTmpxRWVXYVFuWWNMYVZnV0o2S2FySFNQdTFqVlpmelBIUkljc0xfVUo3RzRfNEFNNkg1aUVUb181ajEyd3pOTU9MNHhHOEo0V3RJcmNYTXhhMjJKdzJqZ1J6Qjk1YklJcjdCRl8?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/12 09:42"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 뉴욕증시",
-    "press": "JTBC",
-    "title": "뉴욕증시, 혼조 마감...유가급락 속 기술주 반발매수 나스닥 1.1%↑",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDdE9IcmNMczZFN3V0TXJ0ZG95cXV5eVd2Y1RGNFBHdVV5WC1WcGVtUGw1azFMdFBYNDNYVHV2RTVrdXdiWWNYSHVYSi11ZTdJUHg3cg?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/12 09:42"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "World Cup deal shows Netflix is serious about sports. But is it worth the cost?",
-    "sub_title": "",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=20fee33d-a1bc-493a-9e41-30291b40a1c4&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/12 09:42"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmVHU2a3RJcHU1Y1cyMnlwbGwxbDJGbFlaVXhjaHVtb1FQOHBZa2lOUEtVQ3E5dWN4NEctVzJpZWNHMEZnYi1adGdfaXRXRzZSNldsUG5xWEoxNTV3R09Ma2J5eTl6Zw?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/12 08:33"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "대한민국 청와대",
-    "title": "‘하블리첵’ 체코 제1부총리 접견",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Vbm1jYXpFYUp3ay1WcEFNaDd3LWpEUHdiQ3Y4NzdwUDJtMnJOQzlGU0VuVkZHeWtOemREWEQzRGI2a3JKak5YV0xZNW5TNDF0MklIOVB1dGs3eVBIckR0R1RIYw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/12 08:33"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스TV",
-    "title": "최태원 \"금리 오르나\" 질문에 신현송 \"집무실에 호미 뒀다\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUNHp2ODlTWDBfNWdFSFlkMUlWdXp1N28talBtZ0hIcXBPSmdfVjZBd2plNy1VOGlNSS10bG5oYVdRaE5KRGZPVjVyc0pZb09vRDZ0V2hBNDQzcHB0WFA2eVZGT2RHZ1E?oc=5",
-    "impact": "📰 일반",
-    "time": "12/12 08:33"
   }
 ]
