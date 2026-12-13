@@ -1,5 +1,75 @@
 [
   {
+    "category": "KR",
+    "tag": "🇰🇷 삼성",
+    "press": "한겨레",
+    "title": "삼성, 하이닉스와 HBM 점유율 격차 1년 만에 ‘한 자릿수’로 추격",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PTWlpX2NGNjNudUZqR3JRNlk3OUpTSmlGanp2VjFEZFBRbmZCOUc3V2g4RnBWS1MtbjM4YlVZX0NhTXotLTBrZ3I4U1VWc1VaQTVlamh5T1ZScFpLdnNnUm1QQnhrODUxZEE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/14 03:11"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "문화일보",
+    "title": "젠슨 황의 연인 ‘앨리스 황’…메가스피드 퇴사 후에도 막후 경영",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XYXRVRG9hQnVfd0YtczI3TC1wZm1pbEk1cG1nR3EyVGZsdjJ5QmNGTGQxRUl5MFlKeS1uX2VtdDZJRXhpRVY3UFdfalE4eFkt?oc=5",
+    "impact": "📰 일반",
+    "time": "12/14 03:11"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "머니투데이",
+    "title": "\"이대로 연말까지 버텨야 하나\"…코스피 5% 급락, 다음 주가 고비",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NVFZ6akN3OGpiSFZNRjMxLTRPeU5oNnI4MGF0RVkxV2NUdWJadnVwTXZSYUpLZldmdTV4LV9Bd2RmTk9ZWUJQY3dXdUZtYm85cEZVTGtFS2dJdlNzYzVGUExEZFAxUmh30gFuQVVfeXFMTUQwUkJJUGRuckM2aTZtaUZ5SEUtU0o3UFNudWVzNDdMQXFZWDRPaDVGZHZka1RFMUkwdVp1VFVJUzBnMTlSSVZrN3dLWVhkbXV5T2hPbHhwckR0eXQtdkNHZjNJeGo4U0dIaGx5eEE?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/14 03:11"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 한국",
+    "press": "경향신문",
+    "title": "한국, 재산 세수 비중 3년 연속 OECD 1위…‘세금 편식’ 여전",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QMmxGNk8yZzRReFBQU0dKV3R1VW15bEFDYUFxMzRiTVdYVWs1dzRxc1NfaVZvdFNJcXVWdngwVUUtMS02MzdNV1Y1RHU4WXhaVEo0OUJDeWg5QQ?oc=5",
+    "impact": "📰 일반",
+    "time": "12/14 03:11"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "암호화폐와 정치에 거센 바람이 불면서 트럼프는 새로운 시장으로 전환",
+    "sub_title": "Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market",
+    "link": "https://www.wsj.com/finance/hit-by-harsh-winds-in-crypto-and-politics-trumps-pivot-to-hot-new-market-78d2393b?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/14 03:11"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Fed의 Kashkari는 AI 산업이 거품이라는 징후를 보지 못했다고 말했습니다.",
+    "sub_title": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
+    "link": "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/",
+    "impact": "📰 일반",
+    "time": "12/14 03:11"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "월스트리트 은행은 신흥 시장 랠리의 여지가 있다고 말합니다.",
+    "sub_title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-13/emerging-market-rally-has-room-to-run-wall-street-banks-say",
+    "impact": "📰 일반",
+    "time": "12/14 03:11"
+  },
+  {
     "category": "US",
     "tag": "🇺🇸 미국증시",
     "press": "Finviz Market",
@@ -2928,75 +2998,5 @@
     "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00",
     "impact": "📰 일반",
     "time": "12/12 07:19"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "주식은 큰 폭락 이후 안정됩니다",
-    "sub_title": "Stocks Stabilize After Big Drop",
-    "link": "https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/12 07:19"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "5월 23일 거래가 시작된 이후 밤새 가장 많이 거래된 S&P 500 주식 5개",
-    "sub_title": "The 5 most traded S&P 500 stocks during overnight hours since 23/5 trading began",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=aba39e6b-dc6f-4859-975d-34f37a4948fb&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/12 07:19"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "라이언에어(Ryanair), 데이터 침해로 50만 명의 승객에게 영향을 미쳤다고 보고",
-    "sub_title": "Ryanair reports data breach, affecting half a million passengers",
-    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/12 07:19"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Fed, 연말을 염두에두고 준비금 관리 구매 재개",
-    "sub_title": "Fed Restarts Reserve Management Buying With Eye on Year-End",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/fed-starts-reserve-management-buying-for-first-time-since-august",
-    "impact": "📰 일반",
-    "time": "12/12 07:19"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "나스닥은 급등세, 다우지수는 힘든 한 주를 더 높게 마감할 것을 목표로 하여 상승세를 포기했습니다.",
-    "sub_title": "Nasdaq up sharply, Dow gives up gains as stocks aim to end rough week higher",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=708f3cc9-a307-4573-a564-c287d7c3898f&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/12 07:19"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "Chosunbiz",
-    "title": "삼성 기술 빼돌려 SK하이닉스에 시연… 유출 사실은 숨겼다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ0pNRzVLck13V0wtVDZ6amNKRWtMUnZZRG5hai1yZHFsVmhYTVNyQ21iVlpvajNMcDFKODRQY0pWSk1pSnRvMnAtSHFZMHpLaU1xbGVvMW9tRmp2cW04OC1sT1JmdWRoRlZxR0ZWMFFVeXJqNWRsVkIzWElEdk9KVHlNRdIBlwFBVV95cUxOdUJqLXF3ZUI5cTVlZE9UWEhNNzhJcEJBMDFicWpMRS1HS2tjcmVGZl9TVFNuRFljNGlWSTJPeDE5MUFTZjhPQi10YWNXZ2dWckpyUmFFcmI3cVRCSndEeTVsY2pkTGVBN0JhMFBiVTNvY3Myb0hhRWFFMHpQUzBlclowQzFtaUZ2eFRmRk5fNHZLOFZqbkM4?oc=5",
-    "impact": "📰 일반",
-    "time": "12/12 06:05"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "조선일보",
-    "title": "엔비디아·하이닉스 질주는 언제까지?… 데이터센터 병목의 진실",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUno5Q1NxMF9hTDRkb1N0ZklMVnNSVlhmWnJHRjcwTlI3aUtFakxtaGtLWVJ5Sk1wQlZFSFQxa0lNNUNiVWtTSmNpT3FGc2t0WHA1SzdLODBmZl9KNUxQelhCejJqV1hEUzNJSDduRE44TmFzMTBQR1NaRjVzbjF6aTFjRQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/12 06:05"
   }
 ]
