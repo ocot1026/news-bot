@@ -1,5 +1,45 @@
 [
   {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Lutnick이 의회로 향하면서 AI 인프라 주식은 두 가지 주요 테스트에 직면",
+    "sub_title": "AI infrastructure stocks face two key tests as Lutnick heads to Congress",
+    "link": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html",
+    "impact": "📰 일반",
+    "time": "12/13 22:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "유럽의 전력 시장 격동주는 겨울에 대한 경고입니다",
+    "sub_title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
+    "impact": "📰 일반",
+    "time": "12/13 22:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "사우디 억만장자, 리야드 은행의 웰스 펀드 지분 매입 제안",
+    "sub_title": "Saudi Billionaire Offers to Buy Wealth Fund Stake in Riyad Bank",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-13/kingdom-holding-in-pact-to-buy-riyad-bank-stake-from-wealth-fund",
+    "impact": "📰 일반",
+    "time": "12/13 22:41"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "호르무즈에서 피격된 유조선에 인도 선원 19명이 탑승했다고 국방부가 밝혔습니다.",
+    "sub_title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
+    "impact": "📰 일반",
+    "time": "12/13 22:41"
+  },
+  {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "지디넷코리아",
@@ -2956,46 +2996,6 @@
     "title": "메타 ‘뮤즈’ 한국 상륙 다음날…앤트로픽 AI에이전트 ‘듀엣’ 출시",
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BYkFGY2VsSUtFSlZMSDlZTVVTQllodVBfS0toMzZqNzNQZ1BtQ01sVkdtZE1BT0Z3RlJTQ2luWVZ0OGxIWWI0SDVMX0VsTUowaGZteEtDdHRGUVRlU2tpag?oc=5",
-    "impact": "📰 일반",
-    "time": "12/12 01:59"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "대한민국 정책브리핑",
-    "title": "이 대통령 \"두코바니 원전 차질 없이 이행…체코 신규 원전도 협력\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKd2VLOGttNzA5cFNaN3pVXzR5T1lqMkRneXBvUUYtajdZaFYzNlozWC00M2hvWGJ5RWxCblpsNmdrRjdKQUdzSzlWYWw0SHhYdUJSQ0hWbnQxTm1MRzBEZmpVU0RuaXNaOUduYg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/12 01:59"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "트럼프 \"실망감‥용기 안낸다\" 케빈 워시 연준 의장 비판",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ocjRJTlhBS3NCV2stcEJiN1VEZlBJXzV3M1lnc1lQSmZHUWU5clNMQVZzTmN6cW1lZnVJRVRnTVFtUURSZXBOaFBPZVNCQXl1Rko2VTlwbUlBOVNaOWxOQ2R2MnF0UVpHazVheHIydzBVZ1Uy0gF0QVVfeXFMT3ctSHJaVXBQYXVPWms0V3cwQjFoaGVISFZRR2ZqYmJmOXhfWC1qU285a0tRMkZZZ3QzQk4yQWdmeTltQk1vUmFLdGFhOHRmODZuU1BPdmJ2LXZCVThBMGkwNUNDQlhhT19aSHN3UFotUk83Wnc?oc=5",
-    "impact": "📰 일반",
-    "time": "12/12 01:59"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "미 국채가, 유가 급락·유럽 동향 반영하며 단기물 중심 강세",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BTjBRTGg3T0Zjd1owRUlOYmd4U3V4LV90MkdNVmhtZ1p1Mk91T0REaUZMWHFOdDczZlNUajZfZTNvWWM0azFBSzlSQm1lY2w2bFlQOEFWa3RUR2ZFWjR4SEgtVkxZT3pHc3EtRXdLX3A?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/12 01:59"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 조원태",
-    "press": "MBC 뉴스",
-    "title": "조원태, 호반 제치고 다시 한진칼 최대 주주‥0.36%p 앞서",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XRGo4TXFkSDg1Qi1xSTlBNjM5V3FoNmZzbDVvMGRoMU1ldHdMZEhFUkZQV19fbmhqVkNNeGg0bmxJOWRTMHMzeW4tWXdMWXplUllOaXp6Tk1xcTRPWkhrS1RSS1FxOFdfdW5JbUR3aVRaWGRN0gF0QVVfeXFMTzdTWnlBMmhQeEx3eXNDc2tJQVhmWTdzeVNRWXc5RXRWMER5cm1xaklSa0FKOUlzLWhJM2RxRWZmNkRtc0dGSHVFOGpFVFgyNnB4OEVIZDdtbVZaSmtLRzRqeXlwR01KSGZ4UU1zWkhHalNNS00?oc=5",
     "impact": "📰 일반",
     "time": "12/12 01:59"
   }
