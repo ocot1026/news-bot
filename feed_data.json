@@ -1,6 +1,56 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "동아일보",
+    "title": "HBM 점유율, 하이닉스 56→44%, 삼성 23→35%",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrYXJNbWUwc2tkYXI2ZE53eFZ1STZDNzVtUUNnOVMzeFZoM0dJa08xSEdLLVc1dDBjSWg1ZUQ0OGlHQ0dmT0VPTlJaazZxTlM2enlBNEhlM1V3LWNCWUJVZFA2NnhlTU5zdzV4RjhOYnVDN1k3Y2fSAWZBVV95cUxPVkxZcGdTeEJNOWw5SUFwZDAtUXl2TmwwQXFLZ3NnMTZwWUVJTldnS1FzWmdJM3Z5SHM1N1Y5MExnQ0tJVWhjaG9ZSFdFWTA3VkU2dG0yN0F5MHp0ZC14T0hzZTNibnc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/14 04:30"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "조선일보",
+    "title": "교통범칙금 문자에 1만5000원 앱결제, 650만원 빠져나갔다",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSFpqalB2Z3d0VHlIRlp0MXBoSkFzVnRudk5Fa0dwWG9kRTZCRnV3Q0o2UDBNU1B3TDY4UTVYRnRzVWtzMEgyUTJ4SFZmMnNFQWJZWnc1Z2NqbGE3YVVKRXJLMUdxN01kUTRXNHgtSU1vV3E2QXlYZFViTERhb2txS0h6VVR3WXZldlVHcnhR?oc=5",
+    "impact": "📰 일반",
+    "time": "12/14 04:30"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "문화일보",
+    "title": "‘이삭토스트의 기적’…“알바님, 감사합니다” 전국 800여 매장 ‘들썩’",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wYVpNMnUxT2QycXBERFZFSHRrbU54TFJ6QkU1UjU5ZXEzR3RMc0hfUDU4TEVGOG9kaU9pdW1BeXpkMnpaa3JEZV9UWWZLVk5K?oc=5",
+    "impact": "📰 일반",
+    "time": "12/14 04:30"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound",
+    "impact": "📰 일반",
+    "time": "12/14 04:30"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Tech Turbulence Is Set to Fuel More Volatility Spikes in 2027",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-13/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027",
+    "impact": "📰 일반",
+    "time": "12/14 04:30"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 삼성",
     "press": "한겨레",
     "title": "삼성, 하이닉스와 HBM 점유율 격차 1년 만에 ‘한 자릿수’로 추격",
@@ -2947,56 +2997,6 @@
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UWllkUkdKR1RJS1hjUHlrX2xFY2FjNGZqWHFzdXJjbU9DaDdHZUlKQk9DUXZTc3MzZFpVVHd2SjNNR0F3bEJWWDloNWdDQnlxSXEyQXdMWFVhcGxDX25wWGZ3aUxBMS14cktGRFVMRG1nRFcxMFHSAXZBVV95cUxONDNrYXhldERpOGZaQkJXeENHSW1VVXdEOG56cmJiZTh1eUxmczJwM0JuaExPUkljNGhxNkhfMjctbjM4d0xsWWFmSUZUd245dnVjSFpoZzMwYlJyQ3Fad1p5bHVaaktFR3JOT1JNcy1lX2RaLVNn?oc=5",
     "impact": "🔥 주요속보",
-    "time": "12/12 07:19"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "월스트리트 규제 당국은 GameStop 이후 공매도 공개 규칙에 대한 변경 사항을 발표했습니다.",
-    "sub_title": "Wall Street regulator rolls out changes to post-GameStop short-selling disclosure rules",
-    "link": "https://www.reuters.com/legal/government/wall-street-regulator-rolls-out-changes-post-gamestop-short-selling-disclosure-2026-12-11/",
-    "impact": "📰 일반",
-    "time": "12/12 07:19"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "투자자들이 안도감과 두려움 사이를 오가면서 10년 만기 국채 수익률이 빠르게 하락하고 있습니다.",
-    "sub_title": "10-year Treasury yield is falling fast as investors flip between relief and fear",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f16e096b-e957-4ea4-a4a6-71b5f109bacd&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/12 07:19"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Jensen Huang은 보안 허가가 있는지 확신할 수 없었습니다. 그게 어떻게 가능합니까?",
-    "sub_title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-    "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/12 07:19"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "리사 쿡의 변호사들은 백악관이 그녀를 기소할 기반을 마련하고 있다고 말했습니다.",
-    "sub_title": "Lisa Cook's lawyers say White House is laying groundwork to prosecute her",
-    "link": "https://finance.yahoo.com/economy/policy/article/lisa-cooks-lawyers-say-white-house-is-laying-groundwork-to-prosecute-her-172923640.html",
-    "impact": "📰 일반",
-    "time": "12/12 07:19"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Nvidia의 Jensen Huang이 의회를 다시 좌절시켰습니다. 워싱턴이 그를 축출할 수 있는 방법이 있나요?",
-    "sub_title": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
-    "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00",
-    "impact": "📰 일반",
     "time": "12/12 07:19"
   }
 ]
