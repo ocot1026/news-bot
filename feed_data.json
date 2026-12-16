@@ -2,6 +2,326 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "[뉴욕증시] 애플이 확인해준 반도체 수요…필리지수 6%↑ 마감",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0emJCbHkyQi1VVVAtX3l0NmVWWkdoY1ZmV05fUTZKTWlqZXdZNmJHajZGbjV0V3dsSGwxV1NkQTVPeFhjckhEc3RBMXY1X05aZDFleDc3dUZmYmVpMV83UDJjNmtvWEpkSzBSTGhDYUc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 삼성전자",
+    "press": "MBC 뉴스",
+    "title": "삼성전자, 텍사스 투자 181조 원으로 확대‥공장 3곳 추가 건설",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52V0hZcDZ0YVlaSDVWTWJEMU5oQkNxbzFTbFhYWTd5MGdkZDlpYzBhMTNETHBTMDBwbVZ3YTZpYzlHWVRRdjdmc2hvR1BiR2x4OC1ZaENsRldxQ3VMRGRvUDRrVy1aMWhBUmFkZkZDSlVQMlB1bkHSAXZBVV95cUxOOU8tbXRPeU5ybHZXMU80a1FVYkVldGhnLVNrc242YjNUNl9SSGZqU092cDVZd2pDeldNWkpZWmdUazB5cVRzYzNwaFVpYnFfUFJ3VjMwTlp6YThFaWhOb1VFb1plLW1teng0cmRHVUVkS3hMRmN3?oc=5",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "머니투데이",
+    "title": "韓경제에 '질문' 던진 최태원 \"반도체 안주 말고 '넥스트 성장 모델' 만들어야\"",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82Zk9FYkhZcWI5UGZfRUFOVDhleVNyVlNuaFJRUDc5RDdtTGo0M3RTNHFoeEU3U3hhZDYxWjQtTDBLQ2NxSlhBV0NXT2JOTVNiWlJoaWRhdEZLOFNjZFdtSGJLZWFvMm13YWZvRtIBckFVX3lxTFBlamhLbWVhS3FzQjFSWjdUS0I1MEJBaS1aQUk5clBGcXZPQnBCUnVHVENTdVlZSDRTTUNGd01UMUFNRFFoYnUyZ1VYb1VfZ0FkU3FkWUtnSEhULXdTcmZoa2RpejRJNm90cWVZWS0zUllHdw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "조선일보",
+    "title": "\"재초환 폐지하라\" 들고일어난 전국 재건축 조합",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWi1zRVBzdkliSm9pX2tQSXVsVzUyUUV5TlpUaFd2QTRJQW1JMTJsUFlaNjA4TEFTdmlEYTNWaHhyTXhaS0lvdUU0SzNZV0NMaG91ZUtaZ2psWU5IXzZPQWYyNkctVGNtX1ZicHdEbVE5YW9hbFJRWHlfNGFucjYyajI0MFFnNDRB?oc=5",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 트럼프",
+    "press": "한겨레",
+    "title": "트럼프, 이 대통령·다카이치 앞 ‘알래스카 가스관 투자’ 못 박기 발언",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2d1RTZBR0l2V3ZZRUM1TkJCSGxHcmg0QS1SS2poWUc4NEFLdWk2ZnJfdzNkRmxUNDRtVHVyX3p4Vm5VMFFNd0Jsa2t5a1ZMajFyYm83anZqQkFtZDhqR1ZTNFRQVTg4RFhBRHE1dzJQUnBINjljLWliLWFQd0RmT1p3?oc=5",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합인포맥스",
+    "title": "3조원 분배 앞둔 블랙록 ETF 'EWY'…환율까지 흔들었나",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GVWVaNjFBcVp5dUczenkwaXZ2ekpHaEFTMVl4eGFoeldJMlJWLUJLNzQxeFI2UTQ5WkpoLXJ6YmgwWnNKcG9EN3dfUElacVNRMFNzZ2N4aWo4NFlIUms4QjdZN21KcUVuaVByT0ZuWW0?oc=5",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "JTBC",
+    "title": "이 대통령, ‘모두의 AI’ 성능 논란에 “바보라 흉보고 놀리면 진짜 바보 된다”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xZlVBdHNJVFlLc1FGaHdjZHBxdENmd2c4MmtjVW1MNUpWYjVOTU1kU3JSOUxwN25QbFlDOEhRVktRbXptdFVXTEE2WXllTVdzSXRmcA?oc=5",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 동아제약",
+    "press": "MEDI:GATE NEWS",
+    "title": "동아제약, 에코바디스 ESG 평가 ‘실버’ 메달 획득",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yYWN2dlR0MGRucGVEODJQb1g3M2VPOWdRaHk5YzFSMlFfMG5KVUJuZ2d1Tk4zeUhVMWhHUG5URmxGMlhYZU5yWDhfZnc3ZkN6YlpERTFEdw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "KBS 뉴스",
+    "title": "미국 4개주, AI기업에 ‘고위험AI 중단’ 소송…“러시안룰렛 멈춰야”",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94N1M3MVJaMVU2M3YzRjF6amJiWlNjTHZsaExHQzVISU1xZUZFeXdHNndHd2pqRzhFdnlFN241M3ZnMjh2alZfZnoxV3UyRm1zWTFuVFd5ZUplMzg?oc=5",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "IT조선",
+    "title": "안방 AI 비서 시장, 외산에 내준 네카오… 추론·한국어 성능도 밀려",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95eWxGNWc3cmZ0RGhBM3hfMlotSlptaDVfa3ZNSHNPLU9tc2NBbXI3X3pDOUtNbEppdk9BWDZ0cHZZMldIRnFJSWRjdWJuRDNMcmhDZXVLVGdYdUI2dlhKY1dRbkZXV25DeHNHUUpXLUrSAXRBVV95cUxPdmItOTFrblNwTXppWjZGYmtFMnhPNGZCc1ZfVk56bEVHX0M5UEMzeTlXblIwdjFFNHVabHgwZjg3SnUzcHVZVkNhVEVhbXlpVVZoaEJLUXpDdi12SDc5ZG5zWXM4Z2ZFVXR3ODJWTnkzeENsUA?oc=5",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 금감원",
+    "press": "MBC 뉴스",
+    "title": "금감원, AI 해킹 대응할 '디지털금융보안국' 신설",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54UlVvZHktb3FrWktEaC01YWhlendwaWxzQklSbkVJcHMxRmV1X19DRkw1eXk4WEttbUVhckgxVUh1dFJlTFhMbUFWZEl5X04wX19qSWJ1MXhSWVhWRmlIbk5HYlJ4RmhuR2g1ZUl2WFdsd1E2VXfSAXZBVV95cUxQcEFKZGswOWUxVGtIbjR1TkJzMW9HTTRPMWh6ZmhqazRyUU1FdTRwc2x1b3JQZFpsMWVLNHM3RWYta1lrLUY2N241U0NBNGVpazctMkNGaWt0QU91VzhGWXVadmNOc0gtUHRaWGgxU3BHcW1mQVln?oc=5",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내종목",
+    "press": "뉴스드림",
+    "title": "[특징주] 코스피 시총 상위 '와르르'…삼성바이오로직스 7.4%↓",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PemlpWUJfNm4wTUlQZ1E3M0FnWUFTX1lrMkQwOVVFV1NPQTFYSjkxcnBhbXZDRC12T0RmSDBrSHFFenhEWUdFUXROZ3Z1V3hNSWp4bHJxdzBZWm1TTWk4T1dRMGhyRndWRDJlRVdKSUJaSExGV0ww0gFuQVVfeXFMUDhFSDNkb2hBREJmRFpMWWtFMEZjTk9EbXZLX0JYeERSbjJ4TlNtTnFvY0dtZFhjcjRaY3FPOFRlV1VuMjM1eTNYRldUVm1QOGZrZDRPX3VxOUxpWG1tUEgzSy02RURKYkE1bk9OcUE?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내종목",
+    "press": "스트레이트뉴스",
+    "title": "코스피, 3분기 누적 매출 3000조…업종별 온도차",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UWjBlV3lfZUJuT2VQMFltQVBTdEJrNk5IbXZPUUl5ZjBJQ1pmY2hMVVhrTlBuVTNMMW5OVWlWY2NtOGliN1M2Y1dIYi1veWxxdGQ3RHM3bjhIQUVDR0hONG05MDM5TExEN2hyS01adE01TnfSAXdBVV95cUxNb2NKc0poVUszamFHSmpNQnBkU3dfb0M0bklSZjY0WUUxaXJ4aEU0T1p1aHN3a1c1Y2JMemJVX05hMDRuMzhTTVcwV0xJMS1GMlAwbjBCcURYTGRkS2ZpRXd0V1d5X3hWRGpnSDJabThHS2xsQUpyYw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내종목",
+    "press": "이투데이",
+    "title": "[베스트&워스트] 이스트에이드 96% 급등·AI 보안주 강세…동전주·계약 해지 종목은 찬바람",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lUGNyV1lWdEQ5UEs0OFZMbFllUDJqcHlNZWE1VzVrZnhmc01sUFFaVjRYUXBlb2hLNXZ4TXVPTEJTdjc3bmRPbVFzc0lsY2xzaG1Ecg?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "US Stocks Soar as Improved AI Sentiment Boosts Tech Shares",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
+    "impact": "🔥 주요속보",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Micron’s earnings are expected to show major growth — but Wall Street is jittery",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=33741def-e023-4d84-8d4e-4ff2d82ab646&mod=mw_rss_bulletins",
+    "impact": "🔥 주요속보",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Trading Day: Stocks bounce back, dollar surges",
+    "sub_title": "",
+    "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-16/",
+    "impact": "🔥 주요속보",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
+    "sub_title": "",
+    "link": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+    "sub_title": "",
+    "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+    "sub_title": "",
+    "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Tech Stocks Bounce Back",
+    "sub_title": "",
+    "link": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "US stocks rally, powered by tech shares",
+    "sub_title": "",
+    "link": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Charles Schwab's thinkorswim trading platform experiencing outage",
+    "sub_title": "",
+    "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "S&P 500, Nasdaq close sharply higher as tech stocks bounce; Dow rises 200 points",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2e7a0087-2243-469b-9ae0-8808638a08a2&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Uber Is Planning to Launch a Credit Card for Loyal Members Again",
+    "sub_title": "",
+    "link": "https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "ABC Extends ‘Jimmy Kimmel Live!’ for Another Year",
+    "sub_title": "",
+    "link": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Dow up, S&P 500 and Nasdaq rising sharply in final hour as tech stocks bounce",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c532ffdb-d747-4977-90c1-9de29c497a05&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "OBC 뉴스",
+    "title": "도쿄｜美·中 반도체 협력에 日증시 급반전…닛케이 5만8000선 방어",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wYlczUW1ISml0WHN6NUg4aGY3OGhiNUs1NkFaOTRnLXFPcHVSc2Jaa1liRFBsYkFwaGY5bWVlbFNzdjNmdzFWdGRmSVdZRlVERms2ZEktd2ktclpCQWwzVHExLU50Uk5JWkE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "초이스스탁US",
+    "title": "닛케이 반등 5만 9814 마감…FOMC 소화·엔비디아 호재",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10SWtRdDMyVDNrZE1WdGFQd0F6MkxJYWRiYzNVTndJa2M3ZGtadXJqR3RSVVk3elY3YWlZeEJzbHlTYWMyS2d5WEhnSTNNWEotdkhEYXVHci1wUGtXMDVnMXlDU1hfQkE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 LCC",
+    "press": "블로터",
+    "title": "LCC 실적 가른 일본 노선…통합 진에어 출범, 불붙는 3사 경쟁",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3NGRaSzJZQklQZ1MzdnNndUdtSFpzLXlFdEZaaVlCeWNJeDhXQjdfVENvaGVSY1Q4T29FbmRGYm5ZWmhxRnp1Zm9ESEhhRkxUaHAxZm5YT0dTWWRITlNCOTdSaW1FSktm0gFsQVVfeXFMT3NYTENqanZEWkZnZGxySXY2cTdJSkVJclUtSndjQ0V6X2Y4TXFFQlZoaktteGExR3VxX2hhNl9KU2JYdTVkcGNhY0thdDhldEQzbnBfNEpuSll2eGVsOFJTcHdYS1FKbEk0QVdQ?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/17 07:22"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "연합뉴스",
     "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)",
     "sub_title": "",
@@ -2678,325 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kemdab1N6VzNsV3pqdUwzVEszYXlhSHMzZWVyVkRJQmVJU3J4bkhfekg1OUJfTnRoUlBBY3NOQThNeWdVTkJZWDNheklibjJfQktCRg?oc=5",
     "impact": "📰 일반",
     "time": "12/13 23:53"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 삼성전자",
-    "press": "중앙일보",
-    "title": "삼성전자, AI 반도체 스타트업 리벨리온에 3000억원 투자 검토｜Global Money Club",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlOXdnSk00M1M2V2dNclFXUTFSNnhINWg4RUlZeENFRGsxb3h3cjFlM0I3N09Ua3U0UVlXcGRlSzZkYkVxemhtM2hvbk9TY1V6RGJtdFRUQkFPaFE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 23:53"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "뉴스1",
-    "title": "국민연금 내년 보험료율 10%…월급 300만원 직장인 월 15만원 낸다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EWXBBc0YwcEVSUGp1Wmt2dDB4X2xDWi1lZzRlQ3RSQUxBbWptNEd1N1NobEpfaTM2Ym5PMkpTbmhnTWZ2dXh4dloycGZLSVZhS0NoUA?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 23:53"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "문화일보",
-    "title": "“헉, 택배비 4000원 냈는데 270만 원 결제됐다”…‘배송 진행 불가’ 문자, 절대 열면 안되는 이유",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YckRWUHc3V05DMEd6WE1KczRoNjJGN3ViSGNkTVZmcVQwMHhWajV2Ukc1NjJoblhaaUNpV2J6WnNTd0p1OWtoOGYxRGtPYW1T?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 23:53"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "브릿지경제",
-    "title": "홍지선 “서울·경기 토허구역 재지정 무게…전월세 등 추가 대책 연내 발표”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KazZhM0dLMjVobmhMUU1YS24zdDZmUGFROEhTNmYzbV8tQUhvak1hcGtKaEh4M3o4cVRCc05xVXNWeDlKaFE0SzBlZ0hSdTZ5a2s5QmVSRGNxQQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 23:53"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "조선일보",
-    "title": "中은 임상 세계 1위 도약했는데…의료 강국 한국은 2·3상 10위권 밖",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOODRYNDR5ZU80VTlETUJoTk5PaDlVbWJoRFBSUWVtcXA2OVI2YTNldEFIVXp4dW5WV2ZSc0d3Q1dwOTlWN092VTR2Y2VNTlJKRUwtS0RLWHJPQ1JWMUFtTGpoV1ZlVW9NSXA1TkQ5c2RLVmZ5WDktbHF5TnVKejg2TWU4Yw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 23:53"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "연준이 인플레이션에 대한 태도를 바꾸고 금리 인상에 대해 강경하게 이야기하게 된 이유는 무엇입니까?",
-    "sub_title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-    "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b",
-    "impact": "📰 일반",
-    "time": "12/13 23:53"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Lutnick이 의회로 향하면서 AI 인프라 주식은 두 가지 주요 테스트에 직면",
-    "sub_title": "AI infrastructure stocks face two key tests as Lutnick heads to Congress",
-    "link": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html",
-    "impact": "📰 일반",
-    "time": "12/13 22:41"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "유럽의 전력 시장 격동주는 겨울에 대한 경고입니다",
-    "sub_title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
-    "impact": "📰 일반",
-    "time": "12/13 22:41"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "사우디 억만장자, 리야드 은행의 웰스 펀드 지분 매입 제안",
-    "sub_title": "Saudi Billionaire Offers to Buy Wealth Fund Stake in Riyad Bank",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-13/kingdom-holding-in-pact-to-buy-riyad-bank-stake-from-wealth-fund",
-    "impact": "📰 일반",
-    "time": "12/13 22:41"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "호르무즈에서 피격된 유조선에 인도 선원 19명이 탑승했다고 국방부가 밝혔습니다.",
-    "sub_title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
-    "impact": "📰 일반",
-    "time": "12/13 22:41"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "지디넷코리아",
-    "title": "英 \"소수 빅테크 AI쏠림, 시스템 리스크 초래\" 경고",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MdldIS25scXY3SUUzMUMzRDNBclREOGc0anlFT1hRZkJZd3JSSzJGSDNha0taRktadFRVeWF5X2hyREtVM3FFbnNGc0k5cktpb1E4Ti1n?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 21:06"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "맑은뉴스",
-    "title": "\"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5cUNieWxLaktOMVA4SWNXMU9KRy10bld3YTJHMVcxLWNCalZiRVlCNnhxZzNnT1B5S1YtMkdETUdKWUxRc0VnZHRRT3pSSVJJZUtucUJUWjhtOHRwa1dsRlQyS09iSjQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 21:06"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "조선일보",
-    "title": "AI 수익성 논란에 삼성전자·SK하이닉스 시가총액 비중 7개월 만에 최저",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdzRJcXVRc2kwcHJ0elEzaTRvcmt0ZDkxbHdtSHg4U2tUeXBMQy1yNllLTTBjM29iMFVUQTZxRHRIcDJuRVNGM0lpTDBtNlBPX0lNM3VocHY5UGRLZkg3RVZiT0lTU1Zabk5ROVhpQTRFczBOQkdOcktwelJaZ3RRbw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 21:06"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한겨레",
-    "title": "부동산이 가른 순자산 격차…수도권이 비수도권 2.7배",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NLVp4RG5YclBNZUtTS1NQZ0t5Z3BXRHlIZ3JlTDFsRnkzTWdCYmw2ZkxwNzR4NXFPb2lhQ0RndmdvZVV0R0VqaUpRc05jaDZ5N19KOF9aV3o2VGtSNjlVOS1yd2lqS2tKcjlFa1AzUms0QQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 21:06"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 삼성전자",
-    "press": "연합인포맥스",
-    "title": "삼성전자, 토종 AI반도체 '리벨리온'에 3천억 베팅…몸값 5조원 책정",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoNlNzOENLdFBQOVlTbF9Kak5GS3ozd0NlY2pwaE00R0hCWnNFVFN1bFgxUG5nVEREY0UxcG9USVNyR3p6VXpxNzdIZlVsNFU5cXd1UDhWV2s1MjBjZW02QUJ0cWxjeXdiaXJPbjJFS08?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 21:06"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "마켓인",
-    "title": "꿈쩍 않는 DL 회장…“브레이크 고장난 오너경영이 리스크 키워”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LM1ZuQ2RPRFNrRG1jV0w2YVI2S05EbmdxWTZMMXczbnQwSU0wQUxfbVZMdGNWc0RlMm5xUUxSZEdxcE00ZkJhSHB1akJrX2I5YUhRR0tKSHI3NDluU0pyWTJSamxvdjd2WDNDeFZwWGhTYTg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 21:06"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "홍지선 \"서울 집값, 안정세 정착됐단 판단 일러\"…토허제 재지정에 무게",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBndndlUTUwS09fODRfc0F3TkJwTDZIUGVVQlphVXdSX3F5M0RlOWxEbGx1a2ZqU2d4aDJuTkQxNENNbkRhSGdCT0dXQTFId2Nfa05XR2p4c1M0QQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 21:06"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "경향신문",
-    "title": "산타는 해를 넘겨 왔다···코스피 ‘산타 랠리’는 연초에?",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90amZNX1kxTnVRN3NobzlWcm4yc2MxTm54dXRPMXJLZWtTQjlYNzQ1UWRXX0ZyZ1RVQlBTQzZFdkZ1NUlyM2NkZFZMa2dyV1hCalF2czNMTUhiQQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 21:06"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "뉴스1",
-    "title": "\"뉴욕 강세장 끝물 조짐…연준, 성장 둔화기 금리인상 딜레마\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwd2hlejAzaHlmdmY3Y0xqX0NmV1VHV25UTFZ4WUV4cUJFaUc5dVRJaGxtZmUySE14ajUtUHJEZGVBRWp5andJWmQzOTBXQnpIMW1WSWQwSk4?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 21:06"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 코트라",
-    "press": "연합뉴스",
-    "title": "[게시판] 코트라, 중국 서비스산업 동향·진출여건 보고서",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DVl9ZcF9ZUXhwMm5Ed3Z2X0cyZnAwbVkxcjRhVlhYVjNZYWFpcG1Od2FKQVAwdTZIN3ZhSHo1eVkySzBjcUc5dW1fczhERWVyenlocEZlcm52YzDSAWBBVV95cUxPcFc2MVBneUwzbm5RQ0NpOTdWYkJNWHBidnRBa09Gd3p6Vkt3MzBsOUxybkpZZTNNSW11TGdSQ0NZYUgtb0ZuU0Q3TnBlSE5CZW9raTc3MTFVOFRrV1BrZXE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 21:06"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내종목",
-    "press": "한겨레",
-    "title": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wN20xUkkzUzYtc0xOMjhWbERjNGFFS0t6MXNWYlVmS0lUOXFOdHBEaFZGUzUtS2dncjVjU09NajRGS1UycEZzLVhDMVZ6a3NFajM5VHdmZ2JXQTNaRU13M1RsRHVGVVU?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 21:06"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "£22의 비둘기 모자는 영국의 박물관이 어떻게 변화하고 있는지, 그리고 '분위기'를 포용하는지 보여줍니다.",
-    "sub_title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-    "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-    "impact": "📰 일반",
-    "time": "12/13 21:06"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스",
-    "title": "[AI위클리] 'AI 비서' 경쟁 가속화…AI 접목 산업·보안으로 확산",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByYjVXZnA2cTdNMGJMdkhMY1VGR3dEQkxaS0NDSl9jTjZ5U05iWDk1VHVGMkxIckgyLWpaeEpQYjNoLTFYRklxY3FRYXRqWVk1bnE1Q3NqWU1zRmfSAWBBVV95cUxNNWRvMWpBU2VpbUsxUDJ3M09OVXdaY2hfMW9iVERqdlc3Rk14SWlzZE5LY1p5akpkaktkWVQ2TE9jN3g0b2MxVnFIY2pfUF95bnFLRHlGZ1J0THBYZjM0dGw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 19:59"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "마켓인",
-    "title": "HD현대重, 국내 조선사 최초 美 사이버보안 인증 'CMMC 레벨2' 획득",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05MWpyRVg4SmxWbm1EWHFFeTdmQXlqZUdna3FjdnNrZHRWYzNGUzhHcDM5V09xN3lFSG1reTZqbHpRUDlFYTgyd1VFX2txTXBrVEh2SVhCNVUwZVB1MkJ3UWNwZEZ0MzlTMmV0M19oWmU0VGc?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 19:59"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합뉴스 한민족센터",
-    "title": "직장인 5명 중 1명 \"회사서 희망퇴직·권고사직 추진 중\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MaWlFZnQ4OERLYUxvcXZPUW9DcFplQm9hbmtYMEFfWlN2YnRYdVBPdU5rUzVwNlZnNzR1NDFHa09iLUZSdmRtWW1OMi1uUUpDM0liNzRFb3JJTW5ZTlhvYmYzaXYzNEYtQU5TMnFuOGZVaWwz?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 19:59"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "Chosunbiz",
-    "title": "삼성전자 HBM 점유율 2분기 연속 상승… ‘1위’ SK하이닉스와 격차 1년 새 33→9%p",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVzEwSEtIVHBwdWdLVGREWmtFWk8wNU1PVzE3VUlOUDFuVmh6d1l0OWhvX0lQRzFiU1FTU1NnWDR4bUdVV09kNm5zNWg5RGM0c2t5WndwSWkyYTlnNng4TnNfZWVkdjhUVGsyLVBQTHlKSVhieDdwbl9BTmpjblFZd01B0gGWAUFVX3lxTE5YUmlpdWdJUTlYNG1oTHJNR2dmUE5mb1VrOGtXbzJYNUtTMmUtQjNUWFNnM056Zmdzc3dmc2RiWTloZTc2MzJ5WjJscTliaWVtZjJfMnMzTDNYR0tBOGFwN1ZBVkZBdEthOWM2SnJNWnZrMG5kN3hmek1XazlqWFExZWwzZFItb1U5UGtNbVNrTjVZRUd4Zw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 19:59"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한국경제",
-    "title": "\"본전은 찾아야죠\"…11조 날린 서학개미들 몰려간 곳",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3WFBhcV90LWVuaW5JRms0MkxubzJoYkUxZ2JNSGRXMXZEeDZlLVdHZlpBbkhPbGV3bmM4V0ZzcXZ6NGdFb1F5MVloMEpSaE1nLW9pQnduY19Gdw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 19:59"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "Chosunbiz",
-    "title": "폐배터리서 리튬 뽑으면 ‘제조업’ 인정한다… 막혔던 기업 투자 풀리나",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzUxT1NYMUw2TVN3QkJ5blFpTk9tWl9YMDVxVlBDdHVUN1VZdi1vR2RVM05sbDlKcGJTbjh1VG1FbVFkdE5CUlpBb1l4dHAySlgwRWJjbXNoMmxRZHVQWk5USldJNTBtLTlxUHlWYzBwYXB1R2poaGJEM3h6UzdNWHU0MmbSAZgBQVVfeXFMT212Rko0elNEN08zWHdnemlxaWNhcFBqZ1VYLU1rVXEwU3Q2d2FDU0tNVE96SGk1Y203bFY4NHhPNjdMU3pieUM1ZlhFT0xkbWJFemVKNVR2MUROWEtnMUhJMGpZSFZoUnpObWJEN1YzNDFabXY1Y3BudUg2X1dBYmFTc2owNTBuY192NVZZc0dvSGN0N3ZEYUg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 19:59"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "메트로신문",
-    "title": "[M-커버스토리] 해외로 가는 K-자동차…국내 생산 400만대 지킬 수 있나",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JLUtFSE9VUFVqRUlXWExMTTVzeDl0dWVabmtZT3cxTm1ReW9iZTd3MEl5N1JzMjRFQVhvV1lPc0FyZV9GMmNVZTAzZU9td18yUFJjVU4xWHZBYmFEcGJkdw?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 19:59"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "머니투데이",
-    "title": "석유 최고가격 60원 내리자 기름값 이틀 새 4원 넘게 하락",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZeTExbWxuVjlrRjI2bUd1c1N4Y1M0Zm1iQ2g4WmplajN4MC1EZW51ZFJuaTFCX2RpNkpnZnlweVJkVGw1UVNkLTAwekVEWWpSLTk1SFIxQjNlWVJkcmlDMWRZdWxId002eDdB0gFwQVVfeXFMTkdCOGM3d2NxMHdyOWROMEtwdGNYbnNRWUhOc2RHVUdaTDVvc3pLc2FKaHFPYzVmNUpfTUhZVzdrcFI4QXBjRTI3TFp5cXpFdjdkakNXQWtxSjNFa0EtTmo4YUdCSjlZQmlzWFpobnhuWA?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 19:59"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "톱스타뉴스",
-    "title": "코스피 5000선 위기…지수 반등해도 레버리지 ETF 손실 남는 이유",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92QmFxRGFGUzVjZGtZM3NMeF94ellxNjVvdTdfaVJjRUJpXzNpbHZfQ0NPUG5tM0tETW5fMTJtcm8xa2lRRDZFZVVoTjlsZXNxaWlzaHJHTEVqRHIyZEJPTERQcDhvQlZxNjFjY1Z6QXd0UQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 19:59"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "뉴스1",
-    "title": "공동현관 비번 등 풀무원 고객 57만명 개인정보 유출",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12amFlX0RHT0tvWV9lRXpLd2lvYlB1Qi1IZHlTdktqdzZtc0ZZS1JjNXNlRVpRSUs5T2hfelZUVlV6WXZyUEFaNmhJWQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/13 19:59"
   }
 ]
