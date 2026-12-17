@@ -1,6 +1,146 @@
 [
   {
     "category": "KR",
+    "tag": "🇰🇷 국내종목",
+    "press": "더페어",
+    "title": "[심층분석] 2027년 국내외 증시, AI 수익화 검증·고금리속 ‘실적 장세’ 본격화",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oQVlSbEpBSDJ0b2NLUFlIRHZrY19CdFFjU2ZPa3JtSndlRHFNTjRrc012V0RYaVcxZ3F3cC1HbTR0bkFQS01YdmlOVDRqQ3pPTThRMXR3djNsTlU0V0dVelZJNVplV1FRVEFFX3JkN3nSAXRBVV95cUxPQUlSRGVLeW1wUHBQZ3J2cEFDeEJKazN6aUszN2xuS3dadU9uSERvbzN6MmFWcFRSbC1kTHdZR2JPSkY1UFBCT0JZQXZUQmQ0cFZlWVJJQnBXb3RmZVdIc21TMmV6RDFRMWpCODI3aVhSWUNWeA?oc=5",
+    "impact": "🔥 주요속보",
+    "time": "12/18 08:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "나스닥-100 선물 하락, 마이크론의 실적 부진으로 인해 하락",
+    "sub_title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump",
+    "link": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+    "impact": "🔥 주요속보",
+    "time": "12/18 08:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "국가 부채 추적기: 미국 납세자(귀하)는 2026년 12월 17일 현재 $40,863,725,428,295.45의 부채를 지고 있습니다.",
+    "sub_title": "National Debt Tracker: American taxpayers (you) are now on the hook for $40,863,725,428,295.45 as of 12/17/26",
+    "link": "https://foxbusiness.com/economy/us-national-debt-tracker",
+    "impact": "📰 일반",
+    "time": "12/18 08:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "HKMA의 새로운 위안화 유동성 시설, 비용과 설정 장애물에 직면",
+    "sub_title": "HKMA’s New Yuan Liquidity Facility Faces Cost, Setup Hurdles",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/hkma-s-new-yuan-liquidity-facility-faces-cost-setup-hurdles",
+    "impact": "📰 일반",
+    "time": "12/18 08:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "아마존을 겨냥한 NYC의 배송 규제 법안이 어떻게 국가 청사진이 될 수 있는지",
+    "sub_title": "How NYC’s delivery regulation bill targeting Amazon could become a national blueprint",
+    "link": "https://foxbusiness.com/politics/how-nycs-delivery-regulation-bill-targeting-amazon-could-become-national-blueprint",
+    "impact": "📰 일반",
+    "time": "12/18 08:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "에너지 허용법이 논쟁을 불러일으키면서 Big Tech는 AI 수익을 제공해야 한다는 압력에 직면해 있습니다.",
+    "sub_title": "Big Tech faces pressure to deliver AI returns as energy permitting laws spark debate",
+    "link": "https://www.foxbusiness.com/video/6409817991112",
+    "impact": "📰 일반",
+    "time": "12/18 08:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "일본 상장기업, 2013년 이후 최대 하락세 예상",
+    "sub_title": "Japan’s Listed Companies Set for Biggest Decline Since 2013",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-listed-companies-set-for-biggest-decline-since-2013",
+    "impact": "📰 일반",
+    "time": "12/18 08:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "VI자산운용, 호주 타나라 크레딧 파트너 인수",
+    "sub_title": "VI Asset Management to Buy Australia’s Tanarra Credit Partners",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/vi-asset-management-to-buy-australia-s-tanarra-credit-partners",
+    "impact": "📰 일반",
+    "time": "12/18 08:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "나이키의 수익과 느린 턴어라운드 계획은 월스트리트의 인내심을 시험한다",
+    "sub_title": "Nike’s earnings and slow turnaround plans test Wall Street’s patience",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b71e670e-b324-4517-9ca0-959966b5b716&mod=mw_rss_bulletins",
+    "impact": "🔥 주요속보",
+    "time": "12/18 08:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "AI 부활로 아시아 주식 상승 예정, 채권 하락: 시장 마무리",
+    "sub_title": "Asian Stocks Set to Rise on AI Revival, Bonds Drop: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+    "impact": "📰 일반",
+    "time": "12/18 08:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "NYC는 Amazon의 반대에도 불구하고 Mamdani가 지원하는 법안을 승인했습니다.",
+    "sub_title": "NYC approves Mamdani-backed bill over Amazon's objection",
+    "link": "https://finance.yahoo.com/technology/article/nyc-passes-mamdani-backed-bill-that-amazon-said-will-make-it-move-delivery-operations-out-of-the-city-212134148.html",
+    "impact": "📰 일반",
+    "time": "12/18 08:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "TRADING DAY Nvidia, 월스트리트 급등 가속화",
+    "sub_title": "TRADING DAY Nvidia supercharges Wall Street surge",
+    "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-17/",
+    "impact": "🔥 주요속보",
+    "time": "12/18 08:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "금요일의 9조 달러 '삼중 마녀'는 연말 괴물 집회의 길을 열 수 있습니다",
+    "sub_title": "Friday's $9 trillion ‘triple witching’ may clear path for monster year-end rally",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72259ecc-a786-4068-a961-bb1624d00592&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/18 08:31"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "마이크론 수익이 나갔고 주가도 하락했습니다. 알아야 할 사항은 다음과 같습니다.",
+    "sub_title": "Micron earnings are out — and the stock is down. Here’s what to know.",
+    "link": "https://www.marketwatch.com/livecoverage/micron-earnings-stock-mu-results-guidance-q1",
+    "impact": "🔥 주요속보",
+    "time": "12/18 08:31"
+  },
+  {
+    "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "KBS 뉴스",
     "title": "“허위증언·단세포생물” 초당적 질타…러트닉 “가짜뉴스” 반발",
@@ -2858,145 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rWTk3emQzaEtCS0J1STVLX09PaTJWbVBqQTF3aV9remxwTGxxRHZUdFpMWWF2amkxcExtY3E2RTZraU11eHlWRm1SdnFUTDFDSGFJWlNsZXo1ZjFqdE5mT9IBeEFVX3lxTE9jbGlSZGlJT2ZoaGFFVTFsbmlYTkFVSDNmeXkxdXI3YzRQTmtDRFBzT28tVkg4ZEZKdjNvMHhyb19odTh0azhHZ0gzNzAwRk5DNW9ETXc1ZGR0ODd5TnFsLUI1dUJISVk5TXZrdFoxbzQ1a0JEbnFWTA?oc=5",
     "impact": "📰 일반",
     "time": "12/14 19:06"
-  },
-  {
-    "category": "CN",
-    "tag": "🇨🇳 중화권증시",
-    "press": "아주경제",
-    "title": "中기업 IPO 월가에 안맡겨 중금공사, 홍콩 IPO 주관 1위",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54elk3bFZTTnJqUHFzbHhSZVRzNHdxcVpvZ2pGb3FxbXJva2lkNmxXUDJJclVsa0RyZzdFaGdJVjFqbHFhOVFVc2xHMV83NFVzeldqUFVqOVVOQdIBWEFVX3lxTFBNaEtCSzJaNWg0alpadGtrc3dxRFZQd0JZaExSTEk3UjRka19GUmIxaHlKZUlLTTdJanNHOEhTSEhLR0gyaE5fVmNadmlnMmZtRUZad1ZueGo?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/14 19:06"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "한국은행 \"정년 65세로 늘리면 근로자·은퇴자 모두 이득\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42WFNqQ1BGV0hBUktkNHliMm5UVFRBUFRIRk0xeTdOV3RJWjVSOFRJVVpzVEI4MDlyOFRsOXI4YjZyRGMxUlBveHNYMmVJOVhQbFVvSWpMcXZ1amFpMFl6S2tuN3F2OGphRjNreDhWc2dyUFhDY0HSAXZBVV95cUxOa1l6T004RW1sdlhPb214OGQ3TlZyNlZaTldyWVE3dmxkLWlyU2dReDlWeTZ0Rkc0dlEzb2ZNM0dBd01KM1NfckhmRjZTdHc4SUdfSF9LRWNZN2lRb1pubHlOMC00QWF1OTRiTWJyY0JrN3UwNnN3?oc=5",
-    "impact": "📰 일반",
-    "time": "12/14 16:31"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "\"국민 누구나 AI 비서 쓴다\"…SKT·카카오·KT, '모두의 AI' 대공개",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVVEJfX2dMWW9EUTJXc2JmY0Y4RzhDc2lpN1lIbVNqdXZiRV9UTzc5T0VVTWs2MzAtZDh5b3VRRHpQVDhDNzlpdWRWdEVKQzN0b3lzZWcyVnlWcEtPSjJteVRUT2NjS182TWljeDk4Umk?oc=5",
-    "impact": "📰 일반",
-    "time": "12/14 16:31"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "한겨레",
-    "title": "정부, 토허구역 ‘재지정 유력’ 검토…전월세 시장 부담 우려도",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83dEluM0dtbnFONVREQ1JMd3FUZ2JPaG9wZnJHRGw1WG9GNUZIQ01lNFhYQlBQYkRPSldHZWdyM3VVczhBTGRhTERyblA1NG5BRVYwenVSR1VmRHZzakozOTJ4YjJ6N1lZ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/14 16:31"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "[증시-마감] 하이닉스 자사주 매입 막바지…코스피 1.3% 상승",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tcWVlZXNvTUVFUWZ6QVlzOFctZjVsR0ZuYnVDWlFNZGNNSjJoYWRWZFI4QXpwd1p6UlZYUWZVZWdFSjdXc1R3anI2TkRTUllJeS1IQzMtN3h3LWpYdjJQSHZab0hzUnhaLW92bHU3Uk0?oc=5",
-    "impact": "📰 일반",
-    "time": "12/14 16:31"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "지디넷코리아",
-    "title": "물가는 식었지만 강달러의 압박으로 금은 꺾였다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FdDEtSjUxWW5uWHFjLWtJcGFiaFc5MHNBcmFPZ0RmeE9rc0xfLVlqazBsYldtSWZtWGlnckozR21peExmY2xMalk5UFFyV2NnQ2VTZUZB?oc=5",
-    "impact": "📰 일반",
-    "time": "12/14 16:31"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "인스타그램·페이스북 접속 차질…메타 “신속 대응 중”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95eHRKMUZvYmE3bUVRWFNXMHhBYXFRUEJxSU5PWklwMFZLX3dVOXI0QXVRckloN0FPMkZFTHpXWmJiTW5IdGU3dUtoWFdIYmw4aFZQRFVrVlNIN1k?oc=5",
-    "impact": "📰 일반",
-    "time": "12/14 16:31"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "MBC 뉴스",
-    "title": "이 대통령, 외신 인터뷰서 \"지금 한국 주식 가장 쌀 수도\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwT1VCM1A5cE5IVWFPczBGa1hvb3NSNElLRkl2a29UcFRKQy0tc0N2SjRMdmdaeXhhdXI1NFA0SUxzcnJhMHFob1ZiR19vRWpQeXpPN2NlQzZlV0JWUTVLOTJQZnF4YkgtcFpQWEtRblJKM2lRTGxSc0pB0gF6QVVfeXFMT0hPZFZ6ZjNtQWp4Tm9zNEdPZWtVejRxYUNhYUNIbG10SnNyS2U4YnFVZGdnRWQxV3B5NnBxbjM5bGtzVFJ2Wk9kd0RfR2EtQnlIMi01Vktxdks1Qld0czl5N3I3bFNUSjhJdndyZDJXbTdURDdsRWdwZUE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/14 16:31"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "산업통상부",
-    "title": "산업부-현대차, 생산세액공제 마중물로 전기차 생태계 경쟁력 강화에 속도 낸다",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1laDNfTzNsanJFanFUcVRCWkUzempvR2xwMUV4M09idGRJcWwwOGRBV0Q2dlJtY3NCZ001STBsUVB1Y3JuNmxwc1diUGl3aFFzMTBFRUJ6VzZ1eWppaGJGbDlYZWNoeGlhTGZGVjBn?oc=5",
-    "impact": "📰 일반",
-    "time": "12/14 16:31"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "네이버페이 머니스토리",
-    "title": "11월 9% 빠진 코스피, 12월 ‘산타랠리’가 구해줄까?",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CdlFVVV9VSFU1dTE4WmluNE9yaU95SFItNU1jUDNia2ZHV2tBWVVET3U1bmlDQW5QbHNqVWhPWnFoR2FVSVRsc0ZHekY3UEJTTWc?oc=5",
-    "impact": "📰 일반",
-    "time": "12/14 16:31"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "연합인포맥스",
-    "title": "피치 \"韓·美 모두 내년 상반기 두 차례 금리 인상\"",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uRWJKSjhwWHNRaThGYW5PT3c4VHljY1B5SHcyd2JPbW1LdW91cUQ1UHJ4S0dmMGE5TldKNnlhaW5kSVdDUlpxRFJuWFBmUE5wM2s0a3lZQlBQMnJscExaUVk5d2hYRXJnX2Zodkp1WVg?oc=5",
-    "impact": "📰 일반",
-    "time": "12/14 16:31"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "KBS 뉴스",
-    "title": "개보위·플랫폼 5개사 대표 간담회…“개인정보 유출 예방 논의”",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UTHJ0MTBMTXRwT1ptN1RjX0RjQVF4TzVUMjgxTm4wQkw2VDlNWlRqZ0tMMzdROENLcDRBcWZWWnpkMl8yTW12WFlRYUtUc1JzUjgtZHNlRVhZblU?oc=5",
-    "impact": "📰 일반",
-    "time": "12/14 16:31"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내증시",
-    "press": "의협신문",
-    "title": "‘브이올렛’ 영역 확장 근거쌓기 계속...이번엔 ‘하복부 국소 지방’",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMVEx0S2ZXZUdsUk9jWTMtYUJqZ0NQOXdDMFN1SjJINU5WQ3Ffd1pyQTZxUnFGdU1SZzR2MXFpb0FrQUs2QXUwVi1LZi1lRnBZdUN2bTA5UHZDOTZGY3lRcGEzcDZ3amxXSE92b29WMFJyQQ?oc=5",
-    "impact": "📰 일반",
-    "time": "12/14 16:31"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내종목",
-    "press": "시사저널e",
-    "title": "행동주의 운용사 AVI, 국내 증시 지분 확대···해외 행동주의 펀드 ‘범람’",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3cTFXajZEamFQb20yM3hhUV9fLVJTYWdQdzh0Qk9aeXV0UXg0Z1ZrNTFtcVhrdlpBbGJOd1U1WkRmVXU5Z0lpY3Y5dGNMcXU1ZVY2cFZNT21XSlJuUFphSGlqOTJ1aUxveU1SenBYYXJtUdIBdkFVX3lxTFBZeTc5eHM2TWNxTkwwTnVaZjJoWWgza1VHV1RDNFJ2UUlqXzlHUEs0Y092d21UUmItUUdkZ3o4NnIxaTgyTVk0c3AwUnk5cGxhX2FWLUVVSkpaRy1Da3oxNFk1b1ctaWpaYWYzV1RCM1dHMXoyOXc?oc=5",
-    "impact": "📰 일반",
-    "time": "12/14 16:31"
   }
 ]
