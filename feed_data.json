@@ -1,5 +1,65 @@
 [
   {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Cat food sold in 17 states and DC recalled due to salmonella concern",
+    "sub_title": "",
+    "link": "https://www.foxbusiness.com/video/6410181554112",
+    "impact": "📰 일반",
+    "time": "12/25 10:52"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
+    "sub_title": "",
+    "link": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/",
+    "impact": "📰 일반",
+    "time": "12/25 10:52"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+    "impact": "📰 일반",
+    "time": "12/25 10:52"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Sound smart at your holiday table with these MarketWatch conversation starters",
+    "sub_title": "",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=dceb2301-a661-4fbb-9871-9f290b3fa3b4&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "12/25 10:52"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
+    "impact": "📰 일반",
+    "time": "12/25 10:52"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "What's happening in AI is 'good for the long term,' economist says",
+    "sub_title": "",
+    "link": "https://www.foxbusiness.com/video/6410176345112",
+    "impact": "📰 일반",
+    "time": "12/25 10:52"
+  },
+  {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "한국경제",
@@ -2936,66 +2996,6 @@
     "title": "급증하는 AI 부채로 인해 모기지 금리가 상승하고 2027년은 어려울 것으로 보입니다.",
     "sub_title": "Surging AI debt is driving up mortgage rates — and 2027 looks rough",
     "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9b85d7eb-9e70-4639-9d33-85fa54f2c364&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/23 02:52"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "트럼프는 회사가 스캔들과 조사에 직면하기 직전에 Nvidia 주식을 수백만 달러 보유했습니다.",
-    "sub_title": "Trump held millions in Nvidia stock just before company faced scandal and scrutiny",
-    "link": "https://finance.yahoo.com/markets/article/trump-held-millions-in-nvidia-just-before-scrutiny-intensified-and-stock-foundered-100000227.html",
-    "impact": "📰 일반",
-    "time": "12/23 02:52"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "브라이언 로버츠, CNBC와 MS NOW 소유주 지분 매각",
-    "sub_title": "Brian Roberts is Selling His Stake in Owner of CNBC and MS NOW",
-    "link": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
-    "impact": "📰 일반",
-    "time": "12/23 02:52"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "이코노미스트는 트럼프 계정을 홍보하며 “국가 전체의 문화를 바꿀 것”이라고 말했다.",
-    "sub_title": "Economist touts Trump Accounts: 'It's going to change the whole culture of the country'",
-    "link": "https://www.foxbusiness.com/video/6410039417112",
-    "impact": "📰 일반",
-    "time": "12/23 02:52"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "경제학자는 AI로 인해 경제가 막대한 이익을 얻고 있다고 설명합니다.",
-    "sub_title": "Economy is benefitting enormously from AI, economist explains",
-    "link": "https://www.foxbusiness.com/video/6409996248112",
-    "impact": "📰 일반",
-    "time": "12/23 02:52"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "주식시장 매도세로 인해 12월 미국 소비자 신뢰지수 하락",
-    "sub_title": "US consumer confidence falls in December amid stock market selloff",
-    "link": "https://www.reuters.com/markets/wealth/us-consumer-confidence-falls-december-amid-stock-market-selloff-2026-12-22/",
-    "impact": "📰 일반",
-    "time": "12/23 02:52"
-  },
-  {
-    "category": "JP",
-    "tag": "🇯🇵 일본증시",
-    "press": "연합인포맥스",
-    "title": "[도쿄증시-마감] 美 반도체 수출규제 여파에 혼조…닛케이 61,000선은 사수",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Xdlp5em1WYmlwV2MzMlYtR2M0MEhmX2x3anhBalZrV2dTVUJ6bmhzZ1U4QnEtNWt4T3BqMTNzQ3BNdUljQ2NwSnk5NkxzenVRZ2tPQzM4c0JmWHJIclJ3UTVELTZZTlZVMXpFWnRlVEw?oc=5",
     "impact": "📰 일반",
     "time": "12/23 02:52"
   }
