@@ -2,6 +2,106 @@
   {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
+    "press": "AI타임스",
+    "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHS2hXbGctb29zR2FEQjF2S2dkSTVJdzJOdTE1dlB3ZmM4bmNRYXV3WDJzMk11M2tfVEZnVTR2ZFhKeEFmc28yVEg0WTB1OWlVMVhDRXd5SlNLanZkYlc3ZFNWcnVPUzg5WFE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/27 04:18"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "YTN",
+    "title": "놔둬도 문제 규제해도 문제...세계가 빠진 'AI 딜레마' [자막뉴스]",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KU1JtVWhMUkxDZzR3UTNzVTRHU21NRTdndExlemZQX2pEWnQ4SmZ2em9neU1rUXozRER0dDBiU3k3MENDRmVTLVdJLUgxdjNzeUZZdVYzdnJPZzUzRkE?oc=5",
+    "impact": "📰 일반",
+    "time": "12/27 04:18"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "주간경향",
+    "title": "결혼하고 딸까지 낳은 AI들…오픈AI에서 무슨 일이 벌어졌나",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52VzV0Mno2Q2ZOcnBNWm9KQlp2alBYZ1h4VERabW54VTRmQW50eDhhSjBVYjRlQmVNZVc5cEdkN2NZS3Ytdm1uTm0yaGduQ24yLXJkRmdsUjZRZzY3RHc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/27 04:18"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "Vietnam.vn",
+    "title": "크리스마스를 앞두고 월가가 상승세를 보였지만, 2027년 전망에 대해서는 시장 의견이 분분하다.",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcFo3bzBNckxDQUJPYV96ZWs5YmxIZVl0cmM4X0Y1ZS1tWHNia042VHlrQUgta0J4WnFCYl9LeDJybEdFVUtDbTI5czhDaG93QWxoMFhfckJ0TklZMW9PYnpzTThla2JnREVjZ1lCNU55cHJwa3ZYanpEZFJsUHEyelFiY1FhcENRQVZMOWFSMVptN0puT3VNTkR2MWhCenRvdTUyZm1hZXlQZkI3?oc=5",
+    "impact": "📰 일반",
+    "time": "12/27 04:18"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
+    "press": "연합뉴스TV",
+    "title": "크리스마스의 기적…CU점주, 심폐소생술로 외국인 구했다",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yMWFxeXRMM1ZwX0pwVTFxUjM1NUh2VWc4UWM0enBUSGR0TDR6Ni0tMEs1UnNBNjJOSEVBZDhEUzdHdy1QUXQxakZhaHlLZTZwanNKZTJibTQtWXFjcUd5ZGdwRjExWHc?oc=5",
+    "impact": "📰 일반",
+    "time": "12/27 04:18"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Trump's government portfolio set to end 2026 with stakes in 41 companies",
+    "sub_title": "",
+    "link": "https://finance.yahoo.com/markets/article/trumps-government-portfolio-set-to-end-2026-with-stakes-in-41-companies-after-30-additions-this-year-140000876.html",
+    "impact": "📰 일반",
+    "time": "12/27 04:18"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Trump says he doesn't want to preside over a depression",
+    "sub_title": "",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/donald-trump-says-don-t-104505339.html",
+    "impact": "📰 일반",
+    "time": "12/27 04:18"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
+    "impact": "📰 일반",
+    "time": "12/27 04:18"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+    "sub_title": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+    "impact": "📰 일반",
+    "time": "12/27 04:18"
+  },
+  {
+    "category": "JP",
+    "tag": "🇯🇵 일본증시",
+    "press": "한국경제",
+    "title": "日증시 대수술…주가관리 안하는 상장사 40% 퇴출 [도쿄나우]",
+    "sub_title": "",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzNGR2MjcwejlHbVFERThmamY0OGcxcE9RUFkzT1Etb0QxNm9tRnJyT2ZxWHNQTHNGOFFmWm45eGVhWWRBT1pLdGZGbG4wZGtsWkY0NjdUMHZsdw?oc=5",
+    "impact": "📰 일반",
+    "time": "12/27 04:18"
+  },
+  {
+    "category": "KR",
+    "tag": "🇰🇷 국내증시",
     "press": "마켓인",
     "title": "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저",
     "sub_title": "",
@@ -2896,106 +2996,6 @@
     "title": "투자자들이 인플레이션과 기타 경제 데이터를 소화함에 따라 미국 주가지수는 장중 상승세를 유지하기 위해 고군분투하고 있습니다.",
     "sub_title": "U.S. stock indexes are battling to maintain intraday gains as investors digest inflation and other economic data",
     "link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-latest-round-inflation-data-pce-price-index",
-    "impact": "📰 일반",
-    "time": "12/24 02:20"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "중국, 광물 수출 금지 조치로 희토류 재고 급등",
-    "sub_title": "Rare-earth stocks surge as China weighs mineral-export ban",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=76ca830a-a479-4f97-a823-a83dea94e141&mod=mw_rss_bulletins",
-    "impact": "🔥 주요속보",
-    "time": "12/24 02:20"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "'당신을 실망시켰습니다': Jensen Huang이 Nvidia 직원에게 보낸 연말 메시지",
-    "sub_title": "'I let you down': Inside Jensen Huang’s year-end message to Nvidia staff",
-    "link": "https://foxbusiness.com/markets/i-let-you-down-inside-jensen-huangs-year-end-message-nvidia-staff",
-    "impact": "📰 일반",
-    "time": "12/24 02:20"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "2027년에는 7% 이상의 주택담보대출 금리가 유지될 수 있습니다. 그리고 AI는 비난받아 마땅합니다.",
-    "sub_title": "We may be stuck with 7%-plus mortgage rates in 2027. And AI deserves some blame.",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=50179fd4-2da6-4a13-b14a-1cdbbe5662a3&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/24 02:20"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "미국의 봉쇄로 이란의 석유 수출이 어떻게 중단됐는가",
-    "sub_title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
-    "link": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
-    "impact": "📰 일반",
-    "time": "12/24 02:20"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "Emirati Royal의 지원을 받는 회사, Trump 가문의 암호화폐 회사에 투자 유치",
-    "sub_title": "Firm Backed by Emirati Royal Pulls Investment With Trump Family Crypto Firm",
-    "link": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
-    "impact": "📰 일반",
-    "time": "12/24 02:20"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "주요 소매업체들이 조용히 '감시 가격 책정' 기술에 대한 특허를 출원하는 이유",
-    "sub_title": "Why major retailers are quietly patenting ‘surveillance pricing’ tech",
-    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=532b1b81-7f06-4e42-8db2-31b5ef1b6945&mod=mw_rss_bulletins",
-    "impact": "📰 일반",
-    "time": "12/24 02:20"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "미국 신규 주택 판매 감소, 4년 만에 가장 느린 속도로 감소",
-    "sub_title": "US New-Home Sales Slump to Slowest Pace in Four Years",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022",
-    "impact": "📰 일반",
-    "time": "12/24 02:20"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "미즈호, 일본 가구에 더 많은 미국 주식 거래 제공 모색",
-    "sub_title": "Mizuho Seeks to Bring More US Stock Deals to Japan Households",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/mizuho-seeks-to-bring-more-us-stock-deals-to-japan-households",
-    "impact": "📰 일반",
-    "time": "12/24 02:20"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "미국 청산 개편에서 연준 금리 베팅으로 폭락할 마진 비용",
-    "sub_title": "Margin Costs to Tumble on Fed-Rate Bets in US Clearing Revamp",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/margin-costs-to-tumble-on-fed-rate-bets-in-us-clearing-revamp",
-    "impact": "🔥 주요속보",
-    "time": "12/24 02:20"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "2026년 AI Binge 이후 유동화 부채 거래자를 기다리는 급여 인상",
-    "sub_title": "Pay Bumps Await Securitized Debt Traders After 2026 AI Binge",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/pay-bumps-await-securitized-debt-traders-after-2026-ai-binge",
     "impact": "📰 일반",
     "time": "12/24 02:20"
   }
