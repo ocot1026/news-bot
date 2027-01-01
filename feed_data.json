@@ -1,5 +1,155 @@
 [
   {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "메타 AI Chief는 AI에 대한 논평에 대해 동료들에게 사과합니다. 그리고 인간 노동자",
+    "sub_title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+    "link": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+    "impact": "📰 일반",
+    "time": "01/01 10:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "S&P 500은 지난 4개월간 손실에도 불구하고 2026년 상승",
+    "sub_title": "S&P 500 advances for 2026 despite losses in final four months",
+    "link": "https://www.reuters.com/business/sp-500-advances-2026-despite-losses-final-four-months-2026-12-31/",
+    "impact": "📰 일반",
+    "time": "01/01 10:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "구찌 모회사 케어링, CEO가 '소' 발언에 대해 사과하자 슬라이드",
+    "sub_title": "Gucci parent Kering slides as CEO apologizes for ‘cows’ remark",
+    "link": "https://www.foxbusiness.com/video/6410332062112",
+    "impact": "📰 일반",
+    "time": "01/01 10:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "트럼프, 캐나다 자동차·자동차 부품 관세 35%로 인상…카니 반격",
+    "sub_title": "Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back",
+    "link": "https://foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
+    "impact": "📰 일반",
+    "time": "01/01 10:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "투자자들은 새해를 앞두고 기업실적에 주목한다",
+    "sub_title": "Investors focus on corporate earnings ahead of new year",
+    "link": "https://www.foxbusiness.com/video/6410333194112",
+    "impact": "🔥 주요속보",
+    "time": "01/01 10:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "ROI에 대해 '과대적으로 민감한' 투자자들: 시장 전문가",
+    "sub_title": "Investors being ‘hyperbolically sensitive’ about ROI: Market expert",
+    "link": "https://www.foxbusiness.com/video/6410329536112",
+    "impact": "📰 일반",
+    "time": "01/01 10:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "당신의 부는 어떻게 쌓이나요? 2026년 가장 많이 읽힌 개인 금융 이야기 10가지",
+    "sub_title": "How does your wealth stack up? Our 10 most read personal-finance stories of 2026",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=132140da-9d8c-423e-a572-5af35eef27e1&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "01/01 10:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "분산 투자로 다시 투자하면 변동성이 큰 해의 주식을 추적할 수 있습니다.",
+    "sub_title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
+    "impact": "📰 일반",
+    "time": "01/01 10:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "ServiceNow는 2027년에 회복될 것으로 예상되는 주식 목록에서 두각을 나타냅니다.",
+    "sub_title": "ServiceNow stands out on this list of stocks expected to recover in 2027",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ce0fceb3-ccbb-4516-baad-f8a24bf88b49&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "01/01 10:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "캐나다는 비상현금 보관을 권고했습니다. 그런 다음 은행에 레코드 대시가 왔습니다.",
+    "sub_title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
+    "link": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "01/01 10:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "트럼프, 캐나다 자동차 관세 인상으로 무역전쟁 재점화",
+    "sub_title": "Trump Raises Tariffs on Canadian Cars, Reigniting Trade War",
+    "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+    "impact": "📰 일반",
+    "time": "01/01 10:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "SpaceX의 2027년 매출 1조 달러 목표가 말만큼 '이상하지' 않은 이유",
+    "sub_title": "Why SpaceX's $1 trillion revenue goal in 2027 isn’t as ‘outlandish’ as it sounds",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f13db55e-cfec-4c05-b393-1d52ca92b407&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "01/01 10:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "Nvidia의 주가는 2022년 이후 최악의 한 해를 보냈습니다. 분석가들이 2027년 대대적인 복귀에 베팅하는 이유.",
+    "sub_title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+    "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28",
+    "impact": "📰 일반",
+    "time": "01/01 10:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 미국증시",
+    "press": "Finviz Market",
+    "title": "시장은 새로운 불확실성으로 격동의 한 해를 마무리했습니다.",
+    "sub_title": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty",
+    "link": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26?mod=rss_markets_main",
+    "impact": "📰 일반",
+    "time": "01/01 10:50"
+  },
+  {
+    "category": "US",
+    "tag": "🇺🇸 Dow",
+    "press": "Finviz Market",
+    "title": "주식이 격동의 2026년을 하락세로 마감함에 따라 Dow, S&P 500 및 Nasdaq은 하락 마감했습니다.",
+    "sub_title": "Dow, S&P 500 and Nasdaq close lower, as stocks end turbulent 2026 on a down note",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9835d84e-1938-4831-85b4-ea82574cedfa&mod=mw_rss_bulletins",
+    "impact": "📰 일반",
+    "time": "01/01 10:50"
+  },
+  {
     "category": "KR",
     "tag": "🇰🇷 국내증시",
     "press": "조선일보",
@@ -2846,156 +2996,6 @@
     "title": "[2027 신년기획] 모든 대만 상장사는 월매출 공시 … 배당성향 韓보다 10%P 높아",
     "sub_title": "",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVN2xpd1BnbTlEWjJsclRLVURLSUZrUDVKQVUzVTdQVTdtN1F6OE5uRFpKTVFwcWoyWmpCZFVnTlpfOHdiME9ldVBGX2QwcmNwNEE?oc=5",
-    "impact": "📰 일반",
-    "time": "12/29 18:39"
-  },
-  {
-    "category": "KR",
-    "tag": "🇰🇷 국내종목",
-    "press": "중기이코노미",
-    "title": "상반기 상장사 영업이익 ↑…반도체·IT가 실적 견인",
-    "sub_title": "",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtS0NQVzJSeFhpN05QczhmZGlBYXJmN01TMDhIaUlxME9Wa1hrSTVRdXdQVHlDckpjQXdGUGZMcmVkb1dzaktVV3g0cmFTS0EtZFMyYTZlU1lycFY1S3BiTG1QaUh2ZFNaaXc?oc=5",
-    "impact": "🔥 주요속보",
-    "time": "12/29 18:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "AI 감정이 개선됨에 따라 유럽 주식은 사상 최고치를 기록했습니다.",
-    "sub_title": "European Stocks Close In on Record High as AI Sentiment Improves",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves",
-    "impact": "📰 일반",
-    "time": "12/29 18:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "쿠바가 미국의 공습에 보복하지 않아 유럽 증시는 상승",
-    "sub_title": "European shares climb as Cuba does not retaliate to US strikes",
-    "link": "https://www.reuters.com/markets/europe/european-shares-climb-cuba-does-not-retaliate-us-strikes-2026-12-29/",
-    "impact": "📰 일반",
-    "time": "12/29 18:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "중국 부동산 재벌의 세금 계산서는 그녀의 회사보다 더 가치가 있습니다",
-    "sub_title": "China Property Tycoon’s Tax Bill Is Worth More Than Her Company",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/china-property-tycoon-s-tax-bill-is-worth-more-than-her-company",
-    "impact": "📰 일반",
-    "time": "12/29 18:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "쿠바에 대한 공격으로 재정, 인플레이션 우려가 촉발되면서 국채 하락",
-    "sub_title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
-    "impact": "📰 일반",
-    "time": "12/29 18:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "홍콩 주택가격, 11월 두 달 연속 하락",
-    "sub_title": "Hong Kong home prices ease for a second month in November",
-    "link": "https://www.reuters.com/business/retail-consumer/hong-kong-home-prices-ease-second-month-november-2026-12-29/",
-    "impact": "📰 일반",
-    "time": "12/29 18:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "인도, 글로벌 가격 폭락 이후 면세 설탕 수입 확대",
-    "sub_title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump",
-    "impact": "📰 일반",
-    "time": "12/29 18:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "대두는 미국 수출 호조와 브라질 기상 악화로 인해 우위를 점하고 있습니다.",
-    "sub_title": "Soybeans Edge up on Strong US Exports and Brazil Weather Woes",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-edge-up-on-strong-us-exports-and-brazil-weather-woes",
-    "impact": "📰 일반",
-    "time": "12/29 18:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "새로운 유형의 기업이 사모펀드의 영역을 잠식하고 있습니다.",
-    "sub_title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
-    "link": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac?mod=rss_markets_main",
-    "impact": "📰 일반",
-    "time": "12/29 18:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "루피는 연말 달러 입찰, 유가에 초점을 맞춰 하락세를 심화할 수 있습니다.",
-    "sub_title": "Rupee may deepen slide with year-end dollar bids, oil prices in focus",
-    "link": "https://www.reuters.com/world/india/rupee-may-deepen-slide-with-year-end-dollar-bids-oil-prices-focus-2026-12-29/",
-    "impact": "📰 일반",
-    "time": "12/29 18:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "홍콩 MTR, 데뷔 판다 채권 발행에서 22억 달러 모색",
-    "sub_title": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
-    "impact": "📰 일반",
-    "time": "12/29 18:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "호르무즈 공격으로 유가 상승으로 인도 주가는 둔화될 전망",
-    "sub_title": "Indian shares likely to see muted start as Hormuz attacks lift oil prices",
-    "link": "https://www.reuters.com/markets/asia/indian-shares-likely-see-muted-start-hormuz-attacks-lift-oil-prices-2026-12-29/",
-    "impact": "📰 일반",
-    "time": "12/29 18:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "전략가들은 엔화 약세에도 불구하고 개입 위협을 경시한다",
-    "sub_title": "Strategists Downplay Intervention Threat Despite Yen Weakness",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
-    "impact": "📰 일반",
-    "time": "12/29 18:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "거래자들이 쿠바 파업을 지나쳐 보면서 금은 달러 약세로 상승",
-    "sub_title": "Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
-    "impact": "📰 일반",
-    "time": "12/29 18:39"
-  },
-  {
-    "category": "US",
-    "tag": "🇺🇸 미국증시",
-    "press": "Finviz Market",
-    "title": "미국-이란 교착 상태와 선박 공격에 초점을 맞춘 석유 발전",
-    "sub_title": "Oil Advances With US-Iran Deadlock and Attacks on Ships in Focus",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
     "impact": "📰 일반",
     "time": "12/29 18:39"
   }
